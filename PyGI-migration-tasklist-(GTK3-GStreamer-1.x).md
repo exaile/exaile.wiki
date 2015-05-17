@@ -4,6 +4,7 @@ Stuff @sjohannes is doing:
 * [x] UI launches now via pygtkcompat
 * [ ] Fix tab size on panel
 * [ ] Fix tab size on tracklist
+* [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
 
 Stuff @virtuald is doing:
 * [ ] Migrating GtkBuilder/glade files to GTK 3.x
