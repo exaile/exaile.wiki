@@ -14,4 +14,4 @@ Bugs we're aware of:
 * segfault on Linux when using the `View -> Columns` menu item
 
 Things that are done
-* [x] UI seems to work now
+* [x] UI launches now via pygtkcompat
