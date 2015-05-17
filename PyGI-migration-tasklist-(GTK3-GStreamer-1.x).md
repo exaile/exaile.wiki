@@ -19,3 +19,10 @@ Stuff nobody is doing yet:
 
 Bugs we're aware of:
 * segfault on Linux when using the `View -> Columns` menu item
+* ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
+```
+Traceback (most recent call last):
+  File "xlgui/widgets/common.py", line 548, in do_activate
+    pixbuf_width = self.props.pixbuf.get_width()
+AttributeError: 'NoneType' object has no attribute 'get_width'
+```
