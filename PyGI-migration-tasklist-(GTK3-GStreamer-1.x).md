@@ -2,12 +2,13 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 Helpful thoughts:
 * On GTK 3.14+, hit CTRL-SHIFT-D or CTRL-SHIFT-I to bring up GtkInspector to help debug UI problems
+* Documentations: [GTK+](https://developer.gnome.org/gtk3/stable/index.html), [PyGI-Gtk](https://lazka.github.io/pgi-docs/#Gtk-3.0)
 
 Stuff @sjohannes is doing:
 * [x] UI launches now via pygtkcompat
 * [x] Decrease vertical size of panel tabs
 * [ ] Decrease horizontal size of panel tabs - may be impossible (controlled by theme engine)?
-* [ ] Fix tracklist tabs being too small to show anything but "..."
+* [x] Fix tracklist tabs being too small to show anything but "..."
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
 
 Stuff @virtuald is doing:
@@ -22,6 +23,7 @@ Stuff nobody is doing yet:
 * [ ] Rewrite the audio system (keeping only one engine)?
 * [ ] Ensure that audio outputs can still be switched on the fly
 * [ ] Make sure that multiple audio outputs still work (Preview device)
+* [ ] Fix the IPython Console plugin. In the meantime, use the Simple Console plugin.
 * [ ] Fix Windows installer to use the [all-in-one installer](http://sourceforge.net/projects/pygobjectwin32/files/)
 
 Bugs we're aware of:
