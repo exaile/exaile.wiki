@@ -5,8 +5,9 @@ Helpful thoughts:
 
 Stuff @sjohannes is doing:
 * [x] UI launches now via pygtkcompat
-* [ ] Fix tab size on panel - been poking around this, may be impossible (controlled by theme engine)?
-* [ ] Fix tab size on tracklist
+* [x] Decrease vertical size of panel tabs
+* [ ] Decrease horizontal size of panel tabs - may be impossible (controlled by theme engine)?
+* [ ] Fix tracklist tabs being too small to show anything but "..."
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
 
 Stuff @virtuald is doing:
