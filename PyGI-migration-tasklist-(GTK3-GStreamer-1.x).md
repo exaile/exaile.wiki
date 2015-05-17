@@ -1,5 +1,8 @@
 Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
+Helpful thoughts:
+* On GTK 3.14+, hit CTRL-SHIFT-D or CTRL-SHIFT-I to bring up GtkInspector to help debug UI problems
+
 Stuff @sjohannes is doing:
 * [x] UI launches now via pygtkcompat
 * [ ] Fix tab size on panel
