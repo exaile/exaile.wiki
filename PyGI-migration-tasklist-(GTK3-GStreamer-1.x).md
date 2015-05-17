@@ -2,6 +2,8 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 Stuff @sjohannes is doing:
 * [x] UI launches now via pygtkcompat
+* [ ] Fix tab size on panel
+* [ ] Fix tab size on tracklist
 
 Stuff @virtuald is doing:
 * [ ] Migrating GtkBuilder/glade files to GTK 3.x
