@@ -5,6 +5,7 @@ Stuff @sjohannes is doing:
 
 Stuff @virtuald is doing:
 * [ ] Migrating GtkBuilder/glade files to GTK 3.x
+* [ ] Fixing various preferences dialog bugs
 * [ ] Implementing GTK template thing that @mathbr mentioned to simplify composite widget development
 
 Stuff nobody is doing yet:
