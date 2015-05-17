@@ -9,3 +9,6 @@ Stuff @virtuald is doing:
 
 Stuff nobody is doing yet:
 * [ ] Stuff stuff
+
+Bugs we're aware of:
+* segfault on Linux when using the `View -> Columns` menu item
