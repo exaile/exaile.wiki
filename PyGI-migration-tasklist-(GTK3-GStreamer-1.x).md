@@ -19,11 +19,17 @@ Stuff @virtuald is doing:
 * [X] Fix Unified engine (tested on Linux by sjohannes+virtuald, tested on Windows by sjohannes)
 * [X] Implementing GTK template thing that @mathbr mentioned to simplify composite widget development (see my [github repo](https://github.com/virtuald/pygi-composite-templates), will copy into Exaile repo too)
 * [ ] Porting some widgets to use the template thing
-* [ ] Migrating GtkBuilder/glade files to GTK 3.x
 
+GtkBuilder/Glade file migration to 3.x:
+* [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
+* [X] Plugins complete: GroupTagger, LyricsWiki
+* [ ] Lots more!
+* [ ] Add more glade implementations to replace handcoded stuff?
 
 Stuff nobody is doing yet:
 * [ ] Fix Normal engine (maybe)
+* [ ] Fix Unified engine quirks
+  * [ ] Doesn't always transition tracks for me
 * [ ] Rewrite the audio system (keeping only one engine)?
 * [ ] Ensure that audio outputs can still be switched on the fly
   * [ ] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
