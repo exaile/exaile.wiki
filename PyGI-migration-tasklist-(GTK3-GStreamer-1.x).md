@@ -1,3 +1,5 @@
+Check out our progress on the ['gi' branch](https://github.com/exaile/exaile/tree/gi) on github. Feel free to fork and make pull requests!cd .
+
 Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 Helpful thoughts:
