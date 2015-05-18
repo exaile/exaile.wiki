@@ -32,6 +32,7 @@ Stuff nobody is doing yet:
 
 Bugs we're aware of:
 * [ ] Audio seek bar doesn't seem to work?
+* [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
 * [ ] right click on file, Properties doesn't load (bad glade UI file)
 * [ ] segfault on Linux when using the `View -> Columns` menu item
 * [ ] ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
