@@ -25,6 +25,7 @@ Stuff nobody is doing yet:
 * [ ] Make sure that multiple audio outputs still work (Preview device)
 * [ ] Fix the IPython Console plugin. In the meantime, use the Simple Console plugin.
 * [ ] Fix Windows installer to use the [all-in-one installer](http://sourceforge.net/projects/pygobjectwin32/files/)
+* [ ] Update installation docs, remove 0.10 references
 
 Bugs we're aware of:
 * segfault on Linux when using the `View -> Columns` menu item
