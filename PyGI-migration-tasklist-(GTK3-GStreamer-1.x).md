@@ -7,8 +7,8 @@ Helpful thoughts:
 Stuff @sjohannes is doing:
 * [x] UI launches now via pygtkcompat
 * [x] Decrease vertical size of panel tabs
-* [ ] Decrease horizontal size of panel tabs - may be impossible (controlled by theme engine)?
 * [x] Fix tracklist tabs being too small to show anything but "..."
+* [ ] Decrease horizontal size of panel tabs - may be impossible (controlled by theme engine)?
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
 
 Stuff @virtuald is doing:
@@ -17,7 +17,7 @@ Stuff @virtuald is doing:
 * [X] Implementing GTK template thing that @mathbr mentioned to simplify composite widget development (see my [github repo](https://github.com/virtuald/pygi-composite-templates), will copy into Exaile repo too)
 * [ ] Porting some widgets to use the template thing
 * [ ] Migrating GtkBuilder/glade files to GTK 3.x
-* [ ] Audio seek bar doesn't seem to work?
+
 
 Stuff nobody is doing yet:
 * [ ] Get some audio working on Linux (unified works for sjohannes, virtuald)
@@ -31,8 +31,10 @@ Stuff nobody is doing yet:
 * [ ] Update installation docs, remove 0.10 references
 
 Bugs we're aware of:
-* segfault on Linux when using the `View -> Columns` menu item
-* ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
+* [ ] Audio seek bar doesn't seem to work?
+* [ ] right click on file, Properties doesn't load (bad glade UI file)
+* [ ] segfault on Linux when using the `View -> Columns` menu item
+* [ ] ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
 ```
 Traceback (most recent call last):
   File "xlgui/widgets/common.py", line 548, in do_activate
