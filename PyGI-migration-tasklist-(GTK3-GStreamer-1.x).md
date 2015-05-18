@@ -1,4 +1,4 @@
-Check out our progress on the ['gi' branch](https://github.com/exaile/exaile/tree/gi) on github. Feel free to fork and make pull requests!cd .
+Check out our progress on the ['gi' branch](https://github.com/exaile/exaile/tree/gi) on github. Feel free to fork and make pull requests!
 
 Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
@@ -16,7 +16,6 @@ Stuff @sjohannes is doing:
 Stuff @virtuald is doing:
 * [X] Look at the [patch](https://github.com/thiblahute/exaile/commit/d6e0a1587b3329c0dcdb5d5a0ae8f71fa51bf149) from @thiblahute to see if it has useful fixes
 * [X] Fixing various preferences dialog bugs
-* [X] Fix Unified engine (tested on Linux by sjohannes+virtuald, tested on Windows by sjohannes)
 * [X] Implementing GTK template thing that @mathbr mentioned to simplify composite widget development (see my [github repo](https://github.com/virtuald/pygi-composite-templates), will copy into Exaile repo too)
 * [ ] Porting some widgets to use the template thing
 
@@ -27,6 +26,7 @@ GtkBuilder/Glade file migration to 3.x:
 * [ ] Add more glade implementations to replace handcoded stuff?
 
 Stuff nobody is doing yet:
+* [ ] Fix Unified engine (works on Linux & Windows for sjohannes, somewhat broken for virtuald)
 * [ ] Fix Normal engine (maybe)
 * [ ] Fix Unified engine quirks
   * [ ] Doesn't always transition tracks for me
