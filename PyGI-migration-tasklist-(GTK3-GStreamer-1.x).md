@@ -12,16 +12,19 @@ Stuff @sjohannes is doing:
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
 
 Stuff @virtuald is doing:
-* [ ] Look at the [patch](https://github.com/thiblahute/exaile/commit/d6e0a1587b3329c0dcdb5d5a0ae8f71fa51bf149) from @thiblahute to see if it has useful fixes
-* [ ] Migrating GtkBuilder/glade files to GTK 3.x
+* [X] Look at the [patch](https://github.com/thiblahute/exaile/commit/d6e0a1587b3329c0dcdb5d5a0ae8f71fa51bf149) from @thiblahute to see if it has useful fixes
 * [X] Fixing various preferences dialog bugs
 * [X] Implementing GTK template thing that @mathbr mentioned to simplify composite widget development (see my [github repo](https://github.com/virtuald/pygi-composite-templates), will copy into Exaile repo too)
+* [ ] Porting some widgets to use the template thing
+* [ ] Migrating GtkBuilder/glade files to GTK 3.x
+* [ ] Audio seek bar doesn't seem to work?
 
 Stuff nobody is doing yet:
-* [ ] Get some audio working on Linux (unified works for sjohannes)
+* [ ] Get some audio working on Linux (unified works for sjohannes, virtuald)
 * [ ] Get some audio working on Windows
 * [ ] Rewrite the audio system (keeping only one engine)?
 * [ ] Ensure that audio outputs can still be switched on the fly
+  * [ ] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
 * [ ] Make sure that multiple audio outputs still work (Preview device)
 * [ ] Fix the IPython Console plugin. In the meantime, use the Simple Console plugin.
 * [ ] Fix Windows installer to use the [all-in-one installer](http://sourceforge.net/projects/pygobjectwin32/files/)
