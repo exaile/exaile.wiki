@@ -5,6 +5,8 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 Helpful thoughts:
 * On GTK 3.14+, hit CTRL-SHIFT-D or CTRL-SHIFT-I to bring up GtkInspector to help debug UI problems
 * Documentations: [GTK+](https://developer.gnome.org/gtk3/stable/index.html), [PyGI-Gtk](https://lazka.github.io/pgi-docs/#Gtk-3.0)
+* Converting files to Gtk3: [pygi-convert.sh](https://git.gnome.org/browse/pygobject/tree/pygi-convert.sh)
+  * Should we run this on the whole tree?
 
 Stuff @sjohannes is doing:
 * [x] UI launches now via pygtkcompat
