@@ -16,14 +16,14 @@ Stuff @sjohannes is doing:
 Stuff @virtuald is doing:
 * [X] Look at the [patch](https://github.com/thiblahute/exaile/commit/d6e0a1587b3329c0dcdb5d5a0ae8f71fa51bf149) from @thiblahute to see if it has useful fixes
 * [X] Fixing various preferences dialog bugs
+* [X] Fix Unified engine (tested on Linux by sjohannes+virtuald, tested on Windows by sjohannes)
 * [X] Implementing GTK template thing that @mathbr mentioned to simplify composite widget development (see my [github repo](https://github.com/virtuald/pygi-composite-templates), will copy into Exaile repo too)
 * [ ] Porting some widgets to use the template thing
 * [ ] Migrating GtkBuilder/glade files to GTK 3.x
 
 
 Stuff nobody is doing yet:
-* [ ] Get some audio working on Linux (unified works for sjohannes, virtuald)
-* [ ] Get some audio working on Windows
+* [ ] Fix Normal engine (maybe)
 * [ ] Rewrite the audio system (keeping only one engine)?
 * [ ] Ensure that audio outputs can still be switched on the fly
   * [ ] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
