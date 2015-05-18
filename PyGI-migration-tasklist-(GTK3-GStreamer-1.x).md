@@ -19,6 +19,9 @@ Stuff @virtuald is doing:
 * [X] Implementing GTK template thing that @mathbr mentioned to simplify composite widget development (see my [github repo](https://github.com/virtuald/pygi-composite-templates), will copy into Exaile repo too)
 * [ ] Porting some widgets to use the template thing
 
+Stuff @fidencio is doing:
+* [ ] gtk3-ize xlgui/properties.py
+
 GtkBuilder/Glade file migration to 3.x:
 * [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
 * [X] Plugins complete: GroupTagger, LyricsWiki
