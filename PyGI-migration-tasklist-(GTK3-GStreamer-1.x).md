@@ -8,9 +8,9 @@ Helpful thoughts:
 
 Stuff @sjohannes is doing:
 * [x] UI launches now via pygtkcompat
-* [x] Decrease vertical size of panel tabs
-* [x] Fix tracklist tabs being too small to show anything but "..."
-* [ ] Decrease horizontal size of panel tabs - may be impossible (controlled by theme engine)?
+* [x] Make tracklist tabs reasonably sized
+  * [ ] Still need to fit more tracklist tabs somehow. On Windows they're displayed in Tahoma bold 13pt (WTF?).
+* [ ] Make panel tabs reasonably sized - Adwaita gives too much horizontal padding to tabs
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
 
 Stuff @virtuald is doing:
@@ -51,3 +51,4 @@ Traceback (most recent call last):
     pixbuf_width = self.props.pixbuf.get_width()
 AttributeError: 'NoneType' object has no attribute 'get_width'
 ```
+* 
