@@ -14,6 +14,7 @@ Stuff @sjohannes is doing:
   * [ ] Still need to fit more tracklist tabs somehow. On Windows they're displayed in Tahoma bold 13pt (WTF?).
 * [ ] Make panel tabs reasonably sized - Adwaita gives too much horizontal padding to tabs
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
+* [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below)
 
 Stuff @virtuald is doing:
 * [X] Look at the [patch](https://github.com/thiblahute/exaile/commit/d6e0a1587b3329c0dcdb5d5a0ae8f71fa51bf149) from @thiblahute to see if it has useful fixes
@@ -56,4 +57,27 @@ Traceback (most recent call last):
     pixbuf_width = self.props.pixbuf.get_width()
 AttributeError: 'NoneType' object has no attribute 'get_width'
 ```
-* 
+
+
+## Encoding issues
+
+PyGTK and pygtkcompat set the system default encoding (`sys.getdefaultencoding()`) to `utf-8`. When we move to pure PyGI, we will get the original value, which in my system is `ascii`.
+
+This causes problems with `locale.strxfrm` ([Python bug](https://bugs.python.org/issue2481) reported in 2008) and `str.decode`, and maybe other things I'm not aware of.
+
+    >>> import locale, sys
+    >>> sys.getdefaultencoding()
+    'ascii'
+    >>> locale.strxfrm(u'\xe4')
+    Traceback (most recent call last):
+      File "<stdin>", line 1, in <module>
+    UnicodeEncodeError: 'ascii' codec can't encode character u'\xe4' in position 0: ordinal not in range(128)
+    >>> u'\xe4'.encode('utf-8').decode()
+    Traceback (most recent call last):
+      File "<stdin>", line 1, in <module>
+    UnicodeDecodeError: 'ascii' codec can't decode byte 0xc3 in position 0: ordinal not in range(128)
+    >>> import gtk
+    >>> locale.strxfrm(u'\xe4')
+    '\x0c\x01\x11\x01\t'
+    >>> u'\xe4'.encode('utf-8').decode()
+    u'\xe4'
