@@ -15,6 +15,7 @@ Stuff @sjohannes is doing:
 * [ ] Make panel tabs reasonably sized - Adwaita gives too much horizontal padding to tabs
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
 * [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below)
+* [ ] Review, fix, and test the mass-rename branch.
 
 Stuff @virtuald is doing:
 * [X] Look at the [patch](https://github.com/thiblahute/exaile/commit/d6e0a1587b3329c0dcdb5d5a0ae8f71fa51bf149) from @thiblahute to see if it has useful fixes
@@ -77,6 +78,8 @@ This causes problems with `locale.strxfrm` ([Python bug](https://bugs.python.org
       File "<stdin>", line 1, in <module>
     UnicodeDecodeError: 'ascii' codec can't decode byte 0xc3 in position 0: ordinal not in range(128)
     >>> import gtk
+    >>> sys.getdefaultencoding()
+    'utf-8'
     >>> locale.strxfrm(u'\xe4')
     '\x0c\x01\x11\x01\t'
     >>> u'\xe4'.encode('utf-8').decode()
