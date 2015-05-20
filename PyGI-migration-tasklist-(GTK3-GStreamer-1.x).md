@@ -52,7 +52,7 @@ Bugs we're aware of:
 * [ ] segfault on Linux when using the `View -> Columns` menu item
 * [ ] Transparency doesn't work
 * [ ] {get,set}_data - gone
-* [ ] osd: pixmap - gone
+* [ ] Pixmap is gone: OSD, Moodbar, xlgui/icons
 * [ ] xlgui/preferences/widgets: enable_model_drag_{source,dest} - may need Gtk.TargetEntry.new
 * [ ] ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
 ```
