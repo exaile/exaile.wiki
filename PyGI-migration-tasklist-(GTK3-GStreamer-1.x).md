@@ -10,12 +10,17 @@ Helpful thoughts:
 
 Stuff @sjohannes is doing:
 * [x] UI launches now via pygtkcompat
+* [x] Review, fix, and test the mass-rename branch.
 * [x] Make tracklist tabs reasonably sized
   * [ ] Still need to fit more tracklist tabs somehow. On Windows they're displayed in Tahoma bold 13pt (WTF?).
 * [ ] Make panel tabs reasonably sized - Adwaita gives too much horizontal padding to tabs
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
-* [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below)
-* [ ] Review, fix, and test the mass-rename branch.
+* [ ] Fix some menus not working (wrong params for [Gtk.Menu.position_menu callback](https://lazka.github.io/pgi-docs/#Gtk-3.0/callbacks.html#Gtk.MenuPositionFunc)).
+* [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError: 'ascii' codec can't decode ...`. Known occurrences:
+  * [x] Files panel (xlgui/panel/files)
+  * [ ] Track info area (xlgui/widgets/info)
+  * [ ] strxfrm used a few times in preferences/{\__init__,plugin} - probably easiest to test with non-latin locale
+  * [ ] Loading tracklists at startup
 
 Stuff @virtuald is doing:
 * [X] Look at the [patch](https://github.com/thiblahute/exaile/commit/d6e0a1587b3329c0dcdb5d5a0ae8f71fa51bf149) from @thiblahute to see if it has useful fixes
