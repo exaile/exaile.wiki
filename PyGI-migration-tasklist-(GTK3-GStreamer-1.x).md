@@ -15,7 +15,7 @@ Stuff @sjohannes is doing:
   * [ ] Still need to fit more tracklist tabs somehow. On Windows they're displayed in Tahoma bold 13pt (WTF?).
 * [ ] Make panel tabs reasonably sized - Adwaita gives too much horizontal padding to tabs
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
-* [ ] Fix some menus not working (wrong params for [Gtk.Menu.position_menu callback](https://lazka.github.io/pgi-docs/#Gtk-3.0/callbacks.html#Gtk.MenuPositionFunc)).
+* [ ] Fix some menus not working (wrong params for [Gtk.Menu.popup callback](https://lazka.github.io/pgi-docs/#Gtk-3.0/callbacks.html#Gtk.MenuPositionFunc)).
 * [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError: 'ascii' codec ...`. Known occurrences:
   * [x] Files panel (xlgui/panel/files)
   * [ ] Track info area (xlgui/widgets/info)
