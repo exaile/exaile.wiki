@@ -46,6 +46,7 @@ Stuff nobody is doing yet:
 * [ ] Pixmap is gone: OSD, Moodbar, xlgui/icons
 * [ ] Fix Windows installer to use the [all-in-one installer](http://sourceforge.net/projects/pygobjectwin32/files/)
 * [ ] Update installation docs, remove 0.10 references
+* [ ] Stock items are [deprecated](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub)... might want to put this off for awhile
 
 Bugs we're aware of:
 * [ ] Audio seek bar doesn't seem to work?
