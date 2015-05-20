@@ -15,7 +15,6 @@ Stuff @sjohannes is doing:
   * [ ] Still need to fit more tracklist tabs somehow. On Windows they're displayed in Tahoma bold 13pt (WTF?).
 * [ ] Make panel tabs reasonably sized - Adwaita gives too much horizontal padding to tabs
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
-* [ ] Fix some menus not working (wrong params for [Gtk.Menu.popup callback](https://lazka.github.io/pgi-docs/#Gtk-3.0/callbacks.html#Gtk.MenuPositionFunc)).
 * [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError: 'ascii' codec ...`. Known occurrences:
   * [x] Files panel (xlgui/panel/files)
   * [ ] Track info area (xlgui/widgets/info)
@@ -58,6 +57,7 @@ Bugs we're aware of:
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
 * [ ] right click on file, Properties doesn't load (bad glade UI file)
 * [ ] segfault on Linux when using the `View -> Columns` menu item
+* [ ] Shuffle and Repeat buttons don't show the popup menu.
 * [ ] Transparency doesn't work
 * [ ] {get,set}_data - gone
 * [ ] xlgui/preferences/widgets: enable_model_drag_{source,dest} - may need Gtk.TargetEntry.new
