@@ -42,6 +42,8 @@ Stuff nobody is doing yet:
   * [ ] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
 * [ ] Make sure that multiple audio outputs still work (Preview device)
 * [ ] Fix the IPython Console plugin. In the meantime, use the Simple Console plugin.
+* [ ] ContextInfo plugin is terribly broken
+* [ ] Pixmap is gone: OSD, Moodbar, xlgui/icons
 * [ ] Fix Windows installer to use the [all-in-one installer](http://sourceforge.net/projects/pygobjectwin32/files/)
 * [ ] Update installation docs, remove 0.10 references
 
@@ -52,7 +54,6 @@ Bugs we're aware of:
 * [ ] segfault on Linux when using the `View -> Columns` menu item
 * [ ] Transparency doesn't work
 * [ ] {get,set}_data - gone
-* [ ] Pixmap is gone: OSD, Moodbar, xlgui/icons
 * [ ] xlgui/preferences/widgets: enable_model_drag_{source,dest} - may need Gtk.TargetEntry.new
 * [ ] ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
 ```
