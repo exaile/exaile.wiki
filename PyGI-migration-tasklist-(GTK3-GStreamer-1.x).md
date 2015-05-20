@@ -16,7 +16,7 @@ Stuff @sjohannes is doing:
 * [ ] Make panel tabs reasonably sized - Adwaita gives too much horizontal padding to tabs
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
 * [ ] Fix some menus not working (wrong params for [Gtk.Menu.position_menu callback](https://lazka.github.io/pgi-docs/#Gtk-3.0/callbacks.html#Gtk.MenuPositionFunc)).
-* [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError: 'ascii' codec can't decode ...`. Known occurrences:
+* [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError: 'ascii' codec ...`. Known occurrences:
   * [x] Files panel (xlgui/panel/files)
   * [ ] Track info area (xlgui/widgets/info)
   * [ ] strxfrm used a few times in preferences/{\__init__,plugin} - probably easiest to test with non-latin locale
@@ -72,9 +72,7 @@ AttributeError: 'NoneType' object has no attribute 'get_width'
 
 ## Encoding issues
 
-PyGTK and pygtkcompat set the system default encoding (`sys.getdefaultencoding()`) to `utf-8`. When we move to pure PyGI, we will get the original value, which in my system is `ascii`.
-
-This causes problems with `locale.strxfrm` ([Python bug](https://bugs.python.org/issue2481) reported in 2008) and `str.decode`, and maybe other things I'm not aware of.
+PyGTK and pygtkcompat set the system default encoding (`sys.getdefaultencoding()`) to `utf-8`. Since moving to pure PyGI, we are getting the original value, which in sjohannes's system is `ascii` (even though the locale uses utf-8). This causes problems with `locale.strxfrm` ([Python bug](https://bugs.python.org/issue2481) reported in 2008) and `str.decode`, and maybe other things.
 
     >>> import locale, sys
     >>> sys.getdefaultencoding()
