@@ -32,7 +32,7 @@ Stuff @fidencio is doing:
 * [x] right click on file, Properties doesn't load (bad glade UI file)
 * [x] gtk3-ize xlgui/properties.py
 * [x] Fix export playlist
-* [ ] Fix import playlist
+* [x] Fix import playlist
 * [ ] segfault on Linux when using the `View -> Columns` menu item
 
 GtkBuilder/Glade file migration to 3.x:
