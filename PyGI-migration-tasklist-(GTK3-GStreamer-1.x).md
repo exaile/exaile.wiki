@@ -28,7 +28,11 @@ Stuff @virtuald is doing:
 * [ ] Porting some widgets to use the template thing
 
 Stuff @fidencio is doing:
-* [ ] gtk3-ize xlgui/properties.py
+* [x] right click on file, Properties doesn't load (bad glade UI file)
+* [x] gtk3-ize xlgui/properties.py
+* [x] Fix export playlist
+* [ ] Fix import playlist
+* [ ] segfault on Linux when using the `View -> Columns` menu item
 
 GtkBuilder/Glade file migration to 3.x:
 * [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
@@ -55,8 +59,6 @@ Stuff nobody is doing yet:
 Bugs we're aware of:
 * [ ] Audio seek bar doesn't seem to work?
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
-* [ ] right click on file, Properties doesn't load (bad glade UI file)
-* [ ] segfault on Linux when using the `View -> Columns` menu item
 * [ ] Shuffle and Repeat buttons don't show the popup menu.
 * [ ] Transparency doesn't work
 * [ ] {get,set}_data - gone
