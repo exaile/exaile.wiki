@@ -76,6 +76,17 @@ Traceback (most recent call last):
     pixbuf_width = self.props.pixbuf.get_width()
 AttributeError: 'NoneType' object has no attribute 'get_width'
 ```
+* [ ] Double-clicking cover doesn't work:
+```
+Traceback (most recent call last):                                                                                      
+  File "xlgui/cover.py", line 670, in do_button_press_event                                       
+    self.show_cover()                                                                                                   
+  File "xlgui/cover.py", line 605, in show_cover                                                  
+    self.__track.get_tag_display('album'), savedir)                                                                     
+  File "xlgui/cover.py", line 820, in __init__                                                    
+    self.cover_window_height = 500 + self.toolbar.size_request()[1] + \                                                 
+TypeError: 'Requisition' object does not support indexing
+```
 
 
 ## Encoding issues
