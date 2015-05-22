@@ -68,6 +68,7 @@ Bugs we're aware of:
 * [ ] {get,set}_data - gone
 * [ ] xlgui/preferences/widgets: enable_model_drag_{source,dest} - may need Gtk.TargetEntry.new
 * [ ] Scrolling on Mute button does not change volume ([tracking PyGObject bug](https://bugzilla.gnome.org/show_bug.cgi?id=749713))
+  * [X] Temporary fix in place
 * [ ] ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
 ```
 Traceback (most recent call last):
