@@ -32,7 +32,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [X] Implementing GTK template thing that @mathbr mentioned to simplify composite widget development (see my [github repo](https://github.com/virtuald/pygi-composite-templates), will copy into Exaile repo too)
 * [X] Double-clicking cover doesn't work
 * [X] segfault on Linux when using the `View -> Columns` menu item
-* [ ] Smart Playlist editor is broken
+* [X] Smart Playlist editor is broken
 * [ ] Porting some widgets to use the template thing
 
 #### Stuff @fidencio is doing:
