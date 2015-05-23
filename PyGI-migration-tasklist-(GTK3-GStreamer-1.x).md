@@ -29,6 +29,7 @@ Stuff @virtuald is doing:
 * [X] Look at the [patch](https://github.com/thiblahute/exaile/commit/d6e0a1587b3329c0dcdb5d5a0ae8f71fa51bf149) from @thiblahute to see if it has useful fixes
 * [X] Fixing various preferences dialog bugs
 * [X] Implementing GTK template thing that @mathbr mentioned to simplify composite widget development (see my [github repo](https://github.com/virtuald/pygi-composite-templates), will copy into Exaile repo too)
+* [X] Double-clicking cover doesn't work
 * [ ] Porting some widgets to use the template thing
 
 Stuff @fidencio is doing:
@@ -76,17 +77,7 @@ Traceback (most recent call last):
     pixbuf_width = self.props.pixbuf.get_width()
 AttributeError: 'NoneType' object has no attribute 'get_width'
 ```
-* [ ] Double-clicking cover doesn't work:
-```
-Traceback (most recent call last):                                                                                      
-  File "xlgui/cover.py", line 670, in do_button_press_event                                       
-    self.show_cover()                                                                                                   
-  File "xlgui/cover.py", line 605, in show_cover                                                  
-    self.__track.get_tag_display('album'), savedir)                                                                     
-  File "xlgui/cover.py", line 820, in __init__                                                    
-    self.cover_window_height = 500 + self.toolbar.size_request()[1] + \                                                 
-TypeError: 'Requisition' object does not support indexing
-```
+
 
 
 ## Encoding issues
