@@ -59,6 +59,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Make sure that multiple audio outputs still work (Preview device)
 
 #### GTK3
+* [ ] The left tabbar on the main UI is hidden if the Sizer is too small
 * [ ] Fix the IPython Console plugin. In the meantime, use the Simple Console plugin.
 * [ ] Webkit upgrades: ContextInfo plugin, Wikipedia plugin
 * [ ] Pixmap is gone: OSD, Moodbar, xlgui/icons
