@@ -2,13 +2,14 @@ Check out our progress on the ['gi' branch](https://github.com/exaile/exaile/tre
 
 Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
-Helpful thoughts:
+### Helpful thoughts
 * On GTK 3.14+, hit CTRL-SHIFT-D or CTRL-SHIFT-I to bring up GtkInspector to help debug UI problems
 * Documentations: [GTK+](https://developer.gnome.org/gtk3/stable/index.html), [PyGI-Gtk](https://lazka.github.io/pgi-docs/#Gtk-3.0)
 * Converting files to Gtk3: [pygi-convert.sh](https://git.gnome.org/browse/pygobject/tree/pygi-convert.sh)
   * [I ran this on the whole tree](https://github.com/exaile/exaile/pull/91)
 
-Stuff @sjohannes is doing:
+### Work
+#### Stuff @sjohannes is doing
 * [x] UI launches now via pygtkcompat
 * [x] Review, fix, and test the mass-rename branch.
 * [x] Make tracklist tabs reasonably sized
@@ -25,7 +26,7 @@ Stuff @sjohannes is doing:
   * [ ] strxfrm used a few times in preferences/{\__init__,plugin} - probably easiest to test with non-latin locale
   * [ ] Loading tracklists at startup
 
-Stuff @virtuald is doing:
+#### Stuff @virtuald is doing
 * [X] Look at the [patch](https://github.com/thiblahute/exaile/commit/d6e0a1587b3329c0dcdb5d5a0ae8f71fa51bf149) from @thiblahute to see if it has useful fixes
 * [X] Fixing various preferences dialog bugs
 * [X] Implementing GTK template thing that @mathbr mentioned to simplify composite widget development (see my [github repo](https://github.com/virtuald/pygi-composite-templates), will copy into Exaile repo too)
@@ -33,19 +34,21 @@ Stuff @virtuald is doing:
 * [X] segfault on Linux when using the `View -> Columns` menu item
 * [ ] Porting some widgets to use the template thing
 
-Stuff @fidencio is doing:
+#### Stuff @fidencio is doing:
 * [x] right click on file, Properties doesn't load (bad glade UI file)
 * [x] gtk3-ize xlgui/properties.py
 * [x] Fix export playlist
 * [x] Fix import playlist
 
-GtkBuilder/Glade file migration to 3.x:
+### Stuff nobody is doing yet
+
+#### GtkBuilder/Glade file migration to 3.x:
 * [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
 * [X] Plugins complete: GroupTagger, LyricsWiki
 * [ ] Lots more!
 * [ ] Add more glade implementations to replace handcoded stuff?
 
-Stuff nobody is doing yet:
+#### GStreamer
 * [ ] Fix Unified engine (works on Linux & Windows for sjohannes, somewhat broken for virtuald)
 * [ ] Fix Normal engine (maybe)
 * [ ] Fix Unified engine quirks
@@ -54,6 +57,8 @@ Stuff nobody is doing yet:
 * [ ] Ensure that audio outputs can still be switched on the fly
   * [ ] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
 * [ ] Make sure that multiple audio outputs still work (Preview device)
+
+#### GTK3
 * [ ] Fix the IPython Console plugin. In the meantime, use the Simple Console plugin.
 * [ ] Webkit upgrades: ContextInfo plugin, Wikipedia plugin
 * [ ] Pixmap is gone: OSD, Moodbar, xlgui/icons
@@ -61,7 +66,7 @@ Stuff nobody is doing yet:
 * [ ] Update installation docs, remove 0.10 references
 * [ ] Stock items are [deprecated](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub)... might want to put this off for awhile
 
-Bugs we're aware of:
+### Bugs we're aware of
 * [ ] Audio seek bar doesn't seem to work?
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
 * [ ] Shuffle and Repeat buttons don't show the popup menu.
