@@ -30,6 +30,7 @@ Stuff @virtuald is doing:
 * [X] Fixing various preferences dialog bugs
 * [X] Implementing GTK template thing that @mathbr mentioned to simplify composite widget development (see my [github repo](https://github.com/virtuald/pygi-composite-templates), will copy into Exaile repo too)
 * [X] Double-clicking cover doesn't work
+* [X] segfault on Linux when using the `View -> Columns` menu item
 * [ ] Porting some widgets to use the template thing
 
 Stuff @fidencio is doing:
@@ -37,7 +38,6 @@ Stuff @fidencio is doing:
 * [x] gtk3-ize xlgui/properties.py
 * [x] Fix export playlist
 * [x] Fix import playlist
-* [ ] segfault on Linux when using the `View -> Columns` menu item
 
 GtkBuilder/Glade file migration to 3.x:
 * [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
