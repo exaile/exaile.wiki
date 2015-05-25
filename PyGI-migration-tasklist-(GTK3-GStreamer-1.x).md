@@ -34,6 +34,14 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [X] segfault on Linux when using the `View -> Columns` menu item
 * [X] Smart Playlist editor is broken
 * [ ] Porting some widgets to use the template thing
+* [ ] Fix Unified engine (works on Linux & Windows for sjohannes, somewhat broken for virtuald)
+* [ ] Fix Normal engine (maybe)
+* [ ] Fix Unified engine quirks
+  * [ ] Doesn't always transition tracks for me
+* [ ] Rewrite the audio system (keeping only one engine)?
+* [ ] Ensure that audio outputs can still be switched on the fly
+  * [ ] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
+* [ ] Make sure that multiple audio outputs still work (Preview device)
 
 #### Stuff @fidencio is doing:
 * [x] right click on file, Properties doesn't load (bad glade UI file)
@@ -50,14 +58,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Add more glade implementations to replace handcoded stuff?
 
 #### GStreamer
-* [ ] Fix Unified engine (works on Linux & Windows for sjohannes, somewhat broken for virtuald)
-* [ ] Fix Normal engine (maybe)
-* [ ] Fix Unified engine quirks
-  * [ ] Doesn't always transition tracks for me
-* [ ] Rewrite the audio system (keeping only one engine)?
-* [ ] Ensure that audio outputs can still be switched on the fly
-  * [ ] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
-* [ ] Make sure that multiple audio outputs still work (Preview device)
+
 
 #### GTK3
 * [ ] The left tabbar on the main UI is hidden if the Sizer is too small
