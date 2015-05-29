@@ -19,9 +19,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Rewrite Moodbar.
   * [ ] Port to Cairo - I have a basic widget working, might not bother porting the fancier effects/options.
   * [ ] Split off the Gst1 Moodbar code from Clementine and turn it into a library or executable. Have code, need to publish.
-  * [ ] Future ideas:
-    * [ ] Figure out Clementine's cache format (done). We can then let Exaile read from it as well.
-    * [ ] Try other audio signal properties, e.g. MFCC (can use aubio for extraction). Try other colourspaces for these, e.g. YUV with loudness on Y and MFCC on UV.
 * [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError: 'ascii' codec ...`. Known occurrences:
   * [x] Files panel (xlgui/panel/files)
   * [x] Track info area (xlgui/widgets/info)
