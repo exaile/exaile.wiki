@@ -24,7 +24,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
     * [ ] Try other audio signal properties, e.g. MFCC (can use aubio for extraction). Try other colourspaces for these, e.g. YUV with loudness on Y and MFCC on UV.
 * [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError: 'ascii' codec ...`. Known occurrences:
   * [x] Files panel (xlgui/panel/files)
-  * [ ] Track info area (xlgui/widgets/info)
+  * [x] Track info area (xlgui/widgets/info)
   * [ ] strxfrm used a few times in preferences/{\__init__,plugin} - probably easiest to test with non-latin locale
   * [ ] Loading tracklists at startup
 
