@@ -13,10 +13,10 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [x] UI launches now via pygtkcompat
 * [x] Review, fix, and test the mass-rename branch.
 * [x] Make tracklist tabs reasonably sized
-  * [ ] Still need to fit more tracklist tabs somehow. On Windows they're displayed in Tahoma bold 13pt (WTF?).
-* [ ] Make panel tabs reasonably sized - Adwaita gives too much horizontal padding to tabs
+  * [x] Still need to fit more tracklist tabs somehow. On Windows they're displayed in Tahoma bold 13pt (WTF?).
+* [x] Make panel tabs reasonably sized - Adwaita gives too much horizontal padding to tabs
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
-* [ ] Rewrite Moodbar.
+* [ ] Rewrite Moodbar - WIP in `new-moodbar` branch.
   * [ ] Port to Cairo - I have a basic widget working, might not bother porting the fancier effects/options.
   * [ ] Split off the Gst1 Moodbar code from Clementine and turn it into a library or executable. Have code, need to publish.
 * [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError: 'ascii' codec ...`. Known occurrences:
