@@ -72,6 +72,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Audio seek bar doesn't work
   * Doesn't seem to be receiving mouse events, probably needs to be placed in an EventBox, Gtk3 seems to be stricter about that sort of thing
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
+  * [ ] Doesn't seem to work in GTK 3.16+
 * [ ] Shuffle and Repeat buttons don't show the popup menu.
 * [ ] Transparency doesn't work
 * [ ] {get,set}_data - gone
