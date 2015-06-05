@@ -48,13 +48,18 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [x] Fix export playlist
 * [x] Fix import playlist
 
-#### Stuff @genodeftest is doing:
+#### Stuff [@genodeftest](https://github.com/genodeftest/exaile/tree/gi) is doing:
 * [ ] migration to Gtk 3.10: Deprecation of GtkHBox, GtkVBox, GtkHSeparator, GtkVSeparator, GtkAlignment, GtkTable, GtkStock (including stock icons), some gtk properties; a little bit of cleanup
   * [x] Glade file migration (main), except GtkTables
     * [ ] still left: GtkTable
   * [ ] xlgui code
   * [ ] plugin glade files
   * [ ] plugin code
+From listed down below:
+* [x] The left tabbar on the main UI is hidden if the Sizer is too small
+  * added an implicit minimum size for both sides of the pane. Same fix for preferences dialog
+* [ ] Stock items are [deprecated](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub)... might want to put this off for awhile
+  * partially done, see above
 
 ### Stuff nobody is doing yet
 
@@ -68,13 +73,11 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 
 #### GTK3
-* [ ] The left tabbar on the main UI is hidden if the Sizer is too small
 * [ ] Fix the IPython Console plugin. In the meantime, use the Simple Console plugin.
 * [ ] Webkit upgrades: ContextInfo plugin, Wikipedia plugin
 * [ ] Pixmap is gone: OSD, Moodbar, xlgui/icons
 * [ ] Fix Windows installer to use the [all-in-one installer](http://sourceforge.net/projects/pygobjectwin32/files/)
 * [ ] Update installation docs, remove 0.10 references
-* [ ] Stock items are [deprecated](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub)... might want to put this off for awhile
 
 ### Bugs we're aware of
 * [ ] Audio seek bar doesn't work
