@@ -48,6 +48,14 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [x] Fix export playlist
 * [x] Fix import playlist
 
+#### Stuff @genodeftest is doing:
+* [ ] migration to Gtk 3.10: Deprecation of GtkHBox, GtkVBox, GtkHSeparator, GtkVSeparator, GtkAlignment, GtkTable, GtkStock (including stock icons), some gtk properties; a little bit of cleanup
+  * [x] Glade file migration (main), except GtkTables
+    * [ ] still left: GtkTable
+  * [ ] xlgui code
+  * [ ] plugin glade files
+  * [ ] plugin code
+
 ### Stuff nobody is doing yet
 
 #### GtkBuilder/Glade file migration to 3.x:
