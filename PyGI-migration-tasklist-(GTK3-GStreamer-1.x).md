@@ -15,7 +15,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [x] Make tracklist tabs reasonably sized
   * [x] Still need to fit more tracklist tabs somehow. On Windows they're displayed in Tahoma bold 13pt (WTF?).
 * [x] Make panel tabs reasonably sized - Adwaita gives too much horizontal padding to tabs
-* [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work
+* [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work. [(Some explanation; see first quote.)](https://github.com/exaile/exaile/pull/101#issuecomment-110265566)
 * [ ] Rewrite Moodbar - WIP in `new-moodbar` branch.
   * [ ] Port to Cairo - I have a basic widget working, might not bother porting the fancier effects/options.
   * [ ] Split off the Gst1 Moodbar code from Clementine and turn it into a library or executable. Have code, need to publish.
