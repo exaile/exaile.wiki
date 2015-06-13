@@ -10,16 +10,19 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 ### Work
 #### Stuff @sjohannes is doing
-* [x] UI launches now via pygtkcompat
+* [x] UI launches now via pygtkcompat.
 * [x] Review, fix, and test the mass-rename branch.
-* [x] Make tracklist tabs reasonably sized
-  * [x] Still need to fit more tracklist tabs somehow. On Windows they're displayed in Tahoma bold 13pt (WTF?).
-* [x] Make panel tabs reasonably sized - Adwaita gives too much horizontal padding to tabs
+* [x] Decrease size of tracklist tabs.
+  * [ ] The default font in Windows is too large (Tahoma bold 13pt). Possible to use Windows default?
+  * [ ] We've actually increased the padding size on themes that don't have crazy padding. Can we use the smaller value?
+* [x] Decrease size of panel tabs.
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work. [(Some explanation; see first quote.)](https://github.com/exaile/exaile/pull/101#issuecomment-110265566)
 * [ ] Rewrite Moodbar - WIP in `new-moodbar` branch.
-  * [ ] Port to Cairo - I have a basic widget working, might not bother porting the fancier effects/options.
-  * [ ] Split off the Gst1 Moodbar code from Clementine and turn it into a library or executable. Have code, need to publish.
-* [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError: 'ascii' codec ...`. Known occurrences:
+  * [x] Port to Cairo.
+    * [ ] Remaining feature to port: waveform.
+  * [ ] Refactor code to make it easier to use different visualisations and cache formats.
+  * [ ] Future: Split off the Gst1 Moodbar code from Clementine and turn it into a library or executable. Have code, need to publish.
+* [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError` or `UnicodeEncodeError`. Known occurrences:
   * [x] Files panel (xlgui/panel/files)
   * [x] Track info area (xlgui/widgets/info)
   * [ ] strxfrm used a few times in preferences/{\__init__,plugin} - probably easiest to test with non-latin locale
@@ -73,9 +76,10 @@ From listed down below:
 
 
 #### GTK3
-* [ ] Fix the IPython Console plugin. In the meantime, use the Simple Console plugin.
+* [x] Fix the IPython Console plugin.
+  * [ ] Prefs still broken.
 * [ ] Webkit upgrades: ContextInfo plugin, Wikipedia plugin
-* [ ] Pixmap is gone: OSD, Moodbar, xlgui/icons
+* [ ] Pixmap is gone: OSD, xlgui/icons
 * [ ] Fix Windows installer to use the [all-in-one installer](http://sourceforge.net/projects/pygobjectwin32/files/)
 * [ ] Update installation docs, remove 0.10 references
 
@@ -90,13 +94,12 @@ From listed down below:
 * [ ] xlgui/preferences/widgets: enable_model_drag_{source,dest} - may need Gtk.TargetEntry.new
 * [X] Scrolling on Mute button does not change volume
 * [ ] ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
-```
+```pytb
 Traceback (most recent call last):
   File "xlgui/widgets/common.py", line 548, in do_activate
     pixbuf_width = self.props.pixbuf.get_width()
 AttributeError: 'NoneType' object has no attribute 'get_width'
 ```
-
 
 
 ## Encoding issues
