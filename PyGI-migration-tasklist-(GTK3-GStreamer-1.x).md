@@ -9,6 +9,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * [I ran this on the whole tree](https://github.com/exaile/exaile/pull/91)
 
 ### Work
+
 #### Stuff @sjohannes is doing
 * [x] UI launches now via pygtkcompat.
 * [x] Review, fix, and test the mass-rename branch.
@@ -25,8 +26,9 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError` or `UnicodeEncodeError`. Known occurrences:
   * [x] Files panel (xlgui/panel/files)
   * [x] Track info area (xlgui/widgets/info)
+  * [x] Saving tracklists at exit
   * [ ] strxfrm used a few times in preferences/{\__init__,plugin} - probably easiest to test with non-latin locale
-  * [ ] Loading tracklists at startup
+  * [ ] Lyrics plugin
 
 #### Stuff @virtuald is doing
 * [X] Look at the [patch](https://github.com/thiblahute/exaile/commit/d6e0a1587b3329c0dcdb5d5a0ae8f71fa51bf149) from @thiblahute to see if it has useful fixes
