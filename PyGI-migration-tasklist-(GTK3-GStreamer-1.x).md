@@ -56,7 +56,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 #### Stuff [@genodeftest](https://github.com/genodeftest/exaile/tree/gi) is doing:
 * [ ] migration to Gtk 3.10: Deprecation of GtkHBox, GtkVBox, GtkHButtonBox, GtkVButtonBox, GtkHSeparator, GtkVSeparator, GtkAlignment, GtkTable, GtkStock (including stock icons), GtkMisc:xalign, GtkMisc:yalign, GtkMisc:xpad, GtkMisc:ypad; a little bit of cleanup
   * [x] Glade file migration (main), see [#101](https://github.com/exaile/exaile/pull/101) and [#102](https://github.com/exaile/exaile/pull/102)
-    * [ ] still left: `GtkTable`s
   * [ ] plugin glade files
 * [x] The left tabbar on the main UI is hidden if the Sizer is too small
   * added an implicit minimum size for both sides of the pane. Same fix for preferences dialog
@@ -70,6 +69,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Lots more!
 * [ ] Add more glade implementations to replace handcoded stuff?
 * [ ] Code: Deprecation of GtkHBox, GtkVBox, GtkHSeparator, GtkVSeparator, GtkAlignment, GtkTable, GtkStock (including stock icons)
+* [ ] glade files: GtkTable is deprecated, replace it (this includes some work in python code)
 
 #### GStreamer
 
