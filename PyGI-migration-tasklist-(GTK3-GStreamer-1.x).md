@@ -89,6 +89,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
   * [ ] Doesn't seem to work in GTK 3.16+
 * [ ] Shuffle and Repeat buttons don't show the popup menu.
+  * they could be replaced by a GtkPopover with GtkPopoverMenu
 * [ ] Transparency doesn't work
 * [ ] {get,set}_data - gone, see 
 * [ ] xlgui/preferences/widgets: enable_model_drag_{source,dest} - may need Gtk.TargetEntry.new
