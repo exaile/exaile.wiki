@@ -54,9 +54,9 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [x] Fix import playlist
 
 #### Stuff [@genodeftest](https://github.com/genodeftest/exaile/tree/gi) is doing:
-* [ ] migration to Gtk 3.10: Deprecation of GtkHBox, GtkVBox, GtkHButtonBox, GtkVButtonBox, GtkHSeparator, GtkVSeparator, GtkAlignment, GtkTable, GtkStock (including stock icons), GtkMisc:xalign, GtkMisc:yalign, GtkMisc:xpad, GtkMisc:ypad; a little bit of cleanup
+* [x] migration to Gtk 3.10: Deprecation of GtkHBox, GtkVBox, GtkHButtonBox, GtkVButtonBox, GtkHSeparator, GtkVSeparator, GtkAlignment, GtkTable, GtkStock (including stock icons), GtkMisc:xalign, GtkMisc:yalign, GtkMisc:xpad, GtkMisc:ypad; a little bit of cleanup
   * [x] Glade file migration (main), see [#101](https://github.com/exaile/exaile/pull/101) and [#102](https://github.com/exaile/exaile/pull/102)
-  * [ ] plugin glade files
+  * [x] plugin glade files, see [#105](https://github.com/exaile/exaile/pull/105)
 * [x] The left tabbar on the main UI is hidden if the Sizer is too small
   * added an implicit minimum size for both sides of the pane. Same fix for preferences dialog
   * partially done, see above
@@ -66,10 +66,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 #### GtkBuilder/Glade file migration to 3.x:
 * [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
 * [X] Plugins complete: GroupTagger, LyricsWiki
-* [ ] Lots more!
 * [ ] Add more glade implementations to replace handcoded stuff?
-* [ ] Code: Deprecation of GtkHBox, GtkVBox, GtkHSeparator, GtkVSeparator, GtkAlignment, GtkTable, GtkStock (including stock icons)
-* [ ] glade files: GtkTable is deprecated, replace it (this includes some work in python code)
 
 #### GStreamer
 
@@ -83,6 +80,8 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Update installation docs, remove 0.10 references
 * [ ] Stock items are [deprecated](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub)... might want to put this off for a while
 * [ ] GtkImageMenuItem has been deprecated in Gtk 3.10. Get rid of its usage or build a replacement
+* [ ] Code: Deprecation of GtkHBox, GtkVBox, GtkHSeparator, GtkVSeparator, GtkAlignment, GtkTable, GtkStock (including stock icons)
+* [ ] glade files: GtkTable is deprecated, replace it (this includes some work in python code)
 
 ### Bugs we're aware of
 * [ ] Audio seek bar doesn't work
