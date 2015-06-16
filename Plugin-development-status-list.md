@@ -7,7 +7,7 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
 * screensaverpause (works fine for me on gnome 3.16 / Fedora 22)
-* mono, replaygain
+* gnomemmkeys, mono, replaygain
 
 # The good
 Plugins go here if they mostly work.
@@ -56,7 +56,6 @@ Plugins go here if they can't be enabled at all, even if dependencies match.
 * Notifyosd: `GObject.__init__() takes exactly 0 arguments (1 given)`
 * On Screen Display: `could not convert type RectangleInt to GdkRectangle required for parameter 0`
 * Moodbar: `<DrawingArea object at 0x7f0c243f03c0 (GtkDrawingArea at 0x147a700)>: unknown signal name: expose-event`
-* gnomemmkeys
 
 # The untested
 These plugins have not been tested.
