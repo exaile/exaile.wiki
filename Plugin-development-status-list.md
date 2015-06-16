@@ -37,7 +37,11 @@ xlgui/preferences/__init__.py", line 164, in _load_plugin_pages
 TypeError: 'StockItem' object does not support indexing
   ```
   When restarting exaile with one of these plugins enabled it will not open the preferences panel any more.
-* equalizer: UI works fine, functionality does not, see #75 and #104; It seems to keep being enabled even after disabling the plugin
+* equalizer:
+  * Doesn't scale vertically. Minimum height too much?
+  * Preamp slider scroll in 10 dB increments.
+  * Frequency sliders don't actually do anything. Preamp works.
+  * Old bugs: #75 (probably not relevant anymore), #104, needs stop+play cycle to enable/disable (limitation of Exaile's playback engine).
 * inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
 
 # The ugly
