@@ -7,7 +7,7 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
 * screensaverpause (works fine for me on gnome 3.16 / Fedora 22)
-* gnomemmkeys, karaoke, mono, replaygain
+* gnomemmkeys, karaoke, mono, replaygain, wikipedia
 
 # The good
 Plugins go here if they mostly work.
@@ -51,7 +51,7 @@ Plugins go here if they can't be enabled at all, even if dependencies match.
 * A-B Repeat: `'gi.repository.Gtk' object has no attribute 'Anchor'`
 * Desktop Cover: `'gtk.gdk.X11Screen' object has no attribute 'get_rgba_colormap'`
 * Drop Trayicon: `could not import gobject (could not find _PyGObject_API object)`
-* Contextual Info, Wikipedia: `name 'webkit' is not defined` although pywebkitgtk package is installed (Fedora 22)
+* Contextual Info: `name 'webkit' is not defined` although pywebkitgtk package is installed (Fedora 22)
 * DAAP Server: `invalid syntax (server.py, line 16)`
 * Notifyosd: `GObject.__init__() takes exactly 0 arguments (1 given)`
 * On Screen Display: `could not convert type RectangleInt to GdkRectangle required for parameter 0`
