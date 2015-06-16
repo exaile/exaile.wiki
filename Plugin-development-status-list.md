@@ -7,7 +7,7 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
 * screensaverpause (works fine for me on gnome 3.16 / Fedora 22)
-* gnomemmkeys, mono, replaygain
+* gnomemmkeys, karaoke, mono, replaygain
 
 # The good
 Plugins go here if they mostly work.
@@ -60,4 +60,4 @@ Plugins go here if they can't be enabled at all, even if dependencies match.
 
 # The untested
 These plugins have not been tested.
-* amazoncovers, awn, bookmarks, cd, currentsong, grouptagger, jamendo, karaoke, lastfmcovers, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper, winmmkeys, xkeys
+* amazoncovers, awn, bookmarks, cd, currentsong, grouptagger, jamendo, lastfmcovers, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper, winmmkeys, xkeys
