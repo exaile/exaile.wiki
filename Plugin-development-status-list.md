@@ -12,6 +12,7 @@ Plugins go here if no issues were found but they were not thoroughly tested.
 # The good
 Plugins go here if they mostly work.
 * Enabling AudioScrobbler: Preferences Page: `TypeError: Gtk.CellLayout.pack_start() takes exactly 3 arguments (5 given)`
+* bpm: Layout messed up. Uses deprecated stuff (e.g. VBox, Widget.size_request).
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
@@ -28,7 +29,6 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * Icecast Radio: Can't start playing from stream (TypeError)
 * Notify: `Invalid preferences widget: plugin/notify/attach_tray` on loading preferences page
 * Alarm clock: `Argument 0 does not allow None as a value` on disabling when an alarm is set
-* BPM counter: `TypeError: GObject.__init__() takes exactly 0 arguments (1 given)` on enabling plugin
 * Mini Mode: Preferences → Controls: nothing shows up, instead error message: `AttributeError: 'ComboBox' object has no attribute 'set_text_column'`
 * Enabling plugins "Preview device", "History":
   ```
