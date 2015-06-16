@@ -2,17 +2,16 @@ This site is related to [PyGI migration tasklist (GTK3 GStreamer 1.x)](https://g
 
 # The perfect
 Plugins that are thoroughly tested go here, if they never failed and hat no warnings or errors.
-* 
+* helloworld
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
-
+* screensaverpause (works fine for me on gnome 3.16 / Fedora 22)
 * mono, replaygain
 
 # The good
 Plugins go here if they mostly work.
 * Enabling AudioScrobbler: Preferences Page: `TypeError: Gtk.CellLayout.pack_start() takes exactly 3 arguments (5 given)`
-* 
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
@@ -38,6 +37,8 @@ xlgui/preferences/__init__.py", line 164, in _load_plugin_pages
 TypeError: 'StockItem' object does not support indexing
   ```
   When restarting exaile with one of these plugins enabled it will not open the preferences panel any more.
+* equalizer: UI works fine, functionality does not, see #75 and #104; It seems to keep being enabled even after disabling the plugin
+* inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
 
 # The ugly
 Plugins go here if they can't be enabled at all, even if dependencies match.
@@ -55,5 +56,4 @@ Plugins go here if they can't be enabled at all, even if dependencies match.
 
 # The untested
 These plugins have not been tested.
-
-* amazoncovers, awn, bookmarks, cd, currentsong, equalizer, exfalso, grouptagger, helloworld, inhibitsuspend, jamendo, karaoke, lastfmcovers, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, screensaverpause, shutdown, streamripper, winmmkeys, xkeys
+* amazoncovers, awn, bookmarks, cd, currentsong, exfalso, grouptagger, jamendo, karaoke, lastfmcovers, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper, winmmkeys, xkeys
