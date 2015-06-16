@@ -20,7 +20,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work. [(Some explanation; see first quote.)](https://github.com/exaile/exaile/pull/101#issuecomment-110265566)
 * [ ] Rewrite Moodbar - WIP in `new-moodbar` branch.
   * [x] Port to Cairo.
-    * [ ] Remaining feature to port: waveform.
+    * [ ] Remaining features to port: waveform, darken.
   * [ ] Refactor code to make it easier to use different visualisations and cache formats.
   * [ ] Future: Split off the Gst1 Moodbar code from Clementine and turn it into a library or executable. Have code, need to publish.
 * [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError` or `UnicodeEncodeError`. Known occurrences:
