@@ -7,6 +7,8 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
 
+* mono, replaygain
+
 # The good
 Plugins go here if they mostly work.
 * Enabling AudioScrobbler: Preferences Page: `TypeError: Gtk.CellLayout.pack_start() takes exactly 3 arguments (5 given)`
@@ -49,6 +51,9 @@ Plugins go here if they can't be enabled at all, even if dependencies match.
 * Notifyosd: `GObject.__init__() takes exactly 0 arguments (1 given)`
 * On Screen Display: `could not convert type RectangleInt to GdkRectangle required for parameter 0`
 * Moodbar: `<DrawingArea object at 0x7f0c243f03c0 (GtkDrawingArea at 0x147a700)>: unknown signal name: expose-event`
+* gnomemmkeys
 
 # The untested
 These plugins have not been tested.
+
+* amazoncovers, awn, bookmarks, cd, currentsong, equalizer, exfalso, grouptagger, helloworld, inhibitsuspend, jamendo, karaoke, lastfmcovers, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, screensaverpause, shutdown, streamripper, winmmkeys, xkeys
