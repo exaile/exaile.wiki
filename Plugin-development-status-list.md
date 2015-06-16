@@ -56,7 +56,8 @@ Plugins go here if they can't be enabled at all, even if dependencies match.
 * Notifyosd: `GObject.__init__() takes exactly 0 arguments (1 given)`
 * On Screen Display: `could not convert type RectangleInt to GdkRectangle required for parameter 0`
 * Moodbar: `<DrawingArea object at 0x7f0c243f03c0 (GtkDrawingArea at 0x147a700)>: unknown signal name: expose-event`
+* exfalso: Completely outdated.
 
 # The untested
 These plugins have not been tested.
-* amazoncovers, awn, bookmarks, cd, currentsong, exfalso, grouptagger, jamendo, karaoke, lastfmcovers, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper, winmmkeys, xkeys
+* amazoncovers, awn, bookmarks, cd, currentsong, grouptagger, jamendo, karaoke, lastfmcovers, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper, winmmkeys, xkeys
