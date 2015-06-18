@@ -2,12 +2,12 @@ This site is related to [PyGI migration tasklist (GTK3 GStreamer 1.x)](https://g
 
 # The perfect
 Plugins that are thoroughly tested go here, if they never failed and hat no warnings or errors.
-* helloworld, mainmenubutton, wikipedia
+* helloworld, mainmenubutton
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
 * screensaverpause (works fine for me on gnome 3.16 / Fedora 22)
-* gnomemmkeys, karaoke, mono, replaygain, winmmkeys, console
+* gnomemmkeys, karaoke, mono, wikipedia, replaygain, winmmkeys, console
 
 # The good
 Plugins go here if they mostly work.
