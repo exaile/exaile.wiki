@@ -27,7 +27,7 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * Icecast Radio: Can't start playing from stream (TypeError)
 * Notify: `Invalid preferences widget: plugin/notify/attach_tray` on loading preferences page
 * Alarm clock: `Argument 0 does not allow None as a value` on disabling when an alarm is set
-* Mini Mode: Preferences → Controls: nothing shows up, instead error message: `AttributeError: 'ComboBox' object has no attribute 'set_text_column'`
+* Mini Mode: Preferences → Controls: nothing shows up, should it?
 * Enabling plugins "Preview device", "History":
   ```
 xlgui/preferences/__init__.py", line 164, in _load_plugin_pages
