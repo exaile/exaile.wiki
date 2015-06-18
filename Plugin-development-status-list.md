@@ -2,7 +2,7 @@ This site is related to [PyGI migration tasklist (GTK3 GStreamer 1.x)](https://g
 
 # The perfect
 Plugins that are thoroughly tested go here, if they never failed and hat no warnings or errors.
-* helloworld
+* helloworld, mainmenubutton
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
@@ -17,7 +17,6 @@ Plugins go here if they mostly work.
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
 * LastFM dynamic playlist: doesn't seem to work, but no errors/warnings
-* Main Menu Button: `TypeError: get_menu_position() takes exactly 3 arguments (5 given)` when opening and closing main menu
 * Playlist analyzer: does not display any open playlists
 * LyricsMania and Lyrics Wiki: both depend on Lyrics Viewer but there is no documentation for that and no way to force this dependency
 * LyricsMania and Lyrics Wiki: both give an error message on disabling
