@@ -45,7 +45,7 @@ TypeError: 'StockItem' object does not support indexing
 # The ugly
 Plugins go here if they can't be enabled at all, even if dependencies match.
 * IPython Console: does the description miss a dependency?
-* iPod Support: `could not import gobject (could not find _PyGObject_API object)`
+* iPod Support: `could not import gobject (could not find _PyGObject_API object)` since python-gpod is based on gtk2/gobject. Mixing gtk2 and gtk3 is not possible.
 * A-B Repeat: `'gi.repository.Gtk' object has no attribute 'Anchor'`
 * Desktop Cover: `'gtk.gdk.X11Screen' object has no attribute 'get_rgba_colormap'`
 * Drop Trayicon: `could not import gobject (could not find _PyGObject_API object)`
