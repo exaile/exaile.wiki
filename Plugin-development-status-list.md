@@ -7,7 +7,7 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
 * screensaverpause (works fine for me on gnome 3.16 / Fedora 22)
-* gnomemmkeys, karaoke, mono, replaygain, wikipedia, winmmkeys
+* gnomemmkeys, karaoke, mono, replaygain, wikipedia, winmmkeys, console
 
 # The good
 Plugins go here if they mostly work.
