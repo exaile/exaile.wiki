@@ -20,7 +20,7 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * Playlist analyzer: does not display any open playlists
 * LyricsMania and Lyrics Wiki: both depend on Lyrics Viewer but there is no documentation for that and no way to force this dependency
 * LyricsMania and Lyrics Wiki: both give an error message on disabling
-* Lyrics Viewer: `'LyricsViewer' object has no attribute 'style_handler'` when disabling plugin
+* Lyrics Viewer: UI is disabled
 * DAAP client: `IOError: [Errno 2] File or directory not found: '/path/to/datadir/daaphistory.dat'` when daap history file does not exist
 * Librivox: connection error, maybe API has changed?
 * Podcast: freezes when playing audio file from podcast
