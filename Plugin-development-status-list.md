@@ -28,13 +28,6 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * Notify: `Invalid preferences widget: plugin/notify/attach_tray` on loading preferences page
 * Alarm clock: `Argument 0 does not allow None as a value` on disabling when an alarm is set
 * Mini Mode: Preferences → Controls: nothing shows up, should it?
-* Enabling plugins "Preview device", "History":
-  ```
-xlgui/preferences/__init__.py", line 164, in _load_plugin_pages
-    stock_id[0], Gtk.IconSize.MENU)
-TypeError: 'StockItem' object does not support indexing
-  ```
-  When restarting exaile with one of these plugins enabled it will not open the preferences panel any more.
 * equalizer:
   * Doesn't scale vertically. Minimum height too much?
   * Preamp slider scroll in 10 dB increments.
@@ -58,4 +51,4 @@ Plugins go here if they can't be enabled at all, even if dependencies match.
 
 # The untested
 These plugins have not been tested.
-* amazoncovers, awn, bookmarks, cd, currentsong, grouptagger, jamendo, lastfmcovers, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper, xkeys
+* amazoncovers, awn, bookmarks, cd, currentsong, grouptagger, jamendo, lastfmcovers, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper, xkeys, previewdevice, history
