@@ -41,7 +41,7 @@ Plugins go here if they can't be enabled at all, even if dependencies match.
 * iPod Support: `could not import gobject (could not find _PyGObject_API object)` since python-gpod is based on gtk2/gobject. Mixing gtk2 and gtk3 is not possible.
 * A-B Repeat: `'gi.repository.Gtk' object has no attribute 'Anchor'`
 * Desktop Cover: `'gtk.gdk.X11Screen' object has no attribute 'get_rgba_colormap'`
-* Drop Trayicon: `could not import gobject (could not find _PyGObject_API object)`
+* Drop Trayicon: `could not import gobject (could not find _PyGObject_API object)`: needs to be ported, old python module "egg" does not exist any more for Gtk3
 * Contextual Info: `name 'webkit' is not defined` although pywebkitgtk package is installed (Fedora 22)
 * DAAP Server: `invalid syntax (server.py, line 16)`
 * Notifyosd: `GObject.__init__() takes exactly 0 arguments (1 given)`
