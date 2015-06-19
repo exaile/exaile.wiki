@@ -2,12 +2,12 @@ This site is related to [PyGI migration tasklist (GTK3 GStreamer 1.x)](https://g
 
 # The perfect
 Plugins that are thoroughly tested go here, if they never failed and hat no warnings or errors.
-* helloworld, mainmenubutton
+* helloworld, mainmenubutton, console
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
 * screensaverpause (works fine for me on gnome 3.16 / Fedora 22)
-* gnomemmkeys, karaoke, mono, wikipedia, replaygain, winmmkeys, console
+* gnomemmkeys, karaoke, mono, wikipedia, replaygain, winmmkeys, daapserver
 
 # The good
 Plugins go here if they mostly work.
@@ -42,8 +42,7 @@ Plugins go here if they can't be enabled at all, even if dependencies match.
 * A-B Repeat: `'gi.repository.Gtk' object has no attribute 'Anchor'`
 * Desktop Cover: `'gtk.gdk.X11Screen' object has no attribute 'get_rgba_colormap'`
 * Drop Trayicon: `could not import gobject (could not find _PyGObject_API object)`: needs to be ported, old python module "egg" does not exist any more for Gtk3
-* Contextual Info: `name 'webkit' is not defined` although pywebkitgtk package is installed (Fedora 22)
-* DAAP Server: `invalid syntax (server.py, line 16)`
+* Contextual Info: `IndexError: list index out of range` in `__init__.py`, line 384
 * Notifyosd: `GObject.__init__() takes exactly 0 arguments (1 given)`
 * On Screen Display: `could not convert type RectangleInt to GdkRectangle required for parameter 0`
 * Moodbar: `<DrawingArea object at 0x7f0c243f03c0 (GtkDrawingArea at 0x147a700)>: unknown signal name: expose-event`
