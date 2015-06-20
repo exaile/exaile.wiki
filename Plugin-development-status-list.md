@@ -21,7 +21,7 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * LyricsMania and Lyrics Wiki: both depend on Lyrics Viewer but there is no documentation for that and no way to force this dependency
 * Lyrics Viewer: UI is disabled
 * DAAP client: `IOError: [Errno 2] File or directory not found: '/path/to/datadir/daaphistory.dat'` when daap history file does not exist
-* Librivox: connection error, maybe API has changed?
+* Librivox: connection error, maybe API has changed?; UI needs to be ported to Gtk 3.x, is using deprecated stuff
 * Podcast: freezes when playing audio file from podcast
 * SomaFM Radio: Stuck at "Contacting SomaFM server…", unable to parse files from server
 * Icecast Radio: Can't start playing from stream (TypeError)
