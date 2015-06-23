@@ -23,12 +23,12 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
     * [ ] Remaining features to port: waveform, darken.
   * [ ] Refactor code to make it easier to use different visualisations and cache formats.
   * [ ] Future: Split off the Gst1 Moodbar code from Clementine and turn it into a library or executable. Have code, need to publish.
-* [ ] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError` or `UnicodeEncodeError`. Known occurrences:
+* [x] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError` or `UnicodeEncodeError`. Known occurrences:
   * [x] Files panel (xlgui/panel/files)
   * [x] Track info area (xlgui/widgets/info)
   * [x] Saving tracklists at exit
-  * [ ] strxfrm used a few times in preferences/{\__init__,plugin} - probably easiest to test with non-latin locale
-  * [ ] Lyrics plugin
+  * [x] strxfrm used a few times in preferences/{\__init__,plugin} - probably easiest to test with non-latin locale
+  * [x] Lyrics plugin
 
 #### Stuff @virtuald is doing
 * [X] Look at the [patch](https://github.com/thiblahute/exaile/commit/d6e0a1587b3329c0dcdb5d5a0ae8f71fa51bf149) from @thiblahute to see if it has useful fixes
