@@ -2,7 +2,7 @@ This site is related to [PyGI migration tasklist (GTK3 GStreamer 1.x)](https://g
 
 # The perfect
 Plugins that are thoroughly tested go here, if they never failed and hat no warnings or errors.
-* console, helloworld, mainmenubutton, winmmkeys
+* bpm, console, helloworld, mainmenubutton, winmmkeys
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
@@ -11,7 +11,6 @@ Plugins go here if no issues were found but they were not thoroughly tested.
 # The good
 Plugins go here if they mostly work.
 * Enabling AudioScrobbler: Preferences Page: `TypeError: Gtk.CellLayout.pack_start() takes exactly 3 arguments (5 given)`
-* bpm: Layout messed up. Uses deprecated stuff (e.g. VBox, Widget.size_request).
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
