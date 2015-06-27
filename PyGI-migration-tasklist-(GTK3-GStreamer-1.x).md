@@ -65,7 +65,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 #### GtkBuilder/Glade file migration to 3.x:
 * [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
-* [X] Plugins complete: GroupTagger, LyricsWiki
+* [X] Plugins complete: GroupTagger, LyricsWiki, BPM
 * [ ] Add more glade implementations to replace handcoded stuff?
   * [ ] [@genodeftest](https://github.com/genodeftest) would like to help with glade if you tell him what to do
 
