@@ -7,6 +7,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * Documentations: [GTK+](https://developer.gnome.org/gtk3/stable/index.html), [PyGI-Gtk](https://lazka.github.io/pgi-docs/#Gtk-3.0)
 * Converting files to Gtk3: [pygi-convert.sh](https://git.gnome.org/browse/pygobject/tree/pygi-convert.sh)
   * [I ran this on the whole tree](https://github.com/exaile/exaile/pull/91)
+* A GStreamer debugger is in the works: http://www.cookandcommit.eu/2015/06/gstreamer-debugger-introduction.html
 
 ### Work
 
