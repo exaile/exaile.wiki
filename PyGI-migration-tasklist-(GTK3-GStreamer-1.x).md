@@ -87,6 +87,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 ### Bugs we're aware of
 * [ ] Some plugins are broken, see [Plugin development status list](https://github.com/exaile/exaile/wiki/Plugin-development-status-list) for details
+* [ ] Empty Collections panel (from searching for a nonexistent track) has a blank tooltip.
 * [ ] Audio seek bar doesn't work
   * Doesn't seem to be receiving mouse events, probably needs to be placed in an EventBox, Gtk3 seems to be stricter about that sort of thing
   * Replace GtkProgressBar by a GtkScale?
