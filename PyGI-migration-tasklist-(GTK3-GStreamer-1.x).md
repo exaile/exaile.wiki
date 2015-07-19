@@ -38,7 +38,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [X] Double-clicking cover doesn't work
 * [X] segfault on Linux when using the `View -> Columns` menu item
 * [X] Smart Playlist editor is broken
-* [ ] Audio seek bar doesn't work
+* [X] Audio seek bar doesn't work
   * Doesn't seem to be receiving mouse events, probably needs to be placed in an EventBox, Gtk3 seems to be stricter about that sort of thing
   * Replace GtkProgressBar by a GtkScale? NO. 
 * [ ] Porting some widgets to use the template thing
