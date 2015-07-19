@@ -38,14 +38,15 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [X] Double-clicking cover doesn't work
 * [X] segfault on Linux when using the `View -> Columns` menu item
 * [X] Smart Playlist editor is broken
+* [ ] Audio seek bar doesn't work
+  * Doesn't seem to be receiving mouse events, probably needs to be placed in an EventBox, Gtk3 seems to be stricter about that sort of thing
+  * Replace GtkProgressBar by a GtkScale? NO. 
 * [ ] Porting some widgets to use the template thing
-* [ ] Fix Unified engine (works on Linux & Windows for sjohannes, somewhat broken for virtuald)
-* [ ] Fix Normal engine (maybe)
-* [ ] Fix Unified engine quirks
-  * [ ] Doesn't always transition tracks for me
-* [ ] Rewrite the audio system (keeping only one engine)?
-* [ ] Ensure that audio outputs can still be switched on the fly
-  * [ ] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
+* [ ] Rewrite the audio system
+  * Removing normal/unified engine distinctions, only one engine remains
+  * Supports all the things
+  * [ ] Ensure that audio outputs can still be switched on the fly
+    * [ ] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
 * [ ] Make sure that multiple audio outputs still work (Preview device)
 
 #### Stuff @fidencio is doing:
@@ -88,9 +89,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 ### Bugs we're aware of
 * [ ] Some plugins are broken, see [Plugin development status list](https://github.com/exaile/exaile/wiki/Plugin-development-status-list) for details
 * [ ] Empty Collections panel (from searching for a nonexistent track) has a blank tooltip.
-* [ ] Audio seek bar doesn't work
-  * Doesn't seem to be receiving mouse events, probably needs to be placed in an EventBox, Gtk3 seems to be stricter about that sort of thing
-  * Replace GtkProgressBar by a GtkScale?
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
   * [ ] Doesn't seem to work in GTK 3.16+
 * [ ] Shuffle and Repeat buttons don't show the popup menu.
