@@ -36,7 +36,7 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 # The ugly
 Plugins go here if they can't be enabled at all, even if dependencies match.
 * IPython Console: does the description miss a dependency?
-* iPod Support: `could not import gobject (could not find _PyGObject_API object)` since python-gpod is based on gtk2/gobject. Mixing gtk2 and gtk3 is not possible.
+* iPod Support: `could not import gobject (could not find _PyGObject_API object)` since python-gpod is based on gtk2/gobject. Mixing gtk2 and gtk3 is not possible. On the [gpod website](http://www.gtkpod.org/wiki/Home) you can find GtkPod which supports Gtk3 from its 2.1.x series. It is written in C/C++ so we need bindings.
 * A-B Repeat: `'gi.repository.Gtk' object has no attribute 'Anchor'`
 * Desktop Cover: `'gtk.gdk.X11Screen' object has no attribute 'get_rgba_colormap'`
 * Drop Trayicon: `could not import gobject (could not find _PyGObject_API object)`: needs to be ported, old python module "egg" does not exist any more for Gtk3
