@@ -88,6 +88,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Code: deprecation of some ui properties like xalign, yalign, xpad, ypad (not everywhere)
 * [ ] glade files: GtkTable is deprecated, replace it (this includes some work in python code)
 * [ ] `TypeError: get_menu_position() takes exactly 3 arguments (5 given)` when activating tray menu on Gtk 3.16 due to API break. See #112 for a possible solution and more details.
+* [ ] Update documentation and special files like README and INSTALLATION
 
 ### Bugs we're aware of
 * [ ] Some plugins are broken, see [Plugin development status list](https://github.com/exaile/exaile/wiki/Plugin-development-status-list) for details
