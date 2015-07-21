@@ -15,8 +15,9 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [x] UI launches now via pygtkcompat.
 * [x] Review, fix, and test the mass-rename branch.
 * [x] Decrease size of tracklist tabs.
-  * [ ] The default font in Windows is too large (Tahoma bold 13pt). Possible to use Windows default?
+  * [ ] The default font in Windows is too wide (Tahoma bold 10pt). Maybe force non-bold?
   * [ ] We've actually increased the padding size on themes that don't have crazy padding. Can we use the smaller value?
+  * [ ] If the tab bar is moved to the left/right, it looks terrible.
 * [x] Decrease size of panel tabs.
 * [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work. [(Some explanation; see first quote.)](https://github.com/exaile/exaile/pull/101#issuecomment-110265566)
 * [ ] Rewrite Moodbar - WIP in `new-moodbar` branch.
