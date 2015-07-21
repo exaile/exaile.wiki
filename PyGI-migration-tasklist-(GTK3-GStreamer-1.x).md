@@ -19,7 +19,8 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * [ ] We've actually increased the padding size on themes that don't have crazy padding. Can we use the smaller value?
   * [ ] If the tab bar is moved to the left/right, it looks terrible.
 * [x] Decrease size of panel tabs.
-* [ ] Fix re-emitting events: `x.emit('...', e)` doesn't work. [(Some explanation; see first quote.)](https://github.com/exaile/exaile/pull/101#issuecomment-110265566)
+* [ ] Fix re-emitting events: `x.emit('...', e)`
+  * Easy to fix: just do `x.emit('...', e.get())` and it should work... 
 * [ ] Rewrite Moodbar - WIP in `new-moodbar` branch.
   * [x] Port to Cairo.
     * [ ] Remaining features to port: waveform, darken.
