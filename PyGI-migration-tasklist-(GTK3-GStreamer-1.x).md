@@ -66,6 +66,8 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * partially done, see above
 
 ### Stuff nobody is doing yet
+* [ ] Update documentation and special files like README and INSTALLATION
+* [ ] Fix Windows installer to use the [all-in-one installer](http://sourceforge.net/projects/pygobjectwin32/files/)
 
 #### GtkBuilder/Glade file migration to 3.x:
 * [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
@@ -74,21 +76,18 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * [ ] [@genodeftest](https://github.com/genodeftest) would like to do some glade work if you tell him what to do
 
 #### GStreamer
-
+* [ ] Update installation docs, remove 0.10 references
 
 #### GTK3
 * [x] Fix the IPython Console plugin.
   * [ ] Prefs still broken.
 * [ ] Pixmap is gone: OSD, xlgui/icons
-* [ ] Fix Windows installer to use the [all-in-one installer](http://sourceforge.net/projects/pygobjectwin32/files/)
-* [ ] Update installation docs, remove 0.10 references
 * [ ] Stock items are [deprecated](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub)... might want to put this off for a while
 * [ ] GtkImageMenuItem has been deprecated in Gtk 3.10. Get rid of its usage or build a replacement
 * [ ] Code: Deprecation of GtkHBox, GtkVBox, GtkHButtonBox, GtkVButtonBox, GtkTable, GtkHSeparator, GtkVSeparator, GtkHScale, GtkVScale, GtkHPaned, GtkVPaned, GtkAlignment, GtkStock (including stock icons), GtkComboBoxEntry
 * [ ] Code: deprecation of some ui properties like xalign, yalign, xpad, ypad (not everywhere)
 * [ ] glade files: GtkTable is deprecated, replace it (this includes some work in python code)
 * [ ] `TypeError: get_menu_position() takes exactly 3 arguments (5 given)` when activating tray menu on Gtk 3.16 due to API break. See #112 for a possible solution and more details.
-* [ ] Update documentation and special files like README and INSTALLATION
 
 ### Bugs we're aware of
 * [ ] Some plugins are broken, see [Plugin development status list](https://github.com/exaile/exaile/wiki/Plugin-development-status-list) for details
