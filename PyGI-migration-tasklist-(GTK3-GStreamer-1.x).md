@@ -20,7 +20,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * [ ] If the tab bar is moved to the left/right, it looks terrible.
 * [x] Decrease size of panel tabs.
 * [ ] Fix re-emitting events: `x.emit('...', e)`
-  * Easy to fix: just do `x.emit('...', e.get())` and it should work... 
+  * Easy to fix: just do `x.emit('...', e.copy())` and it should work... 
 * [ ] Rewrite Moodbar - WIP in `new-moodbar` branch.
   * [x] Port to Cairo.
     * [ ] Remaining features to port: waveform, darken.
