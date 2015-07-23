@@ -19,8 +19,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * [ ] We've actually increased the padding size on themes that don't have crazy padding. Can we use the smaller value?
   * [ ] If the tab bar is moved to the left/right, it looks terrible.
 * [x] Decrease size of panel tabs.
-* [ ] Fix re-emitting events: `x.emit('...', e)`
-  * Easy to fix: just do `x.emit('...', e.copy())` and it should work... 
 * [ ] Rewrite Moodbar - WIP in `new-moodbar` branch.
   * [x] Port to Cairo.
     * [ ] Remaining features to port: waveform, darken.
@@ -43,6 +41,9 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [X] Audio seek bar doesn't work
   * Doesn't seem to be receiving mouse events, probably needs to be placed in an EventBox, Gtk3 seems to be stricter about that sort of thing
   * Replace GtkProgressBar by a GtkScale? NO. 
+* [x] Fix re-emitting events: `x.emit('...', e)`
+  * Easy to fix: just do `x.emit('...', e.copy())` and it should work...
+  * see dac2c9b58de0da2a27b8d603d963563de332edc4
 * [ ] Porting some widgets to use the template thing
 * [ ] Rewrite the audio system
   * Removing normal/unified engine distinctions, only one engine remains
