@@ -114,7 +114,7 @@ AttributeError: 'NoneType' object has no attribute 'get_width'
 
 ## Encoding issues
 
-PyGTK and pygtkcompat set the system default encoding (`sys.getdefaultencoding()`) to `utf-8`. Since moving to pure PyGI, we are getting the original value, which in sjohannes's system is `ascii` (even though the locale uses utf-8). This causes problems with `locale.strxfrm` ([Python bug](https://bugs.python.org/issue2481) reported in 2008) and `str.decode`, and maybe other things.
+PyGTK and pygtkcompat set the system default encoding (`sys.getdefaultencoding()`) to `utf-8`. Since moving to pure PyGI, we are getting the original value, which in sjohannes's system is `ascii` (even though the locale uses utf-8). This causes problems with `locale.strxfrm` ([Python bug](https://bugs.python.org/issue2481) reported in 2008) and `str.decode`, and maybe other things. This often breaks exaile if loading a playlist containing one single non-ascii character.
 
     >>> import locale, sys
     >>> sys.getdefaultencoding()
