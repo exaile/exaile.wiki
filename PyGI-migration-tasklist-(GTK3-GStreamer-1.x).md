@@ -45,11 +45,11 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * Easy to fix: just do `x.emit('...', e.copy())` and it should work...
   * see dac2c9b58de0da2a27b8d603d963563de332edc4
 * [ ] Porting some widgets to use the template thing
-* [ ] Rewrite the audio system
+* [X] Rewrite the audio system
   * Removing normal/unified engine distinctions, only one engine remains
   * Supports all the things
-  * [ ] Ensure that audio outputs can still be switched on the fly
-    * [ ] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
+  * [X] Ensure that audio outputs can still be switched on the fly
+    * [X] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
 * [ ] Make sure that multiple audio outputs still work (Preview device)
 
 #### Stuff @fidencio is doing:
