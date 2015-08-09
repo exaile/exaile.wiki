@@ -50,7 +50,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * Supports all the things
   * [X] Ensure that audio outputs can still be switched on the fly
     * [X] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
-* [ ] Make sure that multiple audio outputs still work (Preview device)
+* [X] Make sure that multiple audio outputs still work (Preview device)
 
 #### Stuff @fidencio is doing:
 * [x] right click on file, Properties doesn't load (bad glade UI file)
