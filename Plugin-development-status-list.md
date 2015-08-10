@@ -2,15 +2,16 @@ This site is related to [PyGI migration tasklist (GTK3 GStreamer 1.x)](https://g
 
 # The perfect
 Plugins that are thoroughly tested go here, if they never failed and hat no warnings or errors.
-* bpm, console, helloworld, mainmenubutton, winmmkeys
+* bpm, console, helloworld, history, mainmenubutton, winmmkeys
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
-* daapserver, gnomemmkeys, karaoke, mono, screensaverpause, wikipedia, replaygain
+* daapserver, gnomemmkeys, karaoke, mono, podcast, screensaverpause, somafm, wikipedia, replaygain
 
 # The good
 Plugins go here if they mostly work.
 * Enabling AudioScrobbler: Preferences Page: `TypeError: Gtk.CellLayout.pack_start() takes exactly 3 arguments (5 given)`
+* previewdevice: UI is not pretty, but it functions
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
@@ -20,8 +21,6 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * Lyrics Viewer: UI is disabled
 * DAAP client: `IOError: [Errno 2] File or directory not found: '/path/to/datadir/daaphistory.dat'` when daap history file does not exist
 * Librivox: connection error, maybe API has changed?; UI needs to be ported to Gtk 3.x, is using deprecated stuff
-* Podcast: freezes when playing audio file from podcast
-* SomaFM Radio: Stuck at "Contacting SomaFM server…", unable to parse files from server
 * Icecast Radio: Can't start playing from stream (TypeError)
 * Notify: `Invalid preferences widget: plugin/notify/attach_tray` on loading preferences page
 * Alarm clock: `Argument 0 does not allow None as a value` on disabling when an alarm is set
@@ -52,4 +51,4 @@ This mostly affects plugins which depend on external libraries not yet ready for
 
 # The untested
 These plugins have not been tested.
-* amazoncovers, awn, bookmarks, cd, currentsong, grouptagger, jamendo, lastfmcovers, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper, previewdevice, history
+* amazoncovers, awn, bookmarks, cd, currentsong, grouptagger, jamendo, lastfmcovers, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper
