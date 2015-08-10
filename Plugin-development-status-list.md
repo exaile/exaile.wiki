@@ -6,7 +6,7 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
-* daapserver, gnomemmkeys, karaoke, lastfmcovers, mono, podcast, screensaverpause, somafm, wikipedia, replaygain
+* cd, daapserver, gnomemmkeys, karaoke, lastfmcovers, mono, podcast, screensaverpause, somafm, wikipedia, replaygain
 
 # The good
 Plugins go here if they mostly work.
@@ -51,4 +51,4 @@ This mostly affects plugins which depend on external libraries not yet ready for
 
 # The untested
 These plugins have not been tested.
-* amazoncovers, awn, bookmarks, cd, currentsong, grouptagger, jamendo, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper
+* amazoncovers, awn, bookmarks, currentsong, grouptagger, jamendo, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper
