@@ -52,6 +52,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * [X] Ensure that audio outputs can still be switched on the fly
     * [X] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
 * [X] Make sure that multiple audio outputs still work (Preview device)
+  * [X] [Patch for directsoundsink plugin to support setting the device](https://bugzilla.gnome.org/show_bug.cgi?id=753670)
 
 #### Stuff @fidencio is doing:
 * [x] right click on file, Properties doesn't load (bad glade UI file)
