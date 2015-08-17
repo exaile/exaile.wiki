@@ -45,7 +45,7 @@ These plugins have not been tested.
 * amazoncovers, awn, bookmarks, currentsong, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper
 
 ## The parking lot
-These plugins will be removed from Exaile, as it would take significant effort to fix them.
+These plugins will be removed from Exaile and added to the [parking lot](https://github.com/exaile/exaile-plugin-parking-lot), as it would take significant effort to fix them.
 
 This mostly affects plugins which depend on external libraries not yet ready for Gtk+ 3.x. Need upstream fixes or replacements.
 * iPod Support: `could not import gobject (could not find _PyGObject_API object)` since python-gpod is based on gtk2/gobject. Mixing gtk2 and gtk3 is not possible. On the [gpod website](http://www.gtkpod.org/wiki/Home) you can find GtkPod which supports Gtk3 from its 2.1.x series. It is written in C/C++ so we need bindings.
