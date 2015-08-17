@@ -33,7 +33,6 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 
 # The ugly
 Plugins go here if they can't be enabled at all, even if dependencies match.
-* Contextual Info: `IndexError: list index out of range` in `__init__.py`, line 384
 * Notifyosd: `GObject.__init__() takes exactly 0 arguments (1 given)`
 * On Screen Display: `could not convert type RectangleInt to GdkRectangle required for parameter 0`
 * Moodbar: `<DrawingArea object at 0x7f0c243f03c0 (GtkDrawingArea at 0x147a700)>: unknown signal name: expose-event`
@@ -46,6 +45,7 @@ These plugins have not been tested.
 These plugins will be removed from Exaile and added to the [parking lot](https://github.com/exaile/exaile-plugin-parking-lot), as it would take significant effort to fix them.
 
 This mostly affects plugins which depend on external libraries not yet ready for Gtk+ 3.x. Need upstream fixes or replacements.
+* Contextual Info: written for an older version of webkit, plus depends on Gtk styles in a way that is now deprecated and will be difficult to support going forward. Needs a bit of love.
 * iPod Support: `could not import gobject (could not find _PyGObject_API object)` since python-gpod is based on gtk2/gobject. Mixing gtk2 and gtk3 is not possible. On the [gpod website](http://www.gtkpod.org/wiki/Home) you can find GtkPod which supports Gtk3 from its 2.1.x series. It is written in C/C++ so we need bindings.
 * Drop Trayicon: `could not import gobject (could not find _PyGObject_API object)`: needs to be ported, old python module "egg" does not exist any more for Gtk3
 * exfalso: plugin is completely outdated.
