@@ -6,7 +6,7 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
-* cd, daapserver, grouptagger, gnomemmkeys, icecast, jamendo, karaoke, lastfmcovers, mono, playlistanalyzer, podcast, screensaverpause, somafm, wikipedia, replaygain
+* cd, daapserver, desktopcover, grouptagger, gnomemmkeys, icecast, jamendo, karaoke, lastfmcovers, mono, playlistanalyzer, podcast, screensaverpause, somafm, wikipedia, replaygain
 
 # The good
 Plugins go here if they mostly work.
@@ -33,7 +33,6 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 # The ugly
 Plugins go here if they can't be enabled at all, even if dependencies match.
 * A-B Repeat: `'gi.repository.Gtk' object has no attribute 'Anchor'`
-* Desktop Cover: `'gtk.gdk.X11Screen' object has no attribute 'get_rgba_colormap'`
 * Contextual Info: `IndexError: list index out of range` in `__init__.py`, line 384
 * Notifyosd: `GObject.__init__() takes exactly 0 arguments (1 given)`
 * On Screen Display: `could not convert type RectangleInt to GdkRectangle required for parameter 0`
