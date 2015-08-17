@@ -12,6 +12,7 @@ Plugins go here if no issues were found but they were not thoroughly tested.
 Plugins go here if they mostly work.
 * Enabling AudioScrobbler: Preferences Page: `TypeError: Gtk.CellLayout.pack_start() takes exactly 3 arguments (5 given)`
 * previewdevice: UI is not pretty, but it functions
+* A-B Repeat: I *think* it works... the control interface for it isn't particularly intuitive, and I couldn't get it to actually repeat anything. But, no errors anymore.
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
@@ -32,7 +33,6 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 
 # The ugly
 Plugins go here if they can't be enabled at all, even if dependencies match.
-* A-B Repeat: `'gi.repository.Gtk' object has no attribute 'Anchor'`
 * Contextual Info: `IndexError: list index out of range` in `__init__.py`, line 384
 * Notifyosd: `GObject.__init__() takes exactly 0 arguments (1 given)`
 * On Screen Display: `could not convert type RectangleInt to GdkRectangle required for parameter 0`
