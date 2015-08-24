@@ -100,6 +100,8 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Shuffle and Repeat buttons don't show the popup menu.
   * they could be replaced by a GtkPopover with GtkPopoverMenu
 * [X] Rating bar in context menu of tracks does not work (GdkEvent stuff)
+* [ ] Tag editor: the "apply to all" toggle buttons are too large.
+* [ ] In tag editor, the "apply to all" checkbutton icons are too large
 * [ ] Transparency doesn't work
 * [ ] {get,set}_data - gone, see 
 * [ ] xlgui/preferences/widgets: enable_model_drag_{source,dest} - may need Gtk.TargetEntry.new
