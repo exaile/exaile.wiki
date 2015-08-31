@@ -6,7 +6,7 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
-* cd, daapserver, desktopcover, grouptagger, gnomemmkeys, icecast, jamendo, karaoke, lastfmcovers, mono, playlistanalyzer, podcast, screensaverpause, somafm, wikipedia, replaygain
+* cd, daapserver, desktopcover, grouptagger, gnomemmkeys, icecast, jamendo, karaoke, keybinder, lastfmcovers, mono, playlistanalyzer, podcast, screensaverpause, somafm, wikipedia, replaygain
 
 # The good
 Plugins go here if they mostly work.
@@ -50,4 +50,3 @@ This mostly affects plugins which depend on external libraries not yet ready for
 * Drop Trayicon: `could not import gobject (could not find _PyGObject_API object)`: needs to be ported, old python module "egg" does not exist any more for Gtk3
 * exfalso: plugin is completely outdated.
 * xkeys: requires python module `mmkeys` which does not exist on `[PyPI](https://pypi.python.org/)`. On its current [Website](https://codingteam.net/project/mmkeys-f) it looks like it depends on PyGtk so it can only be used in Gtk+ 2.x
-
