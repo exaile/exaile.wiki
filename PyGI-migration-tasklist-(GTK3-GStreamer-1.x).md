@@ -138,3 +138,18 @@ PyGTK and pygtkcompat set the system default encoding (`sys.getdefaultencoding()
     '\x0c\x01\x11\x01\t'
     >>> u'\xe4'.encode('utf-8').decode()
     u'\xe4'
+
+The above is currently true for Python 2.7x ie, site.py sets default to 'ascii' and sys.getdefaultencoding() returns the same value without importing gtk.  Changing site.py default to 'utf-8' is a potential workaround; the above sequence will then return 'utf-8' or whatever is set as default and works as long as related tools/IDEs are also set for the same default encoding.
+
+Python 3.x does not have the setencoding() function in site.py and returns the default locale as the encoding with no fiddling.
+
+    $ python3.4
+    Python 3.4.3 (default, May 31 2015, 20:31:02) 
+    [GCC 4.9.2] on linux
+    Type "help", "copyright", "credits" or "license" for more information.
+    >>> import sys
+    >>> sys.getdefaultencoding()
+    'utf-8'
+    >>> 
+
+Note this isn't new, the same problem exists on Trac if there's a non-ascii character in a git commit message; the timeline view will blow up with the same "ordinal not in range(128)" error.
