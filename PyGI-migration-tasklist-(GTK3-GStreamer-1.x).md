@@ -53,6 +53,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
     * [X] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
 * [X] Make sure that multiple audio outputs still work (Preview device)
   * [X] [Patch for directsoundsink plugin to support setting the device](https://bugzilla.gnome.org/show_bug.cgi?id=753670)
+* [X] {get,set}_data - gone, see
 
 #### Stuff @fidencio is doing:
 * [x] right click on file, Properties doesn't load (bad glade UI file)
@@ -93,6 +94,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] `TypeError: get_menu_position() takes exactly 3 arguments (5 given)` when activating tray menu on Gtk 3.16 due to API break. See #112 for a possible solution and more details.
 
 ### Bugs we're aware of
+* [ ] Playlist search freezes (regression introduced?)
 * [ ] Some plugins are broken, see [Plugin development status list](https://github.com/exaile/exaile/wiki/Plugin-development-status-list) for details
 * [ ] Empty Collections panel (from searching for a nonexistent track) has a blank tooltip.
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
@@ -102,8 +104,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [X] Rating bar in context menu of tracks does not work (GdkEvent stuff)
 * [ ] Tag editor: the "apply to all" toggle buttons are too large.
 * [ ] In tag editor, the "apply to all" checkbutton icons are too large
-* [ ] Transparency doesn't work
-* [ ] {get,set}_data - gone, see 
+* [ ] Transparency doesn't work 
 * [ ] xlgui/preferences/widgets: enable_model_drag_{source,dest} - may need Gtk.TargetEntry.new
 * [X] Scrolling on Mute button does not change volume
 * [ ] ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
