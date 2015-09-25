@@ -98,7 +98,9 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Some plugins are broken, see [Plugin development status list](https://github.com/exaile/exaile/wiki/Plugin-development-status-list) for details
 * [ ] Empty Collections panel (from searching for a nonexistent track) has a blank tooltip.
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
-  * [ ] Doesn't seem to work in GTK 3.16+
+  * [X] Most of the issues are fixed.
+  * [ ] Drag icon (when dragging multiple albums) causes an error.
+  * [ ] If a track is dropped from outside Exaile (tested with Windows Explorer) and then played, Exaile freezes.
 * [ ] Shuffle and Repeat buttons don't show the popup menu.
   * they could be replaced by a GtkPopover with GtkPopoverMenu
 * [X] Rating bar in context menu of tracks does not work (GdkEvent stuff)
