@@ -100,7 +100,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
   * [X] Most of the issues are fixed.
   * [ ] Drag icon (when dragging multiple albums) causes an error.
-  * [ ] If a track is dropped from outside Exaile (tested with Windows Explorer) and then played, Exaile freezes.
 * [ ] Shuffle and Repeat buttons don't show the popup menu.
   * they could be replaced by a GtkPopover with GtkPopoverMenu
 * [X] Rating bar in context menu of tracks does not work (GdkEvent stuff)
