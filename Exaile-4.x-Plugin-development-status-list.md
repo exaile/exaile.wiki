@@ -48,4 +48,4 @@ This mostly affects plugins which depend on external libraries not yet ready for
 * iPod Support: `could not import gobject (could not find _PyGObject_API object)` since python-gpod is based on gtk2/gobject. Mixing gtk2 and gtk3 is not possible. On the [gpod website](http://www.gtkpod.org/wiki/Home) you can find GtkPod which supports Gtk3 from its 2.1.x series. It is written in C/C++ so we need bindings.
 * Drop Trayicon: `could not import gobject (could not find _PyGObject_API object)`: needs to be ported, old python module "egg" does not exist any more for Gtk3
 * exfalso: plugin is completely outdated.
-* xkeys: requires python module `mmkeys` which does not exist on `[PyPI](https://pypi.python.org/)`. On its current [Website](https://codingteam.net/project/mmkeys-f) it looks like it depends on PyGtk so it can only be used in Gtk+ 2.x
+* xkeys: [Depends on PyGtk](https://codingteam.net/project/mmkeys-f). Largely obsoleted by keybinder.
