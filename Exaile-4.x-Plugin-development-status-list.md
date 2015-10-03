@@ -6,19 +6,18 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
-* cd, daapserver, desktopcover, grouptagger, gnomemmkeys, icecast, jamendo, karaoke, keybinder, lastfmcovers, mono, playlistanalyzer, podcast, screensaverpause, somafm, wikipedia
+* cd, daapserver, desktopcover, grouptagger, gnomemmkeys, icecast, jamendo, karaoke, keybinder, lastfmcovers, lyricsmania, lyricswiki, mono, playlistanalyzer, podcast, screensaverpause, somafm, wikipedia
 
 # The good
 Plugins go here if they mostly work.
 * Enabling AudioScrobbler: Preferences Page: `TypeError: Gtk.CellLayout.pack_start() takes exactly 3 arguments (5 given)`
-* previewdevice: UI is not pretty, but it functions
+* previewdevice: UI is not pretty (box sizes change when seeking), but it functions
 * A-B Repeat: I *think* it works... the control interface for it isn't particularly intuitive, and I couldn't get it to actually repeat anything. But, no errors anymore.
+* Lyrics Viewer: textview doesn't expand
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
 * LastFM dynamic playlist: doesn't seem to work, but no errors/warnings
-* LyricsMania and Lyrics Wiki: both depend on Lyrics Viewer but there is no documentation for that and no way to force this dependency
-* Lyrics Viewer: UI is disabled
 * DAAP client: `IOError: [Errno 2] File or directory not found: '/path/to/datadir/daaphistory.dat'` when daap history file does not exist
 * Librivox: connection error, maybe API has changed?; UI needs to be ported to Gtk 3.x, is using deprecated stuff
 * Notify: `Invalid preferences widget: plugin/notify/attach_tray` on loading preferences page
