@@ -3,7 +3,7 @@ Check out our progress on the ['gi' branch](https://github.com/exaile/exaile/tre
 Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 ### Helpful thoughts
-* On GTK 3.14+, hit CTRL-SHIFT-D or CTRL-SHIFT-I to bring up GtkInspector to help debug UI problems
+* On GTK 3.14+, hit CTRL-SHIFT-D or CTRL-SHIFT-I to bring up GtkInspector to help debug UI problems. If the hotkeys don't work, run Exaile with `GTK_DEBUG=interactive`.
 * Documentations: [GTK+](https://developer.gnome.org/gtk3/stable/index.html), [PyGI-Gtk](https://lazka.github.io/pgi-docs/#Gtk-3.0). Alternatively you can install [devhelp](https://wiki.gnome.org/Apps/Devhelp) from your favorite linux distribution package manager.
 * Converting files to Gtk3: [pygi-convert.sh](https://git.gnome.org/browse/pygobject/tree/pygi-convert.sh)
   * [I ran this on the whole tree](https://github.com/exaile/exaile/pull/91)
