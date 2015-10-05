@@ -85,6 +85,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 #### GTK3
 * [x] Fix the IPython Console plugin.
   * [ ] Prefs still broken.
+* [ ] "Collection is empty" message should be centered vertically.
 * [ ] Pixmap is gone: OSD, xlgui/icons
 * [ ] Stock items are [deprecated](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub)... might want to put this off for a while
 * [ ] GtkImageMenuItem has been deprecated in Gtk 3.10. Get rid of its usage or build a replacement
