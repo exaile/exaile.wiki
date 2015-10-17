@@ -12,25 +12,16 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 ### Work
 
 #### Stuff @sjohannes is doing
-* [x] UI launches now via pygtkcompat.
-* [x] Review, fix, and test the mass-rename branch.
 * [x] Decrease size of tracklist tabs.
   * [ ] The default font in Windows is too wide (Tahoma bold 10pt). Maybe force non-bold?
   * [ ] We've actually increased the padding size on themes that don't have crazy padding. Can we use the smaller value?
   * [ ] If the tab bar is moved to the left/right, it looks terrible.
-* [x] Decrease size of panel tabs.
 * [ ] Rewrite Moodbar - WIP in `new-moodbar` branch.
-  * [x] Port to Cairo.
-    * [ ] Remaining features to port: waveform, darken.
+  * [ ] Port to Cairo. Basic functionality done, missing the "generating moodbar" animation.
+    * Features that likely won't make it to 4.0: waveform, darken.
   * [ ] Refactor code to make it easier to use different visualisations and cache formats.
   * [ ] Future: Split off the Gst1 Moodbar code from Clementine and turn it into a library or executable. Have code, need to publish.
-* [x] Check effects of not having utf-8 as `sys.getdefaultencoding()` (see *Encoding issues* below). Symptom: `UnicodeDecodeError` or `UnicodeEncodeError`. Known occurrences:
-  * [x] Files panel (xlgui/panel/files)
-  * [x] Track info area (xlgui/widgets/info)
-  * [x] Saving tracklists at exit
-  * [x] strxfrm used a few times in preferences/{\__init__,plugin} - probably easiest to test with non-latin locale
-  * [x] Lyrics plugin
-* [x] Experimental [VLC engine](https://github.com/exaile/exaile/compare/gi...sjohannes:vlc).
+* [x] Experimental [VLC engine](https://github.com/exaile/exaile/compare/gi...sjohannes:vlc), just to evaluate the engine API.
 
 #### Stuff @virtuald is doing
 * [X] Look at the [patch](https://github.com/thiblahute/exaile/commit/d6e0a1587b3329c0dcdb5d5a0ae8f71fa51bf149) from @thiblahute to see if it has useful fixes
@@ -83,8 +74,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Update installation docs, remove 0.10 references
 
 #### GTK3
-* [x] Fix the IPython Console plugin.
-  * [ ] Prefs still broken.
 * [ ] "Collection is empty" message should be centered vertically.
 * [ ] Pixmap is gone: OSD, xlgui/icons
 * [ ] Stock items are [deprecated](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub)... might want to put this off for a while
