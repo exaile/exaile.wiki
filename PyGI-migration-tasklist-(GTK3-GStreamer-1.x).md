@@ -74,7 +74,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Update installation docs, remove 0.10 references
 
 #### GTK3
-* [ ] "Collection is empty" message should be centered vertically.
 * [ ] Pixmap is gone: OSD, xlgui/icons
 * [ ] Stock items are [deprecated](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub)... might want to put this off for a while
 * [ ] GtkImageMenuItem has been deprecated in Gtk 3.10. Get rid of its usage or build a replacement
@@ -100,6 +99,7 @@ Traceback (most recent call last):
 AttributeError: 'NoneType' object has no attribute 'get_width'
 ```
 
+* [X] "Collection is empty" message should be centered vertically.
 * [X] Rating bar in context menu of tracks does not work (GdkEvent stuff)
 * [X] Scrolling on Mute button does not change volume
 * [X] Empty Collections panel (from searching for a nonexistent track) has a blank tooltip.
