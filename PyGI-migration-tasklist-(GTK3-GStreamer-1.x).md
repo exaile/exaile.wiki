@@ -110,7 +110,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] xlgui/preferences/widgets: enable_model_drag_{source,dest} - may need Gtk.TargetEntry.new
 * [X] Scrolling on Mute button does not change volume
 * [ ] ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
-* [ ] Reading WAV metadata is broken, (re-)scanning collection gives an error. See [#101](https://github.com/exaile/exaile/pull/101#issue-85805633)
 ```pytb
 Traceback (most recent call last):
   File "xlgui/widgets/common.py", line 548, in do_activate
