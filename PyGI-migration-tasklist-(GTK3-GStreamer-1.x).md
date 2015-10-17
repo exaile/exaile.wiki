@@ -75,12 +75,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 #### GTK3
 * [ ] Pixmap is gone: OSD, xlgui/icons
-* [ ] Stock items are [deprecated](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub)... might want to put this off for a while
-* [ ] GtkImageMenuItem has been deprecated in Gtk 3.10. Get rid of its usage or build a replacement
-* [ ] Code: Deprecation of GtkHBox, GtkVBox, GtkHButtonBox, GtkVButtonBox, GtkTable, GtkHSeparator, GtkVSeparator, GtkHScale, GtkVScale, GtkHPaned, GtkVPaned, GtkAlignment, GtkStock (including stock icons), GtkComboBoxEntry
-* [ ] Code: deprecation of some ui properties like xalign, yalign, xpad, ypad (not everywhere)
-* [ ] glade files: GtkTable is deprecated, replace it (this includes some work in python code)
-* [ ] `TypeError: get_menu_position() takes exactly 3 arguments (5 given)` when activating tray menu on Gtk 3.16 due to API break. See #112 for a possible solution and more details.
 
 ### Bugs we're aware of
 * [ ] Playlist search freezes (regression introduced?)
@@ -104,6 +98,7 @@ AttributeError: 'NoneType' object has no attribute 'get_width'
 * [X] Scrolling on Mute button does not change volume
 * [X] Empty Collections panel (from searching for a nonexistent track) has a blank tooltip.
 * [X] Shuffle and Repeat buttons don't show the popup menu.
+* [*] `TypeError: get_menu_position() takes exactly 3 arguments (5 given)` when activating tray menu on Gtk 3.16 due to API break
 
 ## Visual bugs
 * [ ] Tag editor: the "apply to all" toggle buttons are too large (when not toggled).
