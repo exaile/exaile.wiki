@@ -97,18 +97,14 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 ### Bugs we're aware of
 * [ ] Playlist search freezes (regression introduced?)
 * [ ] Some plugins are broken, see [Plugin development status list](https://github.com/exaile/exaile/wiki/Plugin-development-status-list) for details
-* [ ] Empty Collections panel (from searching for a nonexistent track) has a blank tooltip.
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
   * [X] Most of the issues are fixed.
   * [ ] Drag icon (when dragging multiple albums) causes an error.
 * [ ] Shuffle and Repeat buttons don't show the popup menu.
   * they could be replaced by a GtkPopover with GtkPopoverMenu
-* [X] Rating bar in context menu of tracks does not work (GdkEvent stuff)
-* [ ] Tag editor: the "apply to all" toggle buttons are too large.
-* [ ] In tag editor, the "apply to all" checkbutton icons are too large
 * [ ] Transparency doesn't work 
 * [ ] xlgui/preferences/widgets: enable_model_drag_{source,dest} - may need Gtk.TargetEntry.new
-* [X] Scrolling on Mute button does not change volume
+
 * [ ] ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
 ```pytb
 Traceback (most recent call last):
@@ -117,6 +113,13 @@ Traceback (most recent call last):
 AttributeError: 'NoneType' object has no attribute 'get_width'
 ```
 
+* [X] Rating bar in context menu of tracks does not work (GdkEvent stuff)
+* [X] Scrolling on Mute button does not change volume
+* [X] Empty Collections panel (from searching for a nonexistent track) has a blank tooltip.
+
+## Visual bugs
+* [ ] Tag editor: the "apply to all" toggle buttons are too large.
+* [ ] In tag editor, the "apply to all" checkbutton icons are too large
 
 ## Encoding issues
 
