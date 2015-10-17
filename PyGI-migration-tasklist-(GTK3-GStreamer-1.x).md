@@ -118,14 +118,12 @@ AttributeError: 'NoneType' object has no attribute 'get_width'
 * [X] Empty Collections panel (from searching for a nonexistent track) has a blank tooltip.
 
 ## Visual bugs
-* [ ] Tag editor: the "apply to all" toggle buttons are too large.
-* [ ] In tag editor, the "apply to all" checkbutton icons are too large
+* [ ] Tag editor: the "apply to all" toggle buttons are too large (when not toggled).
 
 ## Encoding issues
 
-PyGTK and pygtkcompat set the system default encoding (`sys.getdefaultencoding()`) to `utf-8`. Since moving to pure PyGI, we are getting the original value, which in sjohannes's system is `ascii` (even though the locale uses utf-8). This causes problems with `locale.strxfrm` ([Python bug](https://bugs.python.org/issue2481) reported in 2008) and `str.decode`, and maybe other things. This often breaks exaile if loading a playlist containing one single non-ascii character.
+PyGTK sets the system default encoding (`sys.getdefaultencoding()`) to `utf-8`; pygtkcompat replicates this crazyness. Since moving to pure PyGI without pygtkcompat, we are getting the original value, which seems to always be `ascii` in Python 2. This causes problems with `locale.strxfrm` ([Python bug](https://bugs.python.org/issue2481) reported in 2008) and `str.decode`, and maybe other things.
 
-    >>> import locale, sys
     >>> sys.getdefaultencoding()
     'ascii'
     >>> locale.strxfrm(u'\xe4')
@@ -136,6 +134,7 @@ PyGTK and pygtkcompat set the system default encoding (`sys.getdefaultencoding()
     Traceback (most recent call last):
       File "<stdin>", line 1, in <module>
     UnicodeDecodeError: 'ascii' codec can't decode byte 0xc3 in position 0: ordinal not in range(128)
+
     >>> import gtk
     >>> sys.getdefaultencoding()
     'utf-8'
@@ -144,17 +143,4 @@ PyGTK and pygtkcompat set the system default encoding (`sys.getdefaultencoding()
     >>> u'\xe4'.encode('utf-8').decode()
     u'\xe4'
 
-The above is currently true for Python 2.7x ie, site.py sets default to 'ascii' and sys.getdefaultencoding() returns the same value without importing gtk.  Changing site.py default to 'utf-8' is a potential workaround; the above sequence will then return 'utf-8' or whatever is set as default and works as long as related tools/IDEs are also set for the same default encoding.
-
-Python 3.x does not have the setencoding() function in site.py and returns the default locale as the encoding with no fiddling.
-
-    $ python3.4
-    Python 3.4.3 (default, May 31 2015, 20:31:02) 
-    [GCC 4.9.2] on linux
-    Type "help", "copyright", "credits" or "license" for more information.
-    >>> import sys
-    >>> sys.getdefaultencoding()
-    'utf-8'
-    >>> 
-
-Note this isn't new, the same problem exists on Trac if there's a non-ascii character in a git commit message; the timeline view will blow up with the same "ordinal not in range(128)" error.
+This also exposes a few bugs in Exaile where the code assumes the default encoding is utf-8. These are hopefully all fixed now.
