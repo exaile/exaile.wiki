@@ -82,7 +82,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
   * [X] Most of the issues are fixed.
   * [ ] Drag icon (when dragging multiple albums) causes an error.
-* [ ] Transparency doesn't work 
 * [ ] xlgui/preferences/widgets: enable_model_drag_{source,dest} - may need Gtk.TargetEntry.new
 
 * [ ] ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
@@ -93,6 +92,7 @@ Traceback (most recent call last):
 AttributeError: 'NoneType' object has no attribute 'get_width'
 ```
 
+* [X] Transparency doesn't work 
 * [X] "Collection is empty" message should be centered vertically.
 * [X] Rating bar in context menu of tracks does not work (GdkEvent stuff)
 * [X] Scrolling on Mute button does not change volume
