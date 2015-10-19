@@ -68,7 +68,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
 * [X] Plugins complete: GroupTagger, LyricsWiki, BPM
 * [ ] Add more glade implementations to replace handcoded stuff?
-  * [ ] [@genodeftest](https://github.com/genodeftest) would like to do some glade work if you tell him what to do
 
 #### GStreamer
 * [ ] Update installation docs, remove 0.10 references
