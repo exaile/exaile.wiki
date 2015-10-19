@@ -3,7 +3,6 @@ This page lists some long-term tasks which should probably be done after GI/Gtk3
 * [ ] migrate to Python 3
 * [ ] redesign preferences page, see [#106](https://github.com/exaile/exaile/pull/106#issuecomment-112257254) and [#117](https://github.com/exaile/exaile/issues/117#issuecomment-114544119) for reasons why.
 * [ ] Add more unit tests, and pull request builder
-
 * [ ] get rid of everything deprecated in Gtk 3.x to prepare for Gtk 4. There will be API changes (deprecations, breaks?) because parts of Exaile's API e.g. based on GtkStock, which is deprecated.
   * [ ] Stock items are [deprecated](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub)... might want to put this off for a while
   * [ ] GtkImageMenuItem has been deprecated in Gtk 3.10. Get rid of its usage or build a replacement
