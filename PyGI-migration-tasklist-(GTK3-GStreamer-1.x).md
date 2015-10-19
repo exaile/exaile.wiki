@@ -98,7 +98,7 @@ AttributeError: 'NoneType' object has no attribute 'get_width'
 * [X] Scrolling on Mute button does not change volume
 * [X] Empty Collections panel (from searching for a nonexistent track) has a blank tooltip.
 * [X] Shuffle and Repeat buttons don't show the popup menu.
-* [*] `TypeError: get_menu_position() takes exactly 3 arguments (5 given)` when activating tray menu on Gtk 3.16 due to API break
+* [X] `TypeError: get_menu_position() takes exactly 3 arguments (5 given)` when activating tray menu on Gtk 3.16 due to API break
 
 ## Visual bugs
 * [ ] Tag editor: the "apply to all" toggle buttons are too large (when not toggled).
