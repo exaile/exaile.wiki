@@ -59,6 +59,8 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [x] The left tabbar on the main UI is hidden if the Sizer is too small
   * added an implicit minimum size for both sides of the pane. Same fix for preferences dialog
   * partially done, see above
+* [x] Tag editor: the "apply to all" toggle buttons are too large (when not toggled). See [#167](https://github.com/exaile/exaile/pull/167)
+* [ ] Move to using GtkTemplate. Possibly move some code to glade (GtkBuilder) .ui files. See [use-gtktemplate](https://github.com/genodeftest/exaile/tree/use-gtktemplate)
 
 ### Stuff nobody is doing yet
 * [ ] Update documentation and special files like README and INSTALLATION
@@ -100,7 +102,6 @@ AttributeError: 'NoneType' object has no attribute 'get_width'
 * [X] `TypeError: get_menu_position() takes exactly 3 arguments (5 given)` when activating tray menu on Gtk 3.16 due to API break
 
 ## Visual bugs
-* [ ] Tag editor: the "apply to all" toggle buttons are too large (when not toggled).
 
 ## Encoding issues
 
