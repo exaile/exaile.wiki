@@ -75,7 +75,9 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Update installation docs, remove 0.10 references
 
 #### GTK3
-* [ ] Pixmap is gone: OSD, xlgui/icons
+* [ ] GdkPixmap and GdkDrawable is gone: OSD, xlgui/icons, moodbar
+  * moodbar: `expose-event` signal must be replaced by `draw` signal
+* [ ] xlgui/widgets/rating: `paint_focus()` is gone.
 
 ### Bugs we're aware of
 * [ ] Playlist search freezes (regression introduced?)
