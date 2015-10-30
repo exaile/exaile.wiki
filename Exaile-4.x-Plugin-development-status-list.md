@@ -11,8 +11,7 @@ Plugins go here if no issues were found but they were not thoroughly tested.
 # The good
 Plugins go here if they mostly work.
 * Enabling AudioScrobbler: Preferences Page: `TypeError: Gtk.CellLayout.pack_start() takes exactly 3 arguments (5 given)`
-* previewdevice: UI is not pretty (box sizes change when seeking), but it functions
-* A-B Repeat: I *think* it works... the control interface for it isn't particularly intuitive, and I couldn't get it to actually repeat anything. But, no errors anymore.
+* previewdevice: UI is not pretty (box sizes change when seeking), but it works
 * Lyrics Viewer: textview doesn't expand
 
 # The bad
@@ -30,6 +29,7 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
   * Old bugs: #75 (probably not relevant anymore), #104, needs stop+play cycle to enable/disable (limitation of Exaile's playback engine).
 * inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
 * IPython Console: Works fine but prints some warnings and errors.
+* A-B Repeat: Not much warnings and no errors, but doesn't work at all.
 
 # The ugly
 Plugins go here if they can't be enabled at all, even if dependencies match.
