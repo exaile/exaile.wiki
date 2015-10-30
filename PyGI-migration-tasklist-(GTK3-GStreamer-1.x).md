@@ -3,11 +3,11 @@ Check out our progress on the ['gi' branch](https://github.com/exaile/exaile/tre
 Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 ### Helpful thoughts
-* On GTK 3.14+, hit CTRL-SHIFT-D or CTRL-SHIFT-I to bring up GtkInspector to help debug UI problems. If the hotkeys don't work, run Exaile with `GTK_DEBUG=interactive`.
+* On GTK 3.14+, hit CTRL-SHIFT-D or CTRL-SHIFT-I to bring up GtkInspector to help debug UI problems. If the hotkeys don't work, run Exaile with `GTK_DEBUG=interactive`. (On Gtk=3.18 it causes GtkDialogs to crash on closing.)
+* To visualize a GStreamer bin, call `Gst.debug_bin_to_dot_file(bin, Gst.DebugGraphDetails.ALL, "file")` and run Exaile with `GST_DEBUG_DUMP_DOT_DIR=/dir`. This creates `/dir/file.dot`, which can be converted to an image with Graphviz: `dot -Tpng -ofile.png file.dot`.
 * Documentations: [GTK+](https://developer.gnome.org/gtk3/stable/index.html), [PyGI-Gtk](https://lazka.github.io/pgi-docs/#Gtk-3.0). Alternatively you can install [devhelp](https://wiki.gnome.org/Apps/Devhelp) from your favorite linux distribution package manager.
-* Converting files to Gtk3: [pygi-convert.sh](https://git.gnome.org/browse/pygobject/tree/pygi-convert.sh)
-  * [I ran this on the whole tree](https://github.com/exaile/exaile/pull/91)
-* A GStreamer debugger is ready to use: https://git.gnome.org/browse/gst-debugger
+* Converting files to Gtk3: [pygi-convert.sh](https://git.gnome.org/browse/pygobject/tree/pygi-convert.sh) ([done and merged](https://github.com/exaile/exaile/pull/91)).
+* [GStreamer debugger](https://git.gnome.org/browse/gst-debugger) (latest version requires Gst 1.7).
 
 ### Work
 
