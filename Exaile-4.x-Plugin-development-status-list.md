@@ -22,6 +22,7 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * Librivox: connection error, maybe API has changed?; UI needs to be ported to Gtk 3.x, is using deprecated stuff
 * Notify: `Invalid preferences widget: plugin/notify/attach_tray` on loading preferences page
 * Mini Mode: Preferences → Controls: nothing shows up, should it?
+  * UI is completely broken: Window is not drawn, events cause tracebacks, …
 * equalizer:
   * Doesn't scale vertically. Minimum height too much?
   * Preamp slider scrolls in 10 dB increments.
