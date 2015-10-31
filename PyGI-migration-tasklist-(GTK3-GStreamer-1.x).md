@@ -44,7 +44,12 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
     * [X] Figure out how this works. [GST documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstDeviceMonitor.html)
 * [X] Make sure that multiple audio outputs still work (Preview device)
   * [X] [Patch for directsoundsink plugin to support setting the device](https://bugzilla.gnome.org/show_bug.cgi?id=753670)
-* [X] {get,set}_data - gone, see
+* [X] {get,set}_data - gone
+* [ ] Hunt down all the threading issues
+  * [ ] Collection scanning freezes the UI, despite being on another thread 
+  * [ ] https://github.com/exaile/exaile/issues/94
+  * [ ] https://github.com/exaile/exaile/issues/173
+* [ ] copy_async no longer exists - playlist file export breaks
 
 #### Stuff @fidencio is doing:
 * [x] right click on file, Properties doesn't load (bad glade UI file)
@@ -64,6 +69,8 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 ### Stuff nobody is doing yet
 * [ ] Update documentation and special files like README and INSTALLATION
+* [ ] Repackage quod libet Windows/OSX installers into generic set of scripts
+  * [ ] Package exaile with it
 * [ ] Fix Windows installer to use the [all-in-one installer](http://sourceforge.net/projects/pygobjectwin32/files/)
 
 #### GtkBuilder/Glade file migration to 3.x:
