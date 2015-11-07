@@ -6,7 +6,7 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
-* cd, daapserver, desktopcover, grouptagger, icecast, jamendo, karaoke, keybinder, lastfmcovers, lyricsmania, lyricswiki, mono, playlistanalyzer, podcast, screensaverpause, somafm, wikipedia
+* cd, daapserver, desktopcover, equalizer, grouptagger, icecast, jamendo, karaoke, keybinder, lastfmcovers, lyricsmania, lyricswiki, mono, playlistanalyzer, podcast, screensaverpause, somafm, wikipedia
 * moodbar works well but loses some features compared to the old version (e.g. waveform view). These may come back in the future if someone ports them.
 
 # The good
@@ -23,11 +23,6 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * Notify: `Invalid preferences widget: plugin/notify/attach_tray` on loading preferences page
 * Mini Mode: Preferences → Controls: nothing shows up, should it?
   * UI is completely broken: Window is not drawn, events cause tracebacks, …
-* equalizer:
-  * Doesn't scale vertically. Minimum height too much?
-  * Preamp slider scrolls in 10 dB increments.
-  * Frequency sliders don't actually do anything. Preamp works.
-  * Old bugs: #75 (probably not relevant anymore), #104, needs stop+play cycle to enable/disable (limitation of Exaile's playback engine).
 * inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
 * IPython Console: Works fine but prints some warnings and errors.
 * A-B Repeat: Not much warnings and no errors, but doesn't work at all.
