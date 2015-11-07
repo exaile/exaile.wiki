@@ -7,6 +7,7 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
 * cd, daapserver, desktopcover, grouptagger, gnomemmkeys, icecast, jamendo, karaoke, keybinder, lastfmcovers, lyricsmania, lyricswiki, mono, playlistanalyzer, podcast, screensaverpause, somafm, wikipedia
+* moodbar works well but loses some features compared to the old version (e.g. waveform view). These may come back in the future if someone ports them.
 
 # The good
 Plugins go here if they mostly work.
@@ -35,7 +36,6 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 Plugins go here if they can't be enabled at all, even if dependencies match.
 * Notifyosd: `GObject.__init__() takes exactly 0 arguments (1 given)`
 * On Screen Display: `could not convert type RectangleInt to GdkRectangle required for parameter 0`
-* Moodbar: `<DrawingArea object at 0x7f0c243f03c0 (GtkDrawingArea at 0x147a700)>: unknown signal name: expose-event`
 
 # The untested
 These plugins have not been tested.
