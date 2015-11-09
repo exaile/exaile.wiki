@@ -2,35 +2,41 @@ This site is related to [PyGI migration tasklist (GTK3 GStreamer 1.x)](https://g
 
 # The perfect
 Plugins that are thoroughly tested go here, if they never failed and hat no warnings or errors.
-* alarmclock, bpm, console, gnomemmkeys, helloworld, history, mainmenubutton, replaygain, winmmkeys
+* alarmclock, bpm, console, gnomemmkeys, helloworld, history, mainmenubutton, replaygain, winmmkeys, wikipedia, equalizer
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
-* cd, daapserver, desktopcover, equalizer, grouptagger, icecast, jamendo, karaoke, keybinder, lastfmcovers, lyricsmania, lyricswiki, mono, playlistanalyzer, podcast, screensaverpause, somafm, wikipedia
+* audioscrobbler, cd, daapserver, daapclient, desktopcover, grouptagger, icecast, jamendo, karaoke, keybinder, lastfmcovers, lyricsmania, lyricsviewer, lyricswiki, mono, notifyosd, playlistanalyzer, podcast, screensaverpause, somafm
 * moodbar works well but loses some features compared to the old version (e.g. waveform view). These may come back in the future if someone ports them.
 
 # The good
 Plugins go here if they mostly work.
-* Enabling AudioScrobbler: Preferences Page: `TypeError: Gtk.CellLayout.pack_start() takes exactly 3 arguments (5 given)`
 * previewdevice: UI is not pretty (box sizes change when seeking), but it works
-* Lyrics Viewer: textview doesn't expand
+* IPython Console: Works fine but prints some warnings and errors.
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
 * LastFM dynamic playlist: doesn't seem to work, but no errors/warnings
-* DAAP client: `IOError: [Errno 2] File or directory not found: '/path/to/datadir/daaphistory.dat'` when daap history file does not exist
 * Librivox: connection error, maybe API has changed?; UI needs to be ported to Gtk 3.x, is using deprecated stuff
-* Notify: `Invalid preferences widget: plugin/notify/attach_tray` on loading preferences page
-* Mini Mode: Preferences → Controls: nothing shows up, should it?
-  * UI is completely broken: Window is not drawn, events cause tracebacks, …
+* Notify:
+  ```
+Exception in thread Thread-8:
+Traceback (most recent call last):
+  File "/usr/lib64/python2.7/threading.py", line 813, in __bootstrap_inner
+    self.run()
+  File "/usr/lib64/python2.7/threading.py", line 766, in run
+    self.__target(*self.__args, **self.__kwargs)
+  File "/path/to/exaile/exaile/plugins/notify/__init__.py", line 94, in on_play
+    notif = Notify.Notification(summary, body)
+TypeError: GObject.__init__() takes exactly 0 arguments (2 given)
+   ```
+* Mini Mode: Window is not drawn at all
 * inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
-* IPython Console: Works fine but prints some warnings and errors.
 * A-B Repeat: Not much warnings and no errors, but doesn't work at all.
+* On Screen Display: Can be enabled, but nothing shows up. Needs to be ported from Pixmap, starting with __init__.py line 238.
 
 # The ugly
 Plugins go here if they can't be enabled at all, even if dependencies match.
-* Notifyosd: `GObject.__init__() takes exactly 0 arguments (1 given)`
-* On Screen Display: `could not convert type RectangleInt to GdkRectangle required for parameter 0`
 
 # The untested
 These plugins have not been tested.
