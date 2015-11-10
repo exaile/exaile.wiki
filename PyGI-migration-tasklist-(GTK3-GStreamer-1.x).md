@@ -49,6 +49,9 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * [ ] https://github.com/exaile/exaile/issues/94
   * [ ] https://github.com/exaile/exaile/issues/173
 * [ ] copy_async no longer exists - playlist file export breaks
+* [X] Repackage quod libet Windows/OSX installers into generic set of scripts
+  * [X] Package exaile with it on Windows
+  * [ ] Package exaile with it on OSX
 
 #### Stuff @fidencio is doing:
 * [x] right click on file, Properties doesn't load (bad glade UI file)
@@ -68,9 +71,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 ### Stuff nobody is doing yet
 * [ ] Update documentation and special files like README and INSTALLATION
-* [ ] Repackage quod libet Windows/OSX installers into generic set of scripts
-  * [ ] Package exaile with it
-* [ ] Fix Windows installer to use the [all-in-one installer](http://sourceforge.net/projects/pygobjectwin32/files/)
+
 
 #### GtkBuilder/Glade file migration to 3.x:
 * [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
