@@ -19,6 +19,8 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * [x] Port to Cairo.
     * Features that likely won't make it to 4.0: *waveform*, *darken*. Code for *tint* is there but unused.
   * [x] Refactor code to make it easier to use different visualisations and cache formats.
+  * [ ] Reimplement the [previewdevice integration](https://github.com/exaile/exaile/pull/81/files).
+  * [ ] Future: Reimplement the waveform & darken options.
   * [ ] Future: Split off the Gst1 Moodbar code from Clementine and turn it into a library or executable. Have code, need to publish.
 * [x] Experimental [VLC engine](https://github.com/exaile/exaile/compare/gi...sjohannes:vlc), just to evaluate the engine API.
 
