@@ -87,7 +87,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 ### Bugs we're aware of
 * [ ] Playlist search freezes (regression introduced?)
-* [ ] Some plugins are broken, see [Plugin development status list](https://github.com/exaile/exaile/wiki/Plugin-development-status-list) for details
+* [ ] Some plugins are broken, see [Exaile 4.x Plugin development status list](https://github.com/exaile/exaile/wiki/Exaile-4.x-Plugin-development-status-list) for details
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
   * [X] Most of the issues are fixed.
   * [ ] Drag icon (when dragging multiple albums) causes an error.
