@@ -13,13 +13,13 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 #### Stuff @sjohannes is doing
 * [x] Decrease size of tracklist tabs.
-  * [ ] If *Prefs > Appearance > Tab placement* is left or right, it looks terrible.
+  * [ ] If *Prefs > Appearance > Tab placement* is Left or Right, it looks terrible.
   * [ ] We force 6px padding to deal with Adwaita's massive padding, but 6px is actually larger than normal on some other themes. Hmm....
 * [x] Rewrite Moodbar - WIP in `new-moodbar` branch.
   * [x] Port to Cairo.
     * Features that likely won't make it to 4.0: *waveform*, *darken*. Code for *tint* is there but unused.
   * [x] Refactor code to make it easier to use different visualisations and cache formats.
-  * [ ] Reimplement the [previewdevice integration](https://github.com/exaile/exaile/pull/81/files).
+  * [x] Reimplement the [previewdevice integration](https://github.com/exaile/exaile/pull/81/files).
   * [ ] Future: Reimplement the waveform & darken options.
   * [ ] Future: Split off the Gst1 Moodbar code from Clementine and turn it into a library or executable. Have code, need to publish.
 * [x] Experimental [VLC engine](https://github.com/exaile/exaile/compare/gi...sjohannes:vlc), just to evaluate the engine API.
