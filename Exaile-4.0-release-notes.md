@@ -29,13 +29,12 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 ### Plugins
 
 * **equalizer** presets have been normalized so they are of somewhat similar loudness (#104). Existing configs may not be affected.
-* The **bpm** plugin can detect track BPMs using GStreamer's *bpmdetect* element.
-* New plugin: **keybinder**. It allows you to use multimedia keyboard keys to control Exaile's playback. The plugin requires libkeybinder3.
-  * The **xkeys** plugin, which provided the same functionality, has been removed.
-* The **moodbar** plugin has been rewritten to use the GTK+ 3 drawing system. However, some visualization options have not been reimplemented.
-  * It also now plays nice with the **previewdevice** plugin (#81). **[Note: this is re-broken with the rewrite.]**
-* The **contextinfo**, **droptrayicon**, and **ipod** plugins have been removed because they are not compatible with the new PyGObject API.
-* The **exfalso** plugin has been removed because it has not worked with up-to-date versions of Ex Falso for a while now.
+* **bpm** can detect track BPMs using GStreamer's *bpmdetect* element.
+* **moodbar** has been rewritten to use the GTK+ 3 drawing system. However, some visualization options have not been reimplemented.
+* When **previewdevice** is enabled, **moodbar** also replaces the secondary (preview) player with a moodbar (#81).
+* **contextinfo**, **droptrayicon**, and **ipod** have been removed because they are not compatible with the new PyGObject API.
+* **xkeys** has been replaced by **keybinder**. The new plugin requires libkeybinder3.
+* **exfalso** has been removed because it has not worked with up-to-date versions of Ex Falso for a while now.
 
 Any help in porting forward some of the removed plugins and functionalities will be appreciated.
 
