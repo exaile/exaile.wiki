@@ -14,6 +14,9 @@ This page lists some long-term tasks which should probably be done after GI/Gtk3
   * [ ] Code: deprecation of some ui properties like xalign, yalign, xpad, ypad (not everywhere)
   * [ ] glade files: GtkTable is deprecated, replace it (this includes some work in python code)
   * On Fedora stable you might want to set the `G_ENABLE_DIAGNOSTIC` environment variable to test this since Glib warnings are disabled by default on Fedora. See [this commit](http://pkgs.fedoraproject.org/cgit/glib2.git/commit/?h=f22&id=bdab866334343601ca6b92e23029b4bd78ca6de6).
+* [ ] clean up code
+  * [ ] marginalize usage of numeric constants instead of their enum (see [#156](https://github.com/exaile/exaile/issues/156#issuecomment-149591165).
+  * [ ] try replacing the `button-press` event by `popup` event where possible (see [#156](https://github.com/exaile/exaile/issues/156#issuecomment-149591165).
 
 Notes:
 To mark deprecations, this could be helpful: https://wiki.python.org/moin/PythonDecoratorLibrary#Generating_Deprecation_Warnings
