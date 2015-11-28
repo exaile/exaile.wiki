@@ -35,6 +35,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * **contextinfo**, **droptrayicon**, and **ipod** have been removed because they are not compatible with the new PyGObject API.
 * **xkeys** has been replaced by **keybinder**. The new plugin requires libkeybinder3.
 * **exfalso** has been removed because it has not worked with up-to-date versions of Ex Falso for a while now.
+* **lastfmlove** now depends on pylast.
 
 Any help in porting forward some of the removed plugins and functionalities will be appreciated.
 
@@ -43,3 +44,7 @@ Any help in porting forward some of the removed plugins and functionalities will
 
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
 * There is a new MANPREFIX variable to set where manpages are installed (#70).
+* New dependencies:
+  * Required for *keybinder* plugin: libkeybinder3 and its typelib.
+  * Required for *lastfmlove* plugin: pylast.
+  * Optional for *bpm* plugin: GStreamer *bpmdetect* plugin.
