@@ -17,6 +17,8 @@ This page lists some long-term tasks which should probably be done after GI/Gtk3
 * [ ] clean up code
   * [ ] marginalize usage of numeric constants instead of their enum (see [#156](https://github.com/exaile/exaile/issues/156#issuecomment-149591165).
   * [ ] try replacing the `button-press` event by `popup` event where possible (see [#156](https://github.com/exaile/exaile/issues/156#issuecomment-149591165).
+* [ ] port to GtkApplication
+  * [ ] Plugin inhibitsuspend doesn't need to do fancy dbus stuff any more but can rely on Gtk.Application.inhibit()
 
 Notes:
 To mark deprecations, this could be helpful: https://wiki.python.org/moin/PythonDecoratorLibrary#Generating_Deprecation_Warnings
