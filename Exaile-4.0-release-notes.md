@@ -4,7 +4,7 @@ The major change in Exaile 4 is that it now uses GTK+ 3 and GStreamer 1. As a re
 
 **[Anything to say about the new engine?]**
 
-The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API (PyGI), which is incompatible with some code and libraries that we were using. As a result, some of our plugins that are particularly difficult to port have been removed in this release.
+The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API (PyGI), which is incompatible with some code and libraries that we were using. As a result, a few plugins that are particularly difficult to port have been removed in this release.
 
 
 ### General changes
@@ -38,11 +38,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 Any help in porting forward some of the removed plugins and functionalities will be appreciated.
 
 
-### For package maintainers
+### Packaging
 
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
 * There is a new MANPREFIX variable to set where manpages are installed (#70).
-* New dependencies:
-  * Required for *keybinder* plugin: libkeybinder3 and its typelib.
-  * Required for *lastfmlove* plugin: pylast.
-  * Optional for *bpm* plugin: GStreamer *bpmdetect* plugin.
