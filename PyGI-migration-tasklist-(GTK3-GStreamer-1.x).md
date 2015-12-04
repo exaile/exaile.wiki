@@ -53,7 +53,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] copy_async no longer exists - playlist file export breaks
 * [X] Repackage quod libet Windows/OSX installers into generic set of scripts
   * [X] Package exaile with it on Windows
-  * [ ] Package exaile with it on OSX
+  * [X] Package exaile with it on OSX
 
 #### Stuff @fidencio is doing:
 * [x] right click on file, Properties doesn't load (bad glade UI file)
