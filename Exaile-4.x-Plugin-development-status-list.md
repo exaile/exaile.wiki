@@ -12,7 +12,7 @@ Plugins go here if no issues were found but they were not thoroughly tested.
 # The good
 Plugins go here if they mostly work.
 * previewdevice: UI is not pretty (box sizes change when seeking), but it works
-* IPython Console: Works fine but prints some warnings and errors.
+* IPython Console: Works fine but prints some warnings and errors. Coloring doesn't work any more.
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
