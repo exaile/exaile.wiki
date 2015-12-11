@@ -33,7 +33,7 @@ TypeError: GObject.__init__() takes exactly 0 arguments (2 given)
 * Mini Mode: Window is not drawn at all
 * inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
 * A-B Repeat: Not much warnings and no errors, but doesn't work at all.
-* On Screen Display: Can be enabled, but nothing shows up. Needs to be ported from Pixmap, starting with __init__.py line 238.
+* On Screen Display: Can be enabled, but nothing shows up. Needs to be ported from Pixmap, starting with `__init__.py` line 238.
 
 # The ugly
 Plugins go here if they can't be enabled at all, even if dependencies match.
