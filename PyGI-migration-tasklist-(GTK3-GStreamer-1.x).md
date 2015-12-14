@@ -37,7 +37,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [x] Fix re-emitting events: `x.emit('...', e)`
   * Easy to fix: just do `x.emit('...', e.copy())` and it should work...
   * see dac2c9b58de0da2a27b8d603d963563de332edc4
-* [ ] Porting some widgets to use the template thing
+* [X] Porting some widgets to use the template thing
 * [X] Rewrite the audio system
   * Removing normal/unified engine distinctions, only one engine remains
   * Supports all the things
@@ -46,11 +46,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [X] Make sure that multiple audio outputs still work (Preview device)
   * [X] [Patch for directsoundsink plugin to support setting the device](https://bugzilla.gnome.org/show_bug.cgi?id=753670)
 * [X] {get,set}_data - gone
-* [ ] Hunt down all the threading issues
-  * [ ] Collection scanning freezes the UI, despite being on another thread 
-  * [ ] https://github.com/exaile/exaile/issues/94
-  * [ ] https://github.com/exaile/exaile/issues/173
-* [ ] copy_async no longer exists - playlist file export breaks
 * [X] Repackage quod libet Windows/OSX installers into generic set of scripts
   * [X] Package exaile with it on Windows
   * [X] Package exaile with it on OSX
@@ -88,12 +83,18 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * moodbar: `expose-event` signal must be replaced by `draw` signal
 
 ### Bugs we're aware of
+* [ ] copy_async no longer exists - playlist file export breaks
 * [ ] Playlist search freezes (regression introduced?)
 * [ ] Some plugins are broken, see [Exaile 4.x Plugin development status list](https://github.com/exaile/exaile/wiki/Exaile-4.x-Plugin-development-status-list) for details
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
   * [X] Most of the issues are fixed.
   * [ ] Drag icon (when dragging multiple albums) causes an error.
 * [ ] xlgui/preferences/widgets: enable_model_drag_{source,dest} - may need Gtk.TargetEntry.new
+
+* [ ] Hunt down all the threading issues
+  * [ ] Collection scanning freezes the UI, despite being on another thread 
+  * [ ] https://github.com/exaile/exaile/issues/94
+  * [ ] https://github.com/exaile/exaile/issues/173
 
 * [ ] ClickableCellRenderer doesn't work, looks like pixbuf isn't set unless you set it?:
 ```pytb
