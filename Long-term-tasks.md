@@ -4,15 +4,25 @@ This page lists some long-term tasks which should probably be done after GI/Gtk3
 * [ ] redesign preferences page, see [#106](https://github.com/exaile/exaile/pull/106#issuecomment-112257254) and [#117](https://github.com/exaile/exaile/issues/117#issuecomment-114544119) for reasons why.
 * [ ] Add more unit tests, and pull request builder
 * [ ] get rid of everything deprecated in Gtk 3.x to prepare for Gtk 4. There will be API changes (deprecations, breaks?) because parts of Exaile's API e.g. based on GtkStock, which is deprecated.
-  * [ ] xlgui/widgets/rating: `paint_focus()` is deprecated. Use `gtk_render_focus()` instead.
-  * [ ] `GtkWidget.get_style()` is deprecated. Use `GtkStyleContext` instead.
-  * [ ] `GtkWidget.modify_*()` is deprecated. There is no real replacement.
-  * [ ] `rc_parse_string()` is deprecated. Use a custom `GtkStyleProvider` instead.
-  * [ ] Stock items are [deprecated](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub)... might want to put this off for a while
+  * [ ] Style-related changes. Might wait until Gtk 3.20 or 3.22 is out since there are some changes in Gtk to be expected
+    * [ ] Use a custom GtkStyleProvider instead of
+      * [ ] `GtkWidget.modify_*()` is deprecated.
+      * [ ] `rc_parse_string()` is deprecated.
+    * [ ] xlgui/widgets/rating: `paint_focus()` is deprecated. Use `gtk_render_focus()` instead.
+    * [ ] `GtkWidget.get_style()` is deprecated.
+  * [ ] Gtk.Stock is deprecated.
+    * [ ] Icons: [Icon migration guide](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub), [Icon replacement list](https://docs.google.com/spreadsheets/d/1HavJQRPpMuq-N0GoN1wJR-9KEGXpKy3-NEPpZZkUGJY/pub?output=html)
   * [ ] GtkImageMenuItem has been deprecated in Gtk 3.10. Get rid of its usage or build a replacement
-  * [ ] Code: Deprecation of GtkHBox, GtkVBox, GtkHButtonBox, GtkVButtonBox, GtkTable, GtkHSeparator, GtkVSeparator, GtkHScale, GtkVScale, GtkHPaned, GtkVPaned, GtkAlignment, GtkStock (including stock icons), GtkComboBoxEntry
-  * [ ] Code: deprecation of some ui properties like xalign, yalign, xpad, ypad (not everywhere)
-  * [ ] glade files: GtkTable is deprecated, replace it (this includes some work in python code)
+  * [ ] GtkAlignment is deprecated, replace by other widgets
+  * [ ] GtkTable is deprecated, replace by GtkTreeView
+  * [ ] GtkH*/GtkV*:
+    * [ ] GtkHBox, GtkVBox → GtkBox
+    * [ ] GtkHButtonBox, GtkVButtonBox → GtkButtonBox
+    * [ ] GtkHSeparator, GtkVSeparator → GtkSeparator
+    * [ ] GtkHScale, GtkVScale → GtkScale
+    * [ ] GtkHPaned, GtkVPaned → GtkPaned
+  * [ ] GtkComboBoxEntry
+  * [ ] Code: deprecation Gtk.Alignment's xalign, yalign, xpad, ypad (not everywhere). Make sure glade isn't adding those again. Use Glade 3.19.x or newer.
   * On Fedora stable you might want to set the `G_ENABLE_DIAGNOSTIC` environment variable to test this since Glib warnings are disabled by default on Fedora. See [this commit](http://pkgs.fedoraproject.org/cgit/glib2.git/commit/?h=f22&id=bdab866334343601ca6b92e23029b4bd78ca6de6).
 * [ ] clean up code
   * [ ] marginalize usage of numeric constants instead of their enum (see [#156](https://github.com/exaile/exaile/issues/156#issuecomment-149591165)).
