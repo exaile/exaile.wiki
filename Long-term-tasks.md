@@ -15,7 +15,7 @@ This page lists some long-term tasks which should probably be done after GI/Gtk3
   * [ ] GtkImageMenuItem has been deprecated in Gtk 3.10. Get rid of its usage or build a replacement
   * [ ] GtkAlignment is deprecated, replace by other widgets
   * [ ] GtkTable is deprecated, replace by GtkTreeView
-  * [ ] GtkH*/GtkV*:
+  * [ ] `GtkH*`/`GtkV*`:
     * [ ] GtkHBox, GtkVBox → GtkBox
     * [ ] GtkHButtonBox, GtkVButtonBox → GtkButtonBox
     * [ ] GtkHSeparator, GtkVSeparator → GtkSeparator
