@@ -18,7 +18,7 @@ Plugins go here if they mostly work.
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
 * LastFM dynamic playlist: doesn't seem to work, but no errors/warnings
 * Librivox: connection error, maybe API has changed?; UI needs to be ported to Gtk 3.x, is using deprecated stuff
-* bpm: What should this plugin do? I never see any bpm counts in main window.
+* bpm: What should this plugin do? I never see any bpm counts in main window. In rare cases [conflicts with previewdevice](https://github.com/exaile/exaile/pull/202#discussion_r48091221) occur.
 * Mini Mode: Window is not drawn at all
 * inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
 * A-B Repeat: Not much warnings and no errors, but doesn't work at all.
