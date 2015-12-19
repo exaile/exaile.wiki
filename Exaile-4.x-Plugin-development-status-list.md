@@ -11,7 +11,7 @@ Plugins go here if no issues were found but they were not thoroughly tested.
 
 # The good
 Plugins go here if they mostly work.
-* previewdevice: UI is not pretty (box sizes change when seeking), but it works
+* previewdevice: UI is not pretty (box sizes change when seeking), but it works. In rare cases [conflicts with bpm](https://github.com/exaile/exaile/pull/202#discussion_r48091221) occur.
 * IPython Console: Works fine but prints some warnings and errors. Coloring doesn't work any more.
 
 # The bad
