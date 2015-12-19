@@ -23,6 +23,8 @@ This page lists some long-term tasks which should probably be done after GI/Gtk3
     * [ ] GtkHPaned, GtkVPaned → GtkPaned
   * [ ] GtkComboBoxEntry
   * [ ] Code: deprecation Gtk.Alignment's xalign, yalign, xpad, ypad (not everywhere). Make sure glade isn't adding those again. Use Glade 3.19.x or newer.
+    * [x] xpad, ypad
+    * [ ] xalign, yalign
   * On Fedora stable you might want to set the `G_ENABLE_DIAGNOSTIC` environment variable to test this since Glib warnings are disabled by default on Fedora. See [this commit](http://pkgs.fedoraproject.org/cgit/glib2.git/commit/?h=f22&id=bdab866334343601ca6b92e23029b4bd78ca6de6).
 * [ ] clean up code
   * [ ] marginalize usage of numeric constants instead of their enum (see [#156](https://github.com/exaile/exaile/issues/156#issuecomment-149591165)).
