@@ -26,6 +26,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 
 ### Plugins
 
+* Plugins that are distributed with Exaile now have version numbers identical to Exaile's (#82). This is mostly to keep things more consistent then they have been in the past. External plugins are not affected and may use any versioning scheme they consider appropriate.
 * **equalizer** presets have been normalized so they are of somewhat similar loudness (#104). Existing configs may not be affected.
 * **bpm** can detect track BPMs using GStreamer's *bpmdetect* element.
 * **moodbar** has been rewritten to use the GTK+ 3 drawing system. However, some visualization options have not been reimplemented.
