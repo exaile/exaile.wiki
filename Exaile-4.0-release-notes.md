@@ -27,20 +27,22 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 ### Plugins
 
 * Plugins that are distributed with Exaile now have version numbers identical to Exaile's (#82). This is mostly to keep things more consistent then they have been in the past. External plugins are not affected and may use any versioning scheme they consider appropriate.
-* **equalizer** presets have been normalized so they are of somewhat similar loudness (#104). Existing configs may not be affected.
 * **bpm** can detect track BPMs using GStreamer's *bpmdetect* element.
-* **moodbar** has been rewritten to use the GTK+ 3 drawing system. However, some visualization options have not been reimplemented.
-* When **previewdevice** is enabled, **moodbar** also replaces the secondary (preview) player with a moodbar (#81).
 * **contextinfo**, **droptrayicon**, and **ipod** have been removed because they are not compatible with the new PyGObject API.
-* **xkeys** has been replaced by **keybinder**. The new plugin requires libkeybinder3.
+* **equalizer** presets have been normalized so they are of somewhat similar loudness (#104). Existing configs may not be affected.
 * **exfalso** has been removed because it has not worked with up-to-date versions of Ex Falso for a while now.
 * **lastfmlove** now depends on pylast.
+* **minimode**'s Playlist window now acts more like a normal window than a popup (it doesn't hide automatically) (#222).
+* **moodbar** has been rewritten to use the GTK+ 3 drawing system. However, some visualization options have not been reimplemented.
+* When **previewdevice** is enabled, **moodbar** also replaces the secondary (preview) player with a moodbar (#81).
+* **xkeys** has been replaced by **keybinder**. The new plugin requires libkeybinder3.
 
 Any help in porting forward some of the removed plugins and functionalities will be appreciated.
 
 
 ### Packaging
 
+* Please note the dependency changes in the [General changes](#general-changes) and [Plugins](#plugins) sections.
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
 * There is a new MANPREFIX variable to set where manpages are installed (#70).
 * On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies
