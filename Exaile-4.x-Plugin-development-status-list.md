@@ -1,4 +1,4 @@
-This site is related to [PyGI migration tasklist (GTK3 GStreamer 1.x)](https://github.com/exaile/exaile/wiki/PyGI-migration-tasklist-(GTK3-GStreamer-1.x)). While porting exaile to Gtk 3.x some plugins broke and others have possibly been broken for some time before. To contribute to this list please test your plugins and report what works or what doesn't. Make sure you watch stdout/stderr (exaile output to console) and report anything you see. You can ignore warnings about Gtk deprecations such as `xalign` for now. At some point we should disable all plugins that are not perfect (or at least good).
+This page is related to [PyGI migration tasklist (GTK3 GStreamer 1.x)](https://github.com/exaile/exaile/wiki/PyGI-migration-tasklist-(GTK3-GStreamer-1.x)). While porting exaile to Gtk 3.x some plugins broke and others have possibly been broken for some time before. To contribute to this list please test your plugins and report what works or what doesn't. Make sure you watch stdout/stderr (exaile output to console) and report anything you see. You can ignore warnings about Gtk deprecations such as `xalign` for now. At some point we should disable all plugins that are not perfect (or at least good).
 
 # The perfect
 Plugins that are thoroughly tested go here, if they never failed and hat no warnings or errors.
@@ -16,12 +16,12 @@ Plugins go here if they mostly work.
   * What should this plugin do? I never see any bpm counts in main window. --genodeftest
     * There is a BPM column. This plugin adds a widget (next to the volume control) to do manual BPM counting; click the Update button on every beat, then Apply to save it as a tag. To autodetect, right-click on a track &rarr; *Autodetect BPM*. --sjohannes
 * IPython Console: Works fine but prints some warnings and errors. Coloring doesn't work any more.
+* Mini Mode: Window is blank after editing the controls (in Preferences); restart Exaile to fix.
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
 * LastFM dynamic playlist: doesn't seem to work, but no errors/warnings
 * Librivox: connection error, maybe API has changed?; UI needs to be ported to Gtk 3.x, is using deprecated stuff
-* Mini Mode: Window is not drawn at all
 * inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
 * A-B Repeat: Not much warnings and no errors, but doesn't work at all.
 * On Screen Display: Can be enabled, but nothing shows up. Needs to be ported from Pixmap, starting with `__init__.py` line 238.
