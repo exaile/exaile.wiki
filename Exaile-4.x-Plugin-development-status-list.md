@@ -26,7 +26,6 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * A-B Repeat: Not much warnings and no errors, but doesn't work at all.
 * On Screen Display: Can be enabled, but nothing shows up. Needs to be ported from Pixmap, starting with `__init__.py` line 238.
 * Mini Mode:
-  * Window is blank after editing the controls (in Preferences); restart Exaile to fix.
   * playlist is misplaced and doesn't hide any more
   * buttons don't show any ui feedback after some actions (TODO: details unclear). Can't move window any more, progress bar doesn't update. Buttons still work fine.
   * Doesn't work on Wayland, will probably break on windows (can anyone test that?)
