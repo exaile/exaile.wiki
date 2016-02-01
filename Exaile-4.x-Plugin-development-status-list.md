@@ -15,6 +15,7 @@ Plugins go here if they mostly work.
 * bpm: In rare cases [conflicts with previewdevice](https://github.com/exaile/exaile/pull/202#discussion_r48091221) occur.
   * What should this plugin do? I never see any bpm counts in main window. --genodeftest
     * There is a BPM column. This plugin adds a widget (next to the volume control) to do manual BPM counting; click the Update button on every beat, then Apply to save it as a tag. To autodetect, right-click on a track &rarr; *Autodetect BPM*. --sjohannes
+    * Ok, without this explanation of @sjohannes I wouldn't understand at all that you can click on the label to do manual BPM counting. This is very unintuitive. It should at least give a hint that this widget is about manually counting BPMs and how it works. Maybe add both a tooltip to BPM label and BPM button, swap event box with a button (so users see that there is something to click) and add a button for auto-counting BPM. --genodeftest
 * IPython Console: Works fine but prints some warnings and errors. Coloring doesn't work any more.
 
 # The bad
