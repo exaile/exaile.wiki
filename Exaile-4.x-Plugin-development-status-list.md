@@ -16,7 +16,6 @@ Plugins go here if they mostly work.
   * What should this plugin do? I never see any bpm counts in main window. --genodeftest
     * There is a BPM column. This plugin adds a widget (next to the volume control) to do manual BPM counting; click the Update button on every beat, then Apply to save it as a tag. To autodetect, right-click on a track &rarr; *Autodetect BPM*. --sjohannes
 * IPython Console: Works fine but prints some warnings and errors. Coloring doesn't work any more.
-* Mini Mode: Window is blank after editing the controls (in Preferences); restart Exaile to fix.
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
@@ -25,6 +24,21 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
 * A-B Repeat: Not much warnings and no errors, but doesn't work at all.
 * On Screen Display: Can be enabled, but nothing shows up. Needs to be ported from Pixmap, starting with `__init__.py` line 238.
+* Mini Mode:
+  * Window is blank after editing the controls (in Preferences); restart Exaile to fix.
+  * playlist is misplaced and doesn't hide any more
+  * buttons don't show any ui feedback after some actions (TODO: details unclear). Can't move window any more, progress bar doesn't update. Buttons still work fine.
+  * Doesn't work on Wayland, will probably break on windows (can anyone test that?)
+  * Traceback due to broken code:
+    ```
+ERROR   : Event callback exception caught!
+Traceback (most recent call last):
+  File "/path/to/exaile/xl/event.py", line 345, in _emit
+    event.data, *cb.args, **cb.kwargs)
+  File "/path/to/exaile/xlgui/widgets/playlist.py", line 1414, in on_tracks_removed
+    self.remove(self.iter_nth_child(None, position))
+TypeError: Argument 1 does not allow None as a value
+    ```
 
 # The ugly
 Plugins go here if they can't be enabled at all, even if dependencies match.
