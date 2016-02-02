@@ -28,6 +28,7 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * Mini Mode:
   * Playlist window is only hidden when the button is clicked again (instead of hiding it on loss of focus). Workaround for #222.
   * buttons don't show any ui feedback after some actions (TODO: details unclear -- changing tracks seems to trigger this). Can't move window any more, progress bar doesn't update. Buttons still work fine.
+  * Opacity setting doesn't work on startup; only works after modifying it in Prefs.
   * Doesn't work on Wayland (in what way?)
   * Traceback due to broken code:
     ```
