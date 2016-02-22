@@ -32,6 +32,8 @@ Look at documentation for [Gtk+](https://developer.gnome.org/gtk3/stable/gtk-run
 4. debug this crash with gdb
 
 ___WARNING:___ This will freeze your X server if the crash happens in a menu. This is due to [X grabbing all input on open menus](https://tronche.com/gui/x/xlib/input/pointer-grabbing.html). When gdb stops exaile inside a menu it can't leave the input grab.
+
+### Prevent X server from freezing your Desktop when debugging exaile
 I recommend starting exaile on another X server or on a Wayland backend. Workaround:
 run exaile on a nested X server inside weston:
 
