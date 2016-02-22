@@ -41,3 +41,5 @@ run exaile on a nested X server inside weston:
 2. run `weston --modules=xwayland.so` (note: from now on all your Gtk+ 3.x applications will try to start inside weston due to preferring Wayland over X)
 3. inside weston, run `env | grep DISPLAY` to figure out which X11 display to start exaile on
 4. before running gdb, add `GDK_BACKEND=x11` and `DISPLAY=:1` (or whatever you got the step before) to its environment
+
+To make Gtk+ 3.x applications not run inside weston but use your current X11 desktop session, run them with `GDK_BACKEND=x11` environment variable set.
