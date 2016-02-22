@@ -1,0 +1,41 @@
+This is a collection of tips I found useful for debugging exaile. Please expand this list if you can contribute anything.
+
+# General
+## Log file
+Where can I find log files?
+* on Linux:
+  * `~/.cache/exaile/logs/`, old files have a .1, .2, … name suffix
+  * `~/.local/share/exaile/logs/` for Exaile 3.x releases
+* TODO: Windows, Mac OS
+
+## Command line options
+Looking at `exaile --help` reveals:
+* `--debug`
+* `--eventdebug`
+* `--eventdebug-full`
+* `--threaddebug`
+
+# Using a debugger: GDB
+Refer to the [Python Documentation](https://wiki.python.org/moin/DebuggingWithGdb)
+Especially useful:
+* `(gdb) py-bt` supplementing `(gdb) bt`
+* `(gdb) info threads`
+
+# Tips for debugging issues related to Gtk+ or GLib
+Look at documentation for [Gtk+](https://developer.gnome.org/gtk3/stable/gtk-running.html) and [GLib](https://developer.gnome.org/glib/stable/glib-running.html). This e.g. reveals a practical way to get rid of `Gtk-WARNING`s:
+
+## Eliminating `Gtk-WARNING`s
+
+1. run gdb with `G_DEBUG=fatal-warnings gdb python2`
+2. run exaile from gdb with `run exaile --startgui`
+3. do whatever causes `Gtk-WARNING`. This will lead to a crash in exaile.
+4. debug this crash with gdb
+
+___WARNING:___ This will freeze your X server if the crash happens in a menu. This is due to [X grabbing all input on open menus](https://tronche.com/gui/x/xlib/input/pointer-grabbing.html). When gdb stops exaile inside a menu it can't leave the input grab.
+I recommend starting exaile on another X server or on a Wayland backend. Workaround:
+run exaile on a nested X server inside weston:
+
+1. install weston
+2. run `weston --modules=xwayland.so` (note: from now on all your Gtk+ 3.x applications will try to start inside weston due to preferring Wayland over X)
+3. inside weston, run `env | grep DISPLAY` to figure out which X11 display to start exaile on
+4. before running gdb, add `GDK_BACKEND=x11` and `DISPLAY=:1` (or whatever you got the step before) to its environment
