@@ -26,6 +26,9 @@ Especially useful here:
 # Tips for debugging issues related to Gtk+ or GLib
 Look at documentation for [Gtk+](https://developer.gnome.org/gtk3/stable/gtk-running.html) and [GLib](https://developer.gnome.org/glib/stable/glib-running.html). This e.g. reveals a practical way to get rid of `Gtk-WARNING`s:
 
+## Enable diagnostic warnings on Fedora
+On Fedora stable you might want to set the `G_ENABLE_DIAGNOSTIC` environment variable to test this since Glib warnings are disabled by default on Fedora. See [this commit](http://pkgs.fedoraproject.org/cgit/glib2.git/commit/?h=f22&id=bdab866334343601ca6b92e23029b4bd78ca6de6).
+
 ## Eliminating `Gtk-WARNING`s
 
 1. run gdb with `G_DEBUG=fatal-warnings gdb python2`
