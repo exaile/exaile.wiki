@@ -3,7 +3,7 @@ Check out our progress on the ['gi' branch](https://github.com/exaile/exaile/tre
 Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 ### Helpful thoughts
-* On GTK 3.14+, hit CTRL-SHIFT-D or CTRL-SHIFT-I to bring up GtkInspector to help debug UI problems. If the hotkeys don't work, run Exaile with `GTK_DEBUG=interactive`. (On Gtk=3.18 it causes GtkDialogs to crash on closing.)
+* On GTK 3.14+, hit CTRL-SHIFT-D or CTRL-SHIFT-I to bring up GtkInspector to help debug UI problems. If the hotkeys don't work, run Exaile with `GTK_DEBUG=interactive`. (On Gtk=3.18 this sometimes causes GtkDialogs to crash on closing.)
 * To visualize a GStreamer bin, call `Gst.debug_bin_to_dot_file(bin, Gst.DebugGraphDetails.ALL, "file")` and run Exaile with `GST_DEBUG_DUMP_DOT_DIR=/dir`. This creates `/dir/file.dot`, which can be converted to an image with Graphviz: `dot -Tpng -ofile.png file.dot`.
 * Documentations: [GTK+](https://developer.gnome.org/gtk3/stable/index.html), [PyGI-Gtk](https://lazka.github.io/pgi-docs/#Gtk-3.0). Alternatively you can install [devhelp](https://wiki.gnome.org/Apps/Devhelp) from your favorite linux distribution package manager.
 * Converting files to Gtk3: [pygi-convert.sh](https://git.gnome.org/browse/pygobject/tree/pygi-convert.sh) ([done and merged](https://github.com/exaile/exaile/pull/91)).
@@ -64,7 +64,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * added an implicit minimum size for both sides of the pane. Same fix for preferences dialog
   * partially done, see above
 * [x] Tag editor: the "apply to all" toggle buttons are too large (when not toggled). See [#167](https://github.com/exaile/exaile/pull/167)
-* [ ] Move to using GtkTemplate. Possibly move some code to glade (GtkBuilder) .ui files. See [use-gtktemplate](https://github.com/genodeftest/exaile/tree/use-gtktemplate)
 * [ ] Update `xlgui/cover.py`. It has [Lots of thread related issues](https://github.com/exaile/exaile/issues/83), most notably crashers due editing UI from non-main thread. Port to GtkTemplate and renew code style.
 
 ### Stuff nobody is doing yet
@@ -74,7 +73,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 #### GtkBuilder/Glade file migration to 3.x:
 * [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
 * [X] Plugins complete: GroupTagger, LyricsWiki, BPM
-* [ ] Add more glade implementations to replace handcoded stuff?
+* [ ] Add more glade implementations to replace handcoded stuff? Doesn't work with inheritance.
 
 #### GStreamer
 * [ ] Update installation docs, remove 0.10 references
