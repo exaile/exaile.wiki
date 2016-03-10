@@ -16,8 +16,10 @@ Looking at `exaile --help` reveals:
 * `--threaddebug`
 
 # Using a debugger: GDB
+1. run `gdb python2` or `gdb python3`
+2. inside gdb, `(gdb) run exaile --startgui`
 Refer to the [Python Documentation](https://wiki.python.org/moin/DebuggingWithGdb)
-Especially useful:
+Especially useful here:
 * `(gdb) py-bt` supplementing `(gdb) bt`
 * `(gdb) info threads`
 
