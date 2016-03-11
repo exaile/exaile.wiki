@@ -15,13 +15,13 @@ This page lists some long-term tasks which should probably be done after GI/Gtk3
   * [ ] GtkImageMenuItem has been deprecated in Gtk 3.10. Get rid of its usage or build a replacement
   * [ ] GtkAlignment is deprecated, replace by other widgets
   * [ ] GtkTable is deprecated, replace by GtkTreeView
-  * [ ] `GtkH*`/`GtkV*`:
-    * [ ] GtkHBox, GtkVBox → GtkBox
-    * [ ] GtkHButtonBox, GtkVButtonBox → GtkButtonBox
-    * [ ] GtkHSeparator, GtkVSeparator → GtkSeparator
-    * [ ] GtkHScale, GtkVScale → GtkScale
-    * [ ] GtkHPaned, GtkVPaned → GtkPaned
-  * [ ] GtkComboBoxEntry
+  * [x] `GtkH*`/`GtkV*`:
+    * [x] GtkHBox, GtkVBox → GtkBox
+    * [x] GtkHButtonBox, GtkVButtonBox → GtkButtonBox
+    * [x] GtkHSeparator, GtkVSeparator → GtkSeparator
+    * [x] GtkHScale, GtkVScale → GtkScale
+    * [x] GtkHPaned, GtkVPaned → GtkPaned
+  * [x] GtkComboBoxEntry
   * [ ] Code: deprecation Gtk.Alignment's xalign, yalign, xpad, ypad (not everywhere). Make sure glade isn't adding those again. Use Glade 3.19.x or newer.
     * [x] xpad, ypad
     * [ ] xalign, yalign
