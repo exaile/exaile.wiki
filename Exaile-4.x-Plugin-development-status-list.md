@@ -6,7 +6,7 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
-* audioscrobbler, cd, daapserver, daapclient, desktopcover, grouptagger, icecast, jamendo, karaoke, keybinder, lastfmcovers, lyricsmania, lyricsviewer, lyricswiki, mono, notify, notifyosd, playlistanalyzer, podcast, screensaverpause, somafm
+* audioscrobbler, cd, daapserver, daapclient, desktopcover, grouptagger, icecast, jamendo, karaoke, keybinder, lastfmcovers, lyricsmania, lyricsviewer, lyricswiki, mono, notify, notifyosd, podcast, screensaverpause, somafm
 * moodbar works well but loses some features compared to the old version (e.g. waveform view). These may come back in the future if someone ports them.
 
 # The good
@@ -17,6 +17,7 @@ Plugins go here if they mostly work.
     * There is a BPM column. This plugin adds a widget (next to the volume control) to do manual BPM counting; click the Update button on every beat, then Apply to save it as a tag. To autodetect, right-click on a track &rarr; *Autodetect BPM*. --sjohannes
     * Ok, without this explanation of @sjohannes I wouldn't understand at all that you can click on the label to do manual BPM counting. This is very unintuitive. It should at least give a hint that this widget is about manually counting BPMs and how it works. Maybe add both a tooltip to BPM label and BPM button, swap event box with a button (so users see that there is something to click) and add a button for auto-counting BPM. --genodeftest
 * IPython Console: Works fine but prints some warnings and errors. Coloring doesn't work any more.
+  * In my case coloring works – I don't know how it is supposed to work though. --genodeftest
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
@@ -25,6 +26,17 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
 * A-B Repeat: Not much warnings and no errors, but doesn't work at all.
 * On Screen Display: Can be enabled, but nothing shows up. Needs to be ported from Pixmap, starting with `__init__.py` line 238.
+* Playlist analyzer:
+  * uses old GtkTable (in theory aka. glade .ui file, couldn't find it in practice), might break soon
+  * Traceback when saving files:
+    ```
+Traceback (most recent call last):
+  File "exaile/plugins/playlistanalyzer/analyzer_dialog.py", line 365, in on_generate_clicked
+    self.plugin.write_to_file(tmpl_data['fname'], output_uri, **kwargs)
+  File "exaile/plugins/playlistanalyzer/__init__.py", line 181, in write_to_file
+    with closing(outfile.replace('', False)) as fp:
+TypeError: Gio.File.replace() takes exactly 5 arguments (3 given)
+    ```
 * Mini Mode:
   * Playlist window is only hidden when the button is clicked again (instead of hiding it on loss of focus). Workaround for #222.
   * buttons don't show any ui feedback after some actions (TODO: details unclear -- changing tracks seems to trigger this). Can't move window any more, progress bar doesn't update. Buttons still work fine.
