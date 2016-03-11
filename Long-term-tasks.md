@@ -16,7 +16,7 @@ This page lists some long-term tasks which should probably be done after GI/Gtk3
     * [ ] Icons: [Icon migration guide](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub), [Icon replacement list](https://docs.google.com/spreadsheets/d/1HavJQRPpMuq-N0GoN1wJR-9KEGXpKy3-NEPpZZkUGJY/pub?output=html)
   * [ ] GtkImageMenuItem has been deprecated in Gtk 3.10. Get rid of its usage or build a replacement. Why do the Gtk+ people think they should remove this feature?
   * [ ] GtkAlignment is deprecated, replace by other widgets
-  * [ ] GtkTable is deprecated, replace by GtkTreeView
+  * [ ] GtkTable is deprecated, replace by GtkTreeView, GtkGrid or GtkListBox
   * [x] `GtkH*`/`GtkV*`:
     * [x] GtkHBox, GtkVBox → GtkBox
     * [x] GtkHButtonBox, GtkVButtonBox → GtkButtonBox
