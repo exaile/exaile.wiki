@@ -6,11 +6,33 @@ Plugins that are thoroughly tested go here, if they never failed and hat no warn
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
-* audioscrobbler, cd, daapserver, daapclient, desktopcover, grouptagger, icecast, jamendo, karaoke, keybinder, lastfmcovers, lyricsmania, lyricsviewer, lyricswiki, mono, notify, notifyosd, podcast, screensaverpause, somafm
+* audioscrobbler, cd, daapserver, daapclient, desktopcover, grouptagger, icecast, jamendo, karaoke, keybinder, lastfmcovers, lyricsmania, lyricsviewer, lyricswiki, mono, notify, notifyosd, screensaverpause, somafm
 * moodbar works well but loses some features compared to the old version (e.g. waveform view). These may come back in the future if someone ports them.
 
 # The good
 Plugins go here if they mostly work.
+* podcast: some tracebacks:
+  ```
+Traceback (most recent call last):
+  File "/path/to/exaile/xl/common.py", line 213, in _idle_callback
+    value = func(*args, **kwargs)
+  File "/path/to/exaile/plugins/podcasts/__init__.py", line 188, in _add_to_db
+    self._save_podcasts()
+  File "/path/to/exaile/plugins/podcasts/__init__.py", line 234, in _save_podcasts
+    h.write('%s\t%s\n' % (url, title))
+UnicodeEncodeError: 'ascii' codec can't encode character u'\xeb' in position 60: ordinal not in range(128)
+  ```
+  and
+  ```
+ERROR   : Error loading podcast
+Traceback (most recent call last):
+  File "/path/to/exaile/plugins/podcasts/__init__.py", line 158, in _parse_podcast
+    title = d['feed']['title']
+  File "/path/to/exaile/plugins/podcasts/_feedparser.py", line 199, in __getitem__
+    return UserDict.__getitem__(self, realkey)
+KeyError: 'title'
+  ```
+  the latter can probably be solved by updating feedparser.
 * previewdevice: UI is not pretty (box sizes change when seeking), but it works. In rare cases [conflicts with bpm](https://github.com/exaile/exaile/pull/202#discussion_r48091221) occur.
 * bpm: In rare cases [conflicts with previewdevice](https://github.com/exaile/exaile/pull/202#discussion_r48091221) occur.
   * What should this plugin do? I never see any bpm counts in main window. --genodeftest
