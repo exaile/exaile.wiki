@@ -39,7 +39,7 @@ KeyError: 'title'
     * There is a BPM column. This plugin adds a widget (next to the volume control) to do manual BPM counting; click the Update button on every beat, then Apply to save it as a tag. To autodetect, right-click on a track &rarr; *Autodetect BPM*. --sjohannes
     * Ok, without this explanation of @sjohannes I wouldn't understand at all that you can click on the label to do manual BPM counting. This is very unintuitive. It should at least give a hint that this widget is about manually counting BPMs and how it works. Maybe add both a tooltip to BPM label and BPM button, swap event box with a button (so users see that there is something to click) and add a button for auto-counting BPM. --genodeftest
 * IPython Console: Works fine but prints some warnings and errors. Coloring doesn't work any more.
-  * In my case coloring works – I don't know how it is supposed to work though. --genodeftest
+  * probably needs a refresh to newer APIs. --genodeftest
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
