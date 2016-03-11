@@ -1,6 +1,8 @@
 This page lists some long-term tasks which should probably be done after GI/Gtk3 migration:
 
 * [ ] migrate to Python 3
+* [ ] fix or remove CollectionToolTip → TrackListToolTip → TrackListInfoPane → xlgui/widgets/info.py
+  * relies on GtkTable, deprecated (Gtk2 only) Pango features and probably other stuff too
 * [ ] redesign preferences page, see [#106](https://github.com/exaile/exaile/pull/106#issuecomment-112257254) and [#117](https://github.com/exaile/exaile/issues/117#issuecomment-114544119) for reasons why.
 * [ ] Add more unit tests, and pull request builder
 * [ ] get rid of everything deprecated in Gtk 3.x to prepare for Gtk 4. There will be API changes (deprecations, breaks?) because parts of Exaile's API e.g. based on GtkStock, which is deprecated.
@@ -12,7 +14,7 @@ This page lists some long-term tasks which should probably be done after GI/Gtk3
     * [ ] `GtkWidget.get_style()` is deprecated.
   * [ ] Gtk.Stock is deprecated.
     * [ ] Icons: [Icon migration guide](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub), [Icon replacement list](https://docs.google.com/spreadsheets/d/1HavJQRPpMuq-N0GoN1wJR-9KEGXpKy3-NEPpZZkUGJY/pub?output=html)
-  * [ ] GtkImageMenuItem has been deprecated in Gtk 3.10. Get rid of its usage or build a replacement
+  * [ ] GtkImageMenuItem has been deprecated in Gtk 3.10. Get rid of its usage or build a replacement. Why do the Gtk+ people think they should remove this feature?
   * [ ] GtkAlignment is deprecated, replace by other widgets
   * [ ] GtkTable is deprecated, replace by GtkTreeView
   * [x] `GtkH*`/`GtkV*`:
