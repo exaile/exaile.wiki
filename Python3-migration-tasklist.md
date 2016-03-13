@@ -1,0 +1,121 @@
+
+# Dependencies on other python packages
+This is a clone of DEPS file
+##Essential:
+* [x] python (== 2.7.x)
+	* python3 of course
+* [x] gtk+ >= 3.10
+	* through pygobject
+* [x] gstreamer >= 1.4
+	* through pygobject
+* [x] gstreamer-plugins-good >= 1.4
+	* through pygobject
+* [x] mutagen (>= 1.10)
+	* package supports both python2 and python3
+	* see https://bitbucket.org/lazka/mutagen/overview
+* [x] dbus-python
+	* package supports both python2 and python3
+	* see https://wiki.freedesktop.org/www/Software/DBusBindings/#dbus-python
+* [x] pygobject (>= 3.13.2)
+	* package supports both python2 and python3
+	* see https://wiki.gnome.org/Projects/PyGObject
+* [x] python-cairo
+	* package supports both python2 and python3
+	* see http://cairographics.org/pycairo/
+* GIR libraries for GTK+/GStreamer
+	* not applicable: no python libraries
+
+##Translation:
+
+* [x] gettext
+	* included in python3 standard library
+
+##Documentation:
+
+* [x] sphinx
+	* package supports both python2 and python3
+	* see https://pypi.python.org/pypi/Sphinx/1.3.4
+* help2man
+	* not applicable: binary file
+
+
+##Device detection (one of the following):
+
+* hal
+	* deprecated and replaced by udisks(2)
+* udisks
+	* deprecated and replaced by udisks2
+* [x] udisks2
+	* through pygobject
+
+##CD info:
+
+* [ ] python-cddb
+	* not yet ported to python3
+	* hasn't seen an update in 12 years. Does it even work?
+
+##Last.FM integration:
+
+* [x] pylast
+	* package supports both python2 and python3
+	* see https://pypi.python.org/pypi/pylast
+
+##Musicbrainz covers:
+
+* [?] musicbrainzngs
+	* package supports both python2 and python3
+	* build and shipped for both python2 and python3 on Debian and Fedora, but not on arch
+
+##Podcast plugin:
+
+* [x] feedparser
+	* package supports both python2 and python3
+	* see https://pypi.python.org/pypi/feedparser/5.2.1
+
+##Scalable icons:
+
+* [x] librsvg2
+	* through pygobject
+	* not directly used (only through Gtk+ API)
+
+# More dependencies not yet listed in DEPS file
+Not yet in DEPS file, but in PLUGININFO files:
+
+##IPython console: 
+
+* [x] IPython
+	* package supports both python2 and python3
+	* see https://ipython.org/
+
+##Keybinder
+
+* [x] Keybinder3
+	* through pygobject
+
+##lyricwiki
+
+* [ ] Beautifulsoup
+	* needs to be ported to beautifulsoup4
+		* package supports both python2 and python3
+		* see http://www.crummy.com/software/BeautifulSoup/
+
+##wikipedia
+
+* [x] WebKit2Gtk4 (Gtk+ 3.x WebKit 2)
+	* through pygobject
+
+##lyricsmania
+
+* [x] lxml
+	* package supports both python2 and python3
+	* see https://pypi.python.org/pypi/lxml/3.5.0
+
+##Notifyosd, notify:
+
+* [x] libnotify
+	* through pygobject
+
+##winmmkeys
+
+* [ ] pyHook
+	* status unclear, no recent update available
