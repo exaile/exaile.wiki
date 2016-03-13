@@ -48,74 +48,75 @@ This is a clone of DEPS file
 * [x] udisks2
 	* through pygobject
 
-##CD info:
-
-* [ ] python-cddb
-	* not yet ported to python3
-	* hasn't seen an update in 12 years. Does it even work?
-
-##Last.FM integration:
-
-* [x] pylast
-	* package supports both python2 and python3
-	* see https://pypi.python.org/pypi/pylast
-
-##Musicbrainz covers:
-
-* [?] musicbrainzngs
-	* package supports both python2 and python3
-	* build and shipped for both python2 and python3 on Debian and Fedora, but not on arch
-
-##Podcast plugin:
-
-* [x] feedparser
-	* package supports both python2 and python3
-	* see https://pypi.python.org/pypi/feedparser/5.2.1
-
 ##Scalable icons:
 
 * [x] librsvg2
 	* through pygobject
 	* not directly used (only through Gtk+ API)
 
-# More dependencies not yet listed in DEPS file
+##Plugins from DEPS file
+###CD info:
+
+* [ ] python-cddb
+	* not yet ported to python3
+	* hasn't seen an update in 12 years. Does it even work?
+
+###Last.FM integration:
+
+* [x] pylast
+	* package supports both python2 and python3
+	* see https://pypi.python.org/pypi/pylast
+
+###Musicbrainz covers:
+
+* [?] musicbrainzngs
+	* package supports both python2 and python3
+	* build and shipped for both python2 and python3 on Debian and Fedora, but not on arch
+
+###Podcast plugin:
+
+* [x] feedparser
+	* package supports both python2 and python3
+	* see https://pypi.python.org/pypi/feedparser/5.2.1
+
+## More dependencies not yet listed in DEPS file
 Not yet in DEPS file, but in PLUGININFO files:
 
-##IPython console: 
+###IPython console: 
 
 * [x] IPython
 	* package supports both python2 and python3
 	* see https://ipython.org/
 
-##Keybinder
+###Keybinder
 
 * [x] Keybinder3
 	* through pygobject
 
-##lyricwiki
+###lyricwiki
 
 * [ ] Beautifulsoup
 	* needs to be ported to beautifulsoup4
 		* package supports both python2 and python3
 		* see http://www.crummy.com/software/BeautifulSoup/
 
-##wikipedia
+###wikipedia
 
 * [x] WebKit2Gtk4 (Gtk+ 3.x WebKit 2)
 	* through pygobject
 
-##lyricsmania
+###lyricsmania
 
 * [x] lxml
 	* package supports both python2 and python3
 	* see https://pypi.python.org/pypi/lxml/3.5.0
 
-##Notifyosd, notify:
+###Notifyosd, notify:
 
 * [x] libnotify
 	* through pygobject
 
-##winmmkeys
+###winmmkeys
 
 * [ ] pyHook
 	* status unclear, no recent update available
