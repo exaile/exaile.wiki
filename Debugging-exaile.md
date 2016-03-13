@@ -21,7 +21,7 @@ Looking at `exaile --help` reveals:
 Refer to the [Python Documentation](https://wiki.python.org/moin/DebuggingWithGdb)
 Especially useful here:
 * `(gdb) py-bt` supplementing `(gdb) bt`
-* `(gdb) info threads`
+* `(gdb) info threads`. Note that [python itself is single-threaded](https://docs.python.org/3/glossary.html#term-global-interpreter-lock) unless you are using `concurrent.futures.ProcessPoolExecutor` or some similiar stuff.
 
 # Tips for debugging issues related to Gtk+ or GLib
 Look at documentation for [Gtk+](https://developer.gnome.org/gtk3/stable/gtk-running.html) and [GLib](https://developer.gnome.org/glib/stable/glib-running.html). This e.g. reveals a practical way to get rid of `Gtk-WARNING`s:
