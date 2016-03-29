@@ -21,7 +21,10 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * Ogg Opus tags can now be read correctly (#150).
 * Show loading indicator when opening large playlists (#135).
 * Fixed tracklist selection when a new track plays while the tracklist is being filtered (#80).
-* New tracklist column: Year (#127).
+* New tracklist columns: Year (#127), Language (#252, tagger support in #208).
+* Save the Track Properties dialog location and size (#212).
+* MP3 transcoding now uses the `lamemp3enc` GStreamer plugin instead of `lame` (#214).
+* Smart playlists can now be correctly exported (#216).
 
 
 ### Plugins
@@ -34,6 +37,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * **lastfmlove** now depends on pylast.
 * **minimode**'s Playlist window now acts more like a normal window than a popup (it doesn't hide automatically) (#222).
 * **moodbar** has been rewritten to use the GTK+ 3 drawing system. However, some visualization options have not been reimplemented.
+* **mpris2** is a new plugin that implements most of the MPRIS 2.2 spec. A few minor functionalities are still missing, and there is no plan to implement the optional TrackList interface.
 * When **previewdevice** is enabled, **moodbar** also replaces the secondary (preview) player with a moodbar (#81).
 * **xkeys** has been replaced by **keybinder**. The new plugin requires libkeybinder3.
 
@@ -44,5 +48,6 @@ Any help in porting forward some of the removed plugins and functionalities will
 
 * Please note the dependency changes in the [General changes](#general-changes) and [Plugins](#plugins) sections.
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
-* There is a new MANPREFIX variable to set where manpages are installed (#70).
+* There is a new `MANPREFIX` variable to set where manpages are installed (#70).
+* The Makefile will now only install config files to `/etc` when `PREFIX` is `/usr`; otherwise they are installed to `$PREFIX/etc` (#62).
 * On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies
