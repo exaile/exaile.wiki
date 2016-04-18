@@ -39,3 +39,9 @@ Notes:
 To mark deprecations, this could be helpful: https://wiki.python.org/moin/PythonDecoratorLibrary#Generating_Deprecation_Warnings
 
 An older version of this list is in exaile/FUTURE and should probably be updated…
+
+# useful tools
+* [sysprof](https://wiki.gnome.org/Apps/Sysprof) (note the 3.20 update), [git](https://git.gnome.org/browse/sysprof/)
+
+# useful documentation
+* [Designing APIs for multiple languages](https://blogs.gnome.org/chergert/2016/04/18/designing-apis-for-multiple-languages/) focuses on C <-> python interaction
