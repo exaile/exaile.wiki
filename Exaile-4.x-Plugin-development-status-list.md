@@ -2,7 +2,8 @@ This page is related to [PyGI migration tasklist (GTK3 GStreamer 1.x)](https://g
 
 # The perfect
 Plugins that are thoroughly tested go here, if they never failed and hat no warnings or errors.
-* alarmclock, console, gnomemmkeys, helloworld, history, mainmenubutton, replaygain, winmmkeys, wikipedia, equalizer
+* alarmclock, console, gnomemmkeys, helloworld, history, replaygain, winmmkeys, wikipedia, equalizer
+* mainmenubutton triggers [GNOME bug 765134](https://bugzilla.gnome.org/show_bug.cgi?id=765134) (fixed in GTK+ 3.20.4).
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
