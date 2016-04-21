@@ -57,3 +57,8 @@ Any help in porting forward some of the removed plugins and functionalities will
 * There is a new `MANPREFIX` variable to set where manpages are installed (#70).
 * The Makefile will now only install config files to `/etc` when `PREFIX` is `/usr`; otherwise they are installed to `$PREFIX/etc` (#62).
 * On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies
+
+
+### Known issues
+
+* The *mainmenubutton* plugin may crash due to a [GTK+ bug](https://buzgzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.20.4 (#257).
