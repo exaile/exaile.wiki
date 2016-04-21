@@ -15,7 +15,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [x] Decrease size of tracklist tabs.
   * [ ] If *Prefs > Appearance > Tab placement* is Left or Right, it looks terrible.
   * [ ] We force 6px padding to deal with Adwaita's massive padding, but 6px is actually larger than normal on some other themes. Hmm....
-* [x] Rewrite Moodbar - WIP in `new-moodbar` branch.
+* [x] Rewrite Moodbar
   * [x] Port to Cairo.
     * Features that likely won't make it to 4.0: *waveform*, *darken*. Code for *tint* is there but unused.
   * [x] Refactor code to make it easier to use different visualisations and cache formats.
@@ -79,8 +79,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] Update installation docs, remove 0.10 references
 
 #### GTK3
-* [ ] GdkPixmap and GdkDrawable are gone: OSD, xlgui/icons, moodbar
-  * moodbar: `expose-event` signal must be replaced by `draw` signal
+* [ ] GdkPixmap and GdkDrawable are gone: OSD, xlgui/icons
 
 ### Bugs we're aware of
 * [ ] copy_async no longer exists - playlist file export breaks
