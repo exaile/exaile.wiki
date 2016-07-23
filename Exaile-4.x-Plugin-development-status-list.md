@@ -1,9 +1,10 @@
 This page is related to [PyGI migration tasklist (GTK3 GStreamer 1.x)](https://github.com/exaile/exaile/wiki/PyGI-migration-tasklist-(GTK3-GStreamer-1.x)). While porting exaile to Gtk 3.x some plugins broke and others have possibly been broken for some time before. To contribute to this list please test your plugins and report what works or what doesn't. Make sure you watch stdout/stderr (exaile output to console) and report anything you see. You can ignore warnings about Gtk deprecations such as `xalign` for now. At some point we should disable all plugins that are not perfect (or at least good).
 
 # The perfect
-Plugins that are thoroughly tested go here, if they never failed and hat no warnings or errors.
+Plugins that are thoroughly tested go here, if they never failed and has no warnings or errors.
 * alarmclock, console, gnomemmkeys, helloworld, history, replaygain, winmmkeys, wikipedia, equalizer
 * mainmenubutton triggers [GNOME bug 765134](https://bugzilla.gnome.org/show_bug.cgi?id=765134) (fixed in GTK+ 3.20.4).
+* mpris2: Missing the LoopStatus and Shuffle property change signals, which very few clients care about.
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
@@ -82,7 +83,7 @@ Plugins go here if they can't be enabled at all, even if dependencies match.
 These plugins have not been tested.
 * amazoncovers, awn, bookmarks, currentsong, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper
 
-## The parking lot
+# The parking lot
 These plugins will be removed from Exaile and added to the [parking lot](https://github.com/exaile/exaile-plugin-parking-lot), as it would take significant effort to fix them.
 
 This mostly affects plugins which depend on external libraries not yet ready for Gtk+ 3.x. Need upstream fixes or replacements.
