@@ -20,14 +20,19 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * Disallow mouse scrolling on numeric tags in the tag editor to prevent accidental changes (#6).
 * Ogg Opus tags can now be read correctly (#150).
 * Show loading indicator when opening large playlists (#135).
-* Fix bug on tracklist selection when a new track plays while the tracklist is being filtered (#80).
-* New tracklist columns: Year (#127), Language (#252, tagger support in #208).
+* Fixed bug on tracklist selection when a new track plays while the tracklist is being filtered (#80).
+* New tracklist columns: Year (#127), Language (#252, tagger support in #208), Website.
 * Save the Track Properties dialog location and size (#212, #236).
 * MP3 transcoding now uses the *lamemp3enc* GStreamer plugin instead of *lame* (#214).
 * Smart playlists can now be correctly exported (#216).
 * The progress bar now seeks on mouse scroll (#230).
-* Fix Track Properties dialog not showing up when the BPM tag is non-numeric (#209, #235).
+* Fixed Track Properties dialog not showing up when the BPM tag is non-numeric (#209, #235).
 * Unknown tags are now shown as empty instead of "Unknown", except in the title field (#250).
+* Matroska files with no TimecodeScale are now supported.
+* Fixed showing of Matroska discnumber and tracknumber tags.
+* Exaile now includes a 128x128 icon.
+* When going up the directory hierarchy in the Files panel, the previous directory is selected.
+* Searching on the collection and tracklist can be done regardless of diacritics (#176).
 
 
 ### Plugins
@@ -37,6 +42,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * **contextinfo**, **droptrayicon**, and **ipod** have been removed because they are not compatible with the new PyGObject API.
 * **equalizer** presets have been normalized so they are of somewhat similar loudness (#104). Existing configs may not be affected.
 * **exfalso** has been removed because it has not worked with up-to-date versions of Ex Falso for a while now.
+* **ipconsole** works with IPython 5, although some features are still buggy.
 * **jamendo** now uses the built-in json module from Python instead of bundling simplejson (#205).
 * **lastfmlove** now depends on system pylast instead of bundling its own (#183).
 * **minimode**'s Playlist window now acts more like a normal window than a popup (it doesn't hide automatically) (#222).
