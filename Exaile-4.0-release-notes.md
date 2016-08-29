@@ -33,6 +33,12 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * Exaile now includes a 128x128 icon.
 * When going up the directory hierarchy in the Files panel, the previous directory is selected.
 * Searching on the collection and tracklist can be done regardless of diacritics (#176).
+* Fixed intermittent segfault when quickly browsing through menus (#97, #283).
+* Support for `.aac` files.
+* Fixed reading certain wav files.
+* Fixed failure on deleting tags from certain formats (#152, #286).
+* Smart playlist now supports filtering by bitrate (#274).
+* A lot of dialog windows that were previously parentless are now properly attached to an Exaile window.
 
 
 ### Plugins
