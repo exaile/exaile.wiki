@@ -64,11 +64,10 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * added an implicit minimum size for both sides of the pane. Same fix for preferences dialog
   * partially done, see above
 * [x] Tag editor: the "apply to all" toggle buttons are too large (when not toggled). See [#167](https://github.com/exaile/exaile/pull/167)
-* [ ] Update `xlgui/cover.py`. It has [Lots of thread related issues](https://github.com/exaile/exaile/issues/83), most notably crashers due editing UI from non-main thread. Port to GtkTemplate and renew code style.
 
 ### Stuff nobody is doing yet
 * [ ] Update documentation and special files like README and INSTALLATION
-
+* [ ] Update `xlgui/cover.py`. It has [Lots of thread related issues](https://github.com/exaile/exaile/issues/83), most notably crashers due editing UI from non-main thread. Port to GtkTemplate and renew code style.
 
 #### GtkBuilder/Glade file migration to 3.x:
 * [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
