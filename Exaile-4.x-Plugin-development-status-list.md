@@ -48,7 +48,7 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * Librivox: connection error, maybe API has changed?; UI needs to be ported to Gtk 3.x, is using deprecated stuff
 * inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
 * A-B Repeat: Not much warnings and no errors, but doesn't work at all.
-* On Screen Display: Can be enabled, but nothing shows up. Needs to be ported from Pixmap, starting with `__init__.py` line 238.
+* On Screen Display (`osd`): Can be enabled, but nothing shows up. Needs to be ported from Pixmap, starting with `__init__.py` line 238.
 * Playlist analyzer:
   * uses old GtkTable (in theory aka. glade .ui file, couldn't find it in practice), might break soon
   * Traceback when saving files:
