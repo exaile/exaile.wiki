@@ -8,7 +8,7 @@ Plugins that are thoroughly tested go here, if they never failed and has no warn
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
-* audioscrobbler, cd, daapserver, daapclient, desktopcover, grouptagger, icecast, jamendo, karaoke, keybinder, lastfmcovers, lyricsmania, lyricsviewer, lyricswiki, mono, notify, notifyosd, screensaverpause, somafm
+* audioscrobbler, cd, daapserver, daapclient, desktopcover, grouptagger, icecast, jamendo, karaoke, keybinder, lyricsmania, lyricsviewer, lyricswiki, mono, notify, notifyosd, screensaverpause, somafm
 * moodbar works well but loses some features compared to the old version (e.g. waveform view). These may come back in the future if someone ports them.
 
 # The good
@@ -75,6 +75,7 @@ Traceback (most recent call last):
     self.remove(self.iter_nth_child(None, position))
 TypeError: Argument 1 does not allow None as a value
     ```
+* lastfmcovers: Doesn't fetch any covers for common albums of common artists. No error messages.
 
 # The ugly
 Plugins go here if they can't be enabled at all, even if dependencies match.
