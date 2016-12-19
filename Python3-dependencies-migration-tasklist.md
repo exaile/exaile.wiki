@@ -5,6 +5,7 @@ This is a clone of DEPS file
 * [x] python (== 2.7.x)
 	* python3 of course
 * [x] gtk+ >= 3.10
+	* preferred: gtk+ >=3.20.4, not only because of [#257](https://github.com/exaile/exaile/issues/257)
 	* through pygobject
 * [x] gstreamer >= 1.4
 	* through pygobject
