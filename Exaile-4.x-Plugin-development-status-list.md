@@ -50,16 +50,6 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * A-B Repeat: Not much warnings and no errors, but doesn't work at all.
 * On Screen Display (`osd`): Can be enabled, but nothing shows up. Needs to be ported from Pixmap, starting with `__init__.py` line 238.
 * Playlist analyzer:
-  * uses old GtkTable (in theory aka. glade .ui file, couldn't find it in practice), might break soon
-  * Traceback when saving files:
-    ```
-Traceback (most recent call last):
-  File "exaile/plugins/playlistanalyzer/analyzer_dialog.py", line 365, in on_generate_clicked
-    self.plugin.write_to_file(tmpl_data['fname'], output_uri, **kwargs)
-  File "exaile/plugins/playlistanalyzer/__init__.py", line 181, in write_to_file
-    with closing(outfile.replace('', False)) as fp:
-TypeError: Gio.File.replace() takes exactly 5 arguments (3 given)
-    ```
 * Mini Mode:
   * Playlist window is only hidden when the button is clicked again (instead of hiding it on loss of focus). Workaround for #222.
   * buttons don't show any ui feedback after some actions (TODO: details unclear -- changing tracks seems to trigger this). Can't move window any more, progress bar doesn't update. Buttons still work fine.
