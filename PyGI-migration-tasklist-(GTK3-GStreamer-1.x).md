@@ -77,9 +77,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [X] Plugins complete: GroupTagger, LyricsWiki, BPM
 * [ ] Add more glade implementations to replace handcoded stuff? Doesn't work with inheritance.
 
-#### GStreamer
-* [ ] Update installation docs, remove 0.10 references
-
 #### GTK3
 * [ ] GdkPixmap and GdkDrawable are gone: OSD, xlgui/icons
 
@@ -105,6 +102,8 @@ Traceback (most recent call last):
 AttributeError: 'NoneType' object has no attribute 'get_width'
 ```
 
+### Some more bugs already fixed:
+* [x] Update installation docs, remove GStreamer 0.10 references
 * [X] Transparency doesn't work 
 * [X] "Collection is empty" message should be centered vertically.
 * [X] Rating bar in context menu of tracks does not work (GdkEvent stuff)
