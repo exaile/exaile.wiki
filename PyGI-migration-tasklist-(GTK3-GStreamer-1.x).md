@@ -59,7 +59,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [x] Fix export playlist
 * [x] Fix import playlist
 
-#### Stuff [@genodeftest](https://github.com/genodeftest/exaile/tree/gi) is doing:
+#### Stuff [@genodeftest](https://github.com/genodeftest/exaile/) is doing:
 * [x] migration to Gtk 3.10: Deprecation of GtkHBox, GtkVBox, GtkHButtonBox, GtkVButtonBox, GtkHSeparator, GtkVSeparator, GtkAlignment, GtkTable, GtkStock (including stock icons), GtkMisc:xalign, GtkMisc:yalign, GtkMisc:xpad, GtkMisc:ypad; a little bit of cleanup
   * [x] Glade file migration (main), see [#101](https://github.com/exaile/exaile/pull/101) and [#102](https://github.com/exaile/exaile/pull/102)
   * [x] plugin glade files, see [#105](https://github.com/exaile/exaile/pull/105)
