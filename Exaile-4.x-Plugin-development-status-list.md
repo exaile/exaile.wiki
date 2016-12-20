@@ -13,6 +13,8 @@ Plugins go here if no issues were found but they were not thoroughly tested.
 
 # The good
 Plugins go here if they mostly work.
+* Playlist analyzer:
+    * exports a HTML file, but doesn't look nice
 * podcast: some tracebacks:
   ```
 Traceback (most recent call last):
@@ -49,7 +51,6 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
 * A-B Repeat: Not much warnings and no errors, but doesn't work at all.
 * On Screen Display (`osd`): Can be enabled, but nothing shows up. Needs to be ported from Pixmap, starting with `__init__.py` line 238.
-* Playlist analyzer:
 * Mini Mode:
   * Playlist window is only hidden when the button is clicked again (instead of hiding it on loss of focus). Workaround for #222.
   * buttons don't show any ui feedback after some actions (TODO: details unclear -- changing tracks seems to trigger this). Can't move window any more, progress bar doesn't update. Buttons still work fine.
