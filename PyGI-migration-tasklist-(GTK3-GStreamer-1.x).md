@@ -67,6 +67,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * added an implicit minimum size for both sides of the pane. Same fix for preferences dialog
   * partially done, see above
 * [x] Tag editor: the "apply to all" toggle buttons are too large (when not toggled). See [#167](https://github.com/exaile/exaile/pull/167)
+* [x] copy_async no longer exists - playlist file export breaks
 
 ### Stuff nobody is doing yet
 * [ ] Update documentation and special files like README and INSTALLATION
@@ -81,7 +82,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [ ] GdkPixmap and GdkDrawable are gone: OSD, xlgui/icons
 
 ### Bugs we're aware of
-* [ ] copy_async no longer exists - playlist file export breaks
 * [ ] Playlist search freezes (regression introduced?)
 * [ ] Some plugins are broken, see [Exaile 4.x Plugin development status list](https://github.com/exaile/exaile/wiki/Exaile-4.x-Plugin-development-status-list) for details
 * [ ] Drag and drop has various errors (maybe time to get rid of legacy stuff?)
