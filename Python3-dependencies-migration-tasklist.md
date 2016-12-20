@@ -121,3 +121,6 @@ Not yet in DEPS file, but in PLUGININFO files:
 
 * [ ] pyHook
 	* status unclear, no recent update available
+        * Can be removed if not available for Python 3, now that we have experimental support for `keyboard`.
+* [x] keyboard
+        * Supports Python 2 and 3.
