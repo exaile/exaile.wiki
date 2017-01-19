@@ -57,8 +57,9 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * **mpris2** is a new plugin that implements most of the MPRIS 2.2 spec. A few minor functionalities are still missing, and there is no plan to implement the optional TrackList interface.
 * **podcasts** now depends on system feedparser instead of bundling its own (#242).
 * When **previewdevice** is enabled, **moodbar** also replaces the secondary (preview) player with a moodbar (#81).
-* **xkeys** has been replaced by **keybinder**. The new plugin requires libkeybinder3.
+* **wikipedia** now uses WebKit2 instead of WebKit.
 * **winmmkeys** now has experimental support for the *keyboard* module (you may have to tick "Show potentially broken plugins").
+* **xkeys** has been replaced by **keybinder**. The new plugin requires libkeybinder3.
 
 Any help in porting forward some of the removed plugins and functionalities will be appreciated.
 
