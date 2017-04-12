@@ -39,6 +39,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * Fixed failure on deleting tags from certain formats (#152, #286).
 * Smart playlist now supports filtering by bitrate (#274).
 * A lot of dialog windows that were previously parentless are now properly attached to an Exaile window.
+* When using PulseAudio, other PA clients will classify the stream as music and correctly show Exaile's application name and icon (#324).
 
 
 ### Plugins
