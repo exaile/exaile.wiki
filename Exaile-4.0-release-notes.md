@@ -9,7 +9,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 
 ### General changes
 
-* Exaile now depends on GTK+ >=3.10 and GStreamer >=1.4.
+* Exaile now depends on GTK+ >=3.10 and GStreamer >=1.6.
 * The Python version requirement has been bumped up to 2.7.
 * Exaile's playback engine has been rewritten. There is only one engine now, which supports gapless, fade in/out, and crossfade features (the latter is still experimental).
 
