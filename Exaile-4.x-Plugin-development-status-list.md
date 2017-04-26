@@ -3,7 +3,7 @@ This page is related to [PyGI migration tasklist (GTK3 GStreamer 1.x)](https://g
 # The perfect
 Plugins that are thoroughly tested go here, if they never failed and has no warnings or errors.
 * alarmclock, console, helloworld, history, replaygain, winmmkeys, wikipedia, equalizer
-* mainmenubutton triggers [GNOME bug 765134](https://bugzilla.gnome.org/show_bug.cgi?id=765134) (fixed in GTK+ 3.20.4).
+* mainmenubutton triggers [GNOME bug 765134](https://bugzilla.gnome.org/show_bug.cgi?id=765134) (fixed in GTK+ 3.22).
 * mpris2: Missing the LoopStatus and Shuffle property change signals, which very few clients care about.
 
 # The possibly perfect
