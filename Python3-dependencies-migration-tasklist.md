@@ -1,6 +1,9 @@
-
 # Dependencies on other python packages
-This is a clone of DEPS file
+There are only 2 external dependencies remaining, which might block Exaile to move to Python3:
+* [cddb](https://github.com/exaile/exaile/wiki/Python3-dependencies-migration-tasklist/#cd-info)
+* [Beautifulsoup](https://github.com/exaile/exaile/wiki/Python3-dependencies-migration-tasklist/#lyricwiki)
+
+This file was created as a clone of the DEPS file
 
 ## Essential:
 * [x] python (== 2.7.x)
