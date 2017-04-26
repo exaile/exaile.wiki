@@ -76,4 +76,4 @@ Any help in porting forward some of the removed plugins and functionalities will
 
 ### Known issues
 
-* The *mainmenubutton* plugin may crash due to a [GTK+ bug](https://bugzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.20.4 (#257).
+* The *mainmenubutton* plugin may crash due to a [GTK+ bug](https://bugzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.22 (#257).
