@@ -1,7 +1,6 @@
 # Dependencies on other python packages
-There are only 2 external dependencies remaining, which might block Exaile to move to Python3:
+There is only one external dependency remaining, which might block Exaile to move to Python3:
 * [cddb](https://github.com/exaile/exaile/wiki/Python3-dependencies-migration-tasklist/#cd-info)
-* [Beautifulsoup](https://github.com/exaile/exaile/wiki/Python3-dependencies-migration-tasklist/#lyricwiki)
 
 This file was created as a clone of the DEPS file
 
@@ -100,7 +99,7 @@ Not yet in DEPS file, but in PLUGININFO files:
 
 ### lyricwiki
 
-* [ ] Beautifulsoup
+* [x] Beautifulsoup
 	* Exaile needs to be ported to beautifulsoup4
 		* this can be ahead of the switch to python3 since package supports both versions
 		* see http://www.crummy.com/software/BeautifulSoup/
