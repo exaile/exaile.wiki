@@ -1,7 +1,8 @@
 
 # Dependencies on other python packages
 This is a clone of DEPS file
-##Essential:
+
+## Essential:
 * [x] python (== 2.7.x)
 	* python3 of course
 * [x] gtk+ >= 3.10
@@ -26,12 +27,12 @@ This is a clone of DEPS file
 * GIR libraries for GTK+/GStreamer
 	* not applicable: no python libraries
 
-##Translation:
+## Translation:
 
 * [x] gettext
 	* included in python3 standard library
 
-##Documentation:
+## Documentation:
 
 * [x] sphinx
 	* package supports both python2 and python3
@@ -39,8 +40,7 @@ This is a clone of DEPS file
 * help2man
 	* not applicable: binary file
 
-
-##Device detection (one of the following):
+## Device detection (one of the following):
 
 * hal
 	* deprecated and replaced by udisks(2)
@@ -49,32 +49,33 @@ This is a clone of DEPS file
 * [x] udisks2
 	* through pygobject
 
-##Scalable icons:
+## Scalable icons:
 
 * [x] librsvg2
 	* through pygobject
 	* not directly used (only through Gtk+ API)
 
-##Plugins from DEPS file
-###CD info:
+## Plugins from DEPS file
+
+### CD info:
 
 * [ ] python-cddb
 	* not yet ported to python3
 	* hasn't seen an update in 12 years. Does it even work?
 
-###Last.FM integration:
+### Last.FM integration:
 
 * [x] pylast
 	* package supports both python2 and python3
 	* see https://pypi.python.org/pypi/pylast
 
-###Musicbrainz covers:
+### Musicbrainz covers:
 
 * [?] musicbrainzngs
 	* package supports both python2 and python3
 	* build and shipped for both python2 and python3 on Debian and Fedora, but not on arch
 
-###Podcast plugin:
+### Podcast plugin:
 
 * [x] feedparser
 	* package supports both python2 and python3
@@ -83,41 +84,41 @@ This is a clone of DEPS file
 ## More dependencies not yet listed in DEPS file
 Not yet in DEPS file, but in PLUGININFO files:
 
-###IPython console: 
+### IPython console: 
 
 * [x] IPython
 	* package supports both python2 and python3
 	* see https://ipython.org/
 
-###Keybinder
+### Keybinder
 
 * [x] Keybinder3
 	* through pygobject
 
-###lyricwiki
+### lyricwiki
 
 * [ ] Beautifulsoup
 	* needs to be ported to beautifulsoup4
 		* package supports both python2 and python3
 		* see http://www.crummy.com/software/BeautifulSoup/
 
-###wikipedia
+### wikipedia
 
 * [x] WebKit2Gtk4 (Gtk+ 3.x WebKit 2)
 	* through pygobject
 
-###lyricsmania
+### lyricsmania
 
 * [x] lxml
 	* package supports both python2 and python3
 	* see https://pypi.python.org/pypi/lxml/3.5.0
 
-###Notifyosd, notify:
+### Notifyosd, notify:
 
 * [x] libnotify
 	* through pygobject
 
-###winmmkeys
+### winmmkeys
 
 * [ ] pyHook
 	* status unclear, no recent update available
