@@ -1,6 +1,5 @@
 # Dependencies on other python packages
-There is only one external dependency remaining, which might block Exaile to move to Python3:
-* [cddb](https://github.com/exaile/exaile/wiki/Python3-dependencies-migration-tasklist/#cd-info)
+Except for one optional dependency, [cddb](https://github.com/exaile/exaile/wiki/Python3-dependencies-migration-tasklist#cd-info), every piece of software required by Exaile is available for Python 3. This page is thus archived. See [#246](https://github.com/exaile/exaile/issues/246) instead.
 
 This file was created as a clone of the DEPS file
 
