@@ -74,7 +74,7 @@ This file was created as a clone of the DEPS file
 
 * [x] musicbrainzngs
 	* package supports both python2 and python3
-	* build and shipped for both python2 and python3 on Debian and Fedora, but not on arch
+	* build and shipped for both python2 and python3 on Debian, Fedora and Arch
 
 ### Podcast plugin:
 
