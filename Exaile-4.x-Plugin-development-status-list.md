@@ -16,7 +16,7 @@ Plugins go here if they mostly work.
 * Playlist analyzer:
     * exports a HTML file, but doesn't look nice
 * podcast: some tracebacks:
-  ```
+```
 Traceback (most recent call last):
   File "/path/to/exaile/xl/common.py", line 213, in _idle_callback
     value = func(*args, **kwargs)
@@ -25,9 +25,9 @@ Traceback (most recent call last):
   File "/path/to/exaile/plugins/podcasts/__init__.py", line 234, in _save_podcasts
     h.write('%s\t%s\n' % (url, title))
 UnicodeEncodeError: 'ascii' codec can't encode character u'\xeb' in position 60: ordinal not in range(128)
-  ```
+```
   and
-  ```
+```
 ERROR   : Error loading podcast
 Traceback (most recent call last):
   File "/path/to/exaile/plugins/podcasts/__init__.py", line 158, in _parse_podcast
@@ -35,7 +35,7 @@ Traceback (most recent call last):
   File "/path/to/exaile/plugins/podcasts/_feedparser.py", line 199, in __getitem__
     return UserDict.__getitem__(self, realkey)
 KeyError: 'title'
-  ```
+```
   the latter can probably be solved by updating feedparser.
 * previewdevice: UI is not pretty (box sizes change when seeking), but it works. In rare cases [conflicts with bpm](https://github.com/exaile/exaile/pull/202#discussion_r48091221) occur.
 * bpm: In rare cases [conflicts with previewdevice](https://github.com/exaile/exaile/pull/202#discussion_r48091221) occur.
@@ -57,7 +57,7 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
   * Opacity setting doesn't work on startup; only works after modifying it in Prefs.
   * Doesn't work on Wayland (in what way?)
   * Traceback due to broken code:
-    ```
+```
 ERROR   : Event callback exception caught!
 Traceback (most recent call last):
   File "/path/to/exaile/xl/event.py", line 345, in _emit
@@ -65,7 +65,7 @@ Traceback (most recent call last):
   File "/path/to/exaile/xlgui/widgets/playlist.py", line 1414, in on_tracks_removed
     self.remove(self.iter_nth_child(None, position))
 TypeError: Argument 1 does not allow None as a value
-    ```
+```
 * lastfmcovers: Doesn't fetch any covers for common albums of common artists. No error messages.
 
 # The ugly
