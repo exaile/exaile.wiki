@@ -71,7 +71,7 @@ This is a clone of DEPS file
 
 ### Musicbrainz covers:
 
-* [?] musicbrainzngs
+* [x] musicbrainzngs
 	* package supports both python2 and python3
 	* build and shipped for both python2 and python3 on Debian and Fedora, but not on arch
 
@@ -98,8 +98,8 @@ Not yet in DEPS file, but in PLUGININFO files:
 ### lyricwiki
 
 * [ ] Beautifulsoup
-	* needs to be ported to beautifulsoup4
-		* package supports both python2 and python3
+	* Exaile needs to be ported to beautifulsoup4
+		* this can be ahead of the switch to python3 since package supports both versions
 		* see http://www.crummy.com/software/BeautifulSoup/
 
 ### wikipedia
@@ -120,8 +120,8 @@ Not yet in DEPS file, but in PLUGININFO files:
 
 ### winmmkeys
 
-* [ ] pyHook
-	* status unclear, no recent update available
-        * Can be removed if not available for Python 3, now that we have experimental support for `keyboard`.
+* ~~[x] pyHook~~
+	* ~~status unclear, no recent update available~~
+        * has been replaced by "keyboard"
 * [x] keyboard
         * Supports Python 2 and 3.
