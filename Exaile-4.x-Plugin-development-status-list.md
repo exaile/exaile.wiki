@@ -10,6 +10,7 @@ Plugins that are thoroughly tested go here, if they never failed and has no warn
 Plugins go here if no issues were found but they were not thoroughly tested.
 * audioscrobbler, cd, daapserver, daapclient, desktopcover, grouptagger, icecast, jamendo, karaoke, keybinder, lyricsmania, lyricsviewer, lyricswiki, mono, notify, notifyosd, screensaverpause, somafm
 * moodbar works well but loses some features compared to the old version (e.g. waveform view). These may come back in the future if someone ports them.
+* osd works fine, but is disabled on Wayland because it cannot work there by design.
 
 # The good
 Plugins go here if they mostly work.
@@ -50,7 +51,6 @@ Plugins go here if they can be enabled but don't work, e.g. preferences don't sh
 * Librivox: connection error, maybe API has changed?; UI needs to be ported to Gtk 3.x, is using deprecated stuff
 * inhibitsuspend: UI works fine and it does inhibit suspend (Gnome 3.16, Fedora 22), but it makes exaile freeze on wakeup (after suspend while playback was paused)
 * A-B Repeat: Not much warnings and no errors, but doesn't work at all.
-* On Screen Display (`osd`): Can be enabled, but nothing shows up. Needs to be ported from Pixmap, starting with `__init__.py` line 238.
 * Mini Mode:
   * Playlist window is only hidden when the button is clicked again (instead of hiding it on loss of focus). Workaround for #222.
   * buttons don't show any ui feedback after some actions (TODO: details unclear -- changing tracks seems to trigger this). Can't move window any more, progress bar doesn't update. Buttons still work fine.
