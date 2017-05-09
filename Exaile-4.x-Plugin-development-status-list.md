@@ -11,6 +11,7 @@ Plugins go here if no issues were found but they were not thoroughly tested.
 * audioscrobbler, cd, daapserver, daapclient, desktopcover, grouptagger, icecast, jamendo, karaoke, keybinder, lyricsmania, lyricsviewer, lyricswiki, mono, notify, notifyosd, screensaverpause, somafm
 * moodbar works well but loses some features compared to the old version (e.g. waveform view). These may come back in the future if someone ports them.
 * osd works fine, but is disabled on Wayland because it cannot work there by design.
+* ipconsole
 
 # The good
 Plugins go here if they mostly work.
@@ -43,7 +44,6 @@ KeyError: 'title'
   * What should this plugin do? I never see any bpm counts in main window. --genodeftest
     * There is a BPM column. This plugin adds a widget (next to the volume control) to do manual BPM counting; click the Update button on every beat, then Apply to save it as a tag. To autodetect, right-click on a track &rarr; *Autodetect BPM*. --sjohannes
     * Ok, without this explanation of @sjohannes I wouldn't understand at all that you can click on the label to do manual BPM counting. This is very unintuitive. It should at least give a hint that this widget is about manually counting BPMs and how it works. Maybe add both a tooltip to BPM label and BPM button, swap event box with a button (so users see that there is something to click) and add a button for auto-counting BPM. --genodeftest
-* ipconsole: Works except for colors.
 
 # The bad
 Plugins go here if they can be enabled but don't work, e.g. preferences don't show up.
