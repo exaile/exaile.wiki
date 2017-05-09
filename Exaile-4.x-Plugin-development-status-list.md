@@ -73,7 +73,7 @@ Plugins go here if they can't be enabled at all, even if dependencies match.
 
 # The untested
 These plugins have not been tested.
-* amazoncovers, awn, bookmarks, currentsong, lastfmlove, massstorage, mpris, multialarmclock, musicbrainzcovers, shutdown, streamripper
+* amazoncovers, awn, bookmarks, currentsong, lastfmlove, massstorage, multialarmclock, musicbrainzcovers, shutdown, streamripper
 
 # The parking lot
 These plugins will be removed from Exaile and added to the [parking lot](https://github.com/exaile/exaile-plugin-parking-lot), as it would take significant effort to fix them.
