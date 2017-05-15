@@ -56,7 +56,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * **minimode**'s Playlist window now acts more like a normal window than a popup (it doesn't hide automatically) (#222).
 * **moodbar** has been rewritten to use the GTK+ 3 drawing system. However, some visualization options have not been reimplemented.
 * **musicbrainzcovers** now depends on system musicbrainzngs instead of bundling its own (#206).
-* **mpris has been replaced by **mpris2**, which implements most of the MPRIS 2.2 spec. A few minor functionalities are still missing, and there is no plan to implement the optional TrackList interface.
+* **mpris** has been replaced by **mpris2**, which implements most of the MPRIS 2.2 spec. A few minor functionalities are still missing, and there is no plan to implement the optional TrackList interface.
 * **podcasts** now depends on system feedparser instead of bundling its own (#242).
 * When **previewdevice** is enabled, **moodbar** also replaces the secondary (preview) player with a moodbar (#81).
 * **wikipedia** now uses WebKit2 instead of WebKit.
