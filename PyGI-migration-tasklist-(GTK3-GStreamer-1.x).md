@@ -16,7 +16,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 
 #### Stuff @sjohannes is doing
 * [x] Decrease size of tracklist tabs.
-  * [ ] If *Prefs > Appearance > Tab placement* is Left or Right, it looks terrible.
+  * [x] If *Prefs > Appearance > Tab placement* is Left or Right, it looks terrible.
   * [ ] We force 6px padding to deal with Adwaita's massive padding, but 6px is actually larger than normal on some other themes. Hmm....
 * [x] Rewrite Moodbar
   * [x] Port to Cairo.
@@ -68,6 +68,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
   * partially done, see above
 * [x] Tag editor: the "apply to all" toggle buttons are too large (when not toggled). See [#167](https://github.com/exaile/exaile/pull/167)
 * [x] copy_async no longer exists - playlist file export breaks
+* [x] GdkPixmap and GdkDrawable are gone: OSD, xlgui/icons
 
 ### Stuff nobody is doing yet
 * [ ] Update documentation and special files like README and INSTALLATION
@@ -77,9 +78,6 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * [X] data/ui/preferences, data/ui/panels, data/ui/widgets, data/ui/about_dialog.ui
 * [X] Plugins complete: GroupTagger, LyricsWiki, BPM
 * [ ] Add more glade implementations to replace handcoded stuff? Doesn't work with inheritance.
-
-#### GTK3
-* [ ] GdkPixmap and GdkDrawable are gone: OSD, xlgui/icons
 
 ### Bugs we're aware of
 * [ ] Playlist search freezes (regression introduced?)
