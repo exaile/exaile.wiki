@@ -64,6 +64,11 @@ This file was created as a clone of the DEPS file
 	* not yet ported to python3
 	* hasn't seen an update in 12 years. Does it even work?
 
+### DAAP server and DAAP client:
+
+* [ ] spydaap
+	* see [egh/spydaap](https://github.com/egh/spydaap) or – in case they don't accept our patches – [exaile/spydaap](https://github.com/exaile/spydaap)
+
 ### Last.FM integration:
 
 * [x] pylast
