@@ -17,6 +17,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 
 ### Fixes and improvements
 
+* Massive speed improvements, can handle 50000+ song library (#457, #458, #465)
 * On RTL locales, keep playback controls in LTR order (#144).
 * Disallow mouse scrolling on numeric tags in the tag editor to prevent accidental changes (#6).
 * Ogg Opus tags can now be read correctly (#150).
@@ -37,8 +38,11 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * Fixed intermittent segfault when quickly browsing through menus (#97, #283).
 * Support for `.aac` files.
 * Fixed reading certain wav files.
+* Improved support for reading .aif/.aiff/.aifc files (#463)
 * Fixed failure on deleting tags from certain formats (#152, #286).
 * Smart playlist now supports filtering by bitrate (#274).
+* Smart playlist now supports matching by a whole word (#486)
+* Smart playlist now supports a user-specified default sort order (#469)
 * A lot of dialog windows that were previously parentless are now properly attached to an Exaile window.
 * When using PulseAudio, other PA clients will classify the stream as music and correctly show Exaile's application name and icon (#324).
 * Exaile now comes with a Bash completion script (#132).
