@@ -70,8 +70,8 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * Removed:
   * **contextinfo**, **droptrayicon**, and **ipod** depend on APIs or libraries that are not compatible with the new PyGObject API.
   * **exfalso** has not worked with up-to-date versions of Ex Falso for a while now.
-  * **gnomemmkeys** and **mpris** are superseded by **mpris2**
-  * **xkeys** is superseeded by **keybinder**.
+  * **gnomemmkeys** and **mpris** are superseded by **mpris2**.
+  * **xkeys** is superseded by **keybinder**.
 
 Any help in porting forward some of the removed plugins and functionalities will be appreciated.
 
