@@ -46,23 +46,32 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 
 ### Plugins
 
-* Plugins that are distributed with Exaile now have version numbers identical to Exaile's (#82). This is mostly to keep things more consistent than they have been in the past. External plugins are not affected and may use any versioning scheme they consider appropriate.
-* **bpm** can detect track BPMs using GStreamer's *bpmdetect* element.
-* **contextinfo**, **droptrayicon**, and **ipod** have been removed because they are not compatible with the new PyGObject API.
-* **equalizer** presets have been normalized so they are of somewhat similar loudness (#104). Existing configs may not be affected.
-* **exfalso** has been removed because it has not worked with up-to-date versions of Ex Falso for a while now.
-* **gnomemmkeys** and **mpris** have been superseded by **mpris2**, which implements most of the MPRIS 2.2 spec. A few minor functionalities are still missing, and there is no plan to implement the optional TrackList interface.
-* **ipconsole** works with IPython 5, although some features are still buggy.
-* **jamendo** now uses the built-in json module from Python instead of bundling simplejson (#205).
-* **lastfmlove** now depends on system pylast instead of bundling its own (#183).
-* **minimode**'s Playlist window now acts more like a normal window than a popup (it doesn't hide automatically) (#222).
-* **moodbar** has been rewritten to use the GTK+ 3 drawing system. However, some visualization options have not been reimplemented.
-* **musicbrainzcovers** now depends on system musicbrainzngs instead of bundling its own (#206).
-* **podcasts** now depends on system feedparser instead of bundling its own (#242).
-* When **previewdevice** is enabled, **moodbar** also replaces the secondary (preview) player with a moodbar (#81).
-* **wikipedia** now uses WebKit2 instead of WebKit.
-* **winmmkeys** now has experimental support for the *keyboard* module (you may have to tick "Show potentially broken plugins").
-* **xkeys** has been replaced by **keybinder**. The new plugin requires libkeybinder3.
+* Added:
+  * **mpris2** implements most of the MPRIS 2.2 spec for external control of Exaile from compatible clients (e.g. GNOME Shell). A few minor functionalities are still missing, and there is no plan to implement the optional TrackList interface.
+  * **keybinder** replaces the **xkeys** plugin, providing multimedia keys support for setups where D-Bus is not available. It requires libkeybinder3, which uses Xlib directly and thus won't work on Wayland or MS Windows.
+* Improved:
+  * **bpm** can detect track BPMs using GStreamer's *bpmdetect* element.
+  * **equalizer** presets have been normalized so they are of somewhat similar loudness (#104). Existing configs may not be affected.
+  * **ipconsole** has been updated for IPython 5, although some features are still buggy.
+  * When **previewdevice** is enabled, **moodbar** also replaces the secondary (preview) player with a moodbar (#81).
+  * **wikipedia** now uses WebKit2 instead of WebKit.
+  * **winmmkeys** now has experimental support for the *keyboard* module (you may have to tick "Show potentially broken plugins").
+* Changed:
+  * All plugins distributed with Exaile now have version numbers identical to Exaile's (#82). This is mostly to keep things more consistent than they have been in the past. External plugins are not affected and may use any versioning scheme they consider appropriate.
+  * **jamendo** now uses the built-in json module from Python instead of bundling simplejson (#205).
+  * **lastfmlove** now depends on system pylast instead of bundling its own (#183).
+  * **minimode**'s Playlist window now acts more like a normal window than a popup (it doesn't hide automatically) (#222).
+  * **moodbar** has been rewritten for GTK+ 3. However, some visualization options have not been reimplemented.
+  * **musicbrainzcovers** now depends on system musicbrainzngs instead of bundling its own (#206).
+  * **podcasts** now depends on system feedparser instead of bundling its own (#242).
+* Need love:
+  * **abrepeat**, **lastfmcovers**, **lastfmdynamic**, **librivox**, **minimode**, and **podcasts** are in various levels of disrepair.
+  * **amazoncovers**, **awn**, **bookmarks**, **currentsong**, **lastfmlove**, **massstorage**, **multialarmclock**, **musicbrainzcovers**, **shutdown**, and **streamripper** need testing. If you use any of these plugins, please let us know whether they work.
+* Removed:
+  * **contextinfo**, **droptrayicon**, and **ipod** depend on APIs or libraries that are not compatible with the new PyGObject API.
+  * **exfalso** has not worked with up-to-date versions of Ex Falso for a while now.
+  * **gnomemmkeys** and **mpris** are superseded by **mpris2**
+  * **xkeys** is superseeded by **keybinder**.
 
 Any help in porting forward some of the removed plugins and functionalities will be appreciated.
 
