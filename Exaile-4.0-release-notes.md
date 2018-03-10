@@ -81,6 +81,7 @@ Any help in porting forward some of the removed plugins and functionalities will
 * Please note the dependency changes in the [General changes](#general-changes) and [Plugins](#plugins) sections.
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
 * There is a new `MANPREFIX` variable to set where manpages are installed (#70).
+* The Bash completion script is new. Please check that it ends up in the right location.
 * The Makefile will now only install config files to `/etc` when `PREFIX` is `/usr`; otherwise they are installed to `$PREFIX/etc` (#62).
 * On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies
 
