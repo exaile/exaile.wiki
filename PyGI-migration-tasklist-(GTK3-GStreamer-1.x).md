@@ -9,7 +9,7 @@ Bug report that started this all: https://github.com/exaile/exaile/issues/3
 * Converting files to Gtk3: [pygi-convert.sh](https://git.gnome.org/browse/pygobject/tree/pygi-convert.sh) ([done and merged](https://github.com/exaile/exaile/pull/91)).
 * [GStreamer debugger](https://git.gnome.org/browse/gst-debugger) (latest version requires Gst 1.7).
 * Version check for slow-moving OSes (try to support these if possible):
-  * CentOS (currently 7): [gtk3](http://centos-packages.com/7/package/gtk3/) [gstreamer1](http://centos-packages.com/7/package/gstreamer1/)
+  * CentOS (currently 7): [gtk3 gstreamer1](http://mirror.centos.org/centos/7/os/x86_64/Packages/)
   * Debian stable: [libgtk-3-0](https://packages.debian.org/stable/libgtk-3-0) [libgstreamer1.0-0](https://packages.debian.org/stable/libgstreamer1.0-0)
 
 ### Work
