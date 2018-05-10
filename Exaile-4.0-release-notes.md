@@ -45,7 +45,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * Smart playlist now supports a user-specified default sort order (#469).
 * Smart playlist now supports the "contains word" (`w=`) and "does not contain word" (`!w=`) operators.
 * A lot of dialog windows that were previously parentless are now properly attached to an Exaile window.
-* When using PulseAudio, other PA clients will classify the stream as music and correctly show Exaile's application name and icon (#324).
+* When using PulseAudio, other PA clients such as volume controls will classify Exaile's stream as music and correctly show Exaile's application name and icon (#324).
 * Exaile now comes with a Bash completion script (#132).
 * When Exaile fails to play a file due to missing GStreamer plugin, it tries to give the option to install the plugin using gstpbutils (#35).
 * New dialog to list available shortcuts: Help &rarr; Shortcuts. A few new shortcuts have been added.
@@ -81,7 +81,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
   * **contextinfo**, **droptrayicon**, and **ipod** depend on APIs or libraries that are not compatible with the new PyGObject API.
   * **exfalso** has not worked with up-to-date versions of Ex Falso for a while now.
   * **gnomemmkeys** and **mpris** are superseded by **mpris2**.
-  * **lyricsviewer** has been merged into core Exaile (#421).
+  * **lyricsviewer** has been merged into core Exaile (#421). To download lyrics from online services you will still need a lyrics provider plugin.
   * **notifyosd** has been merged into **notify** (#404).
   * **xkeys** is superseded by **keybinder**.
 
