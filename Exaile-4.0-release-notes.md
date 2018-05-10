@@ -10,14 +10,14 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 ### General changes
 
 * Exaile now depends on GTK+ >=3.10 and GStreamer >=1.6.
-* Exaile now requires the bsddb or bsddb3 python module
+* Exaile now requires the bsddb or bsddb3 python module.
 * The Python version requirement has been bumped up to 2.7.
 * Exaile's playback engine has been rewritten. There is only one engine now, which supports gapless, fade in/out, and crossfade features (the latter is still experimental).
 
 
 ### Fixes and improvements
 
-* Massive speed improvements, can handle 50000+ song library (#457, #458, #465)
+* Massive speed improvements, can handle 50000+ song library (#457, #458, #465).
 * On RTL locales, keep playback controls in LTR order (#144).
 * Disallow mouse scrolling on numeric tags in the tag editor to prevent accidental changes (#6).
 * Ogg Opus tags can now be read correctly (#150).
@@ -38,14 +38,18 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * Fixed intermittent segfault when quickly browsing through menus (#97, #283).
 * Support for `.aac` files.
 * Fixed reading certain wav files.
-* Improved support for reading .aif/.aiff/.aifc files (#463)
+* Improved support for reading .aif/.aiff/.aifc files (#463).
 * Fixed failure on deleting tags from certain formats (#152, #286).
 * Smart playlist now supports filtering by bitrate (#274).
-* Smart playlist now supports matching by a whole word (#486)
-* Smart playlist now supports a user-specified default sort order (#469)
+* Smart playlist now supports matching by a whole word (#486).
+* Smart playlist now supports a user-specified default sort order (#469).
+* Smart playlist now supports the "contains word" (`w=`) and "does not contain word" (`!w=`) operators.
 * A lot of dialog windows that were previously parentless are now properly attached to an Exaile window.
 * When using PulseAudio, other PA clients will classify the stream as music and correctly show Exaile's application name and icon (#324).
 * Exaile now comes with a Bash completion script (#132).
+* When Exaile fails to play a file due to missing GStreamer plugin, it tries to give the option to install the plugin using gstpbutils (#35).
+* New dialog to list available shortcuts: Help &rarr; Shortcuts. A few new shortcuts have been added.
+* Pressing Spacebar on the tracklist now triggers the play/pause action (#441).
 
 
 ### Plugins
@@ -56,8 +60,10 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * Improved:
   * **bpm** can detect track BPMs using GStreamer's *bpmdetect* element.
   * **equalizer** presets have been normalized so they are of somewhat similar loudness (#104). Existing configs may not be affected.
+  * **grouptagger** can export group tags to JSON. It can't import them yet.
   * **ipconsole** has been updated for IPython 5, although some features are still buggy.
   * When **previewdevice** is enabled, **moodbar** also replaces the secondary (preview) player with a moodbar (#81).
+  * **screensaverpause** also supports MATE and Cinnamon Screensaver.
   * **wikipedia** now uses WebKit2 instead of WebKit.
   * **winmmkeys** now has experimental support for the *keyboard* module (you may have to tick "Show potentially broken plugins").
 * Changed:
@@ -75,6 +81,8 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
   * **contextinfo**, **droptrayicon**, and **ipod** depend on APIs or libraries that are not compatible with the new PyGObject API.
   * **exfalso** has not worked with up-to-date versions of Ex Falso for a while now.
   * **gnomemmkeys** and **mpris** are superseded by **mpris2**.
+  * **lyricsviewer** has been merged into core Exaile (#421).
+  * **notifyosd** has been merged into **notify** (#404).
   * **xkeys** is superseded by **keybinder**.
 
 Any help in porting forward some of the removed plugins and functionalities will be appreciated.
