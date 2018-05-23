@@ -43,13 +43,14 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * Smart playlist now supports filtering by bitrate (#274).
 * Smart playlist now supports matching by a whole word (#486).
 * Smart playlist now supports a user-specified default sort order (#469).
-* Smart playlist now supports the "contains word" (`w=`) and "does not contain word" (`!w=`) operators.
+* The search language now supports the "contains word" (`w=`) and "does not contain word" (`!w=`) operators. They have also been added to the smart playlist dialog.
 * A lot of dialog windows that were previously parentless are now properly attached to an Exaile window.
 * When using PulseAudio, other PA clients such as volume controls will classify Exaile's stream as music and correctly show Exaile's application name and icon (#324).
-* Exaile now comes with a Bash completion script (#132).
+* Exaile now comes with Bash (#132) and Fish completion scripts.
 * When Exaile fails to play a file due to missing GStreamer plugin, it tries to give the option to install the plugin using gstpbutils (#35).
 * New dialog to list available shortcuts: Help &rarr; Shortcuts. A few new shortcuts have been added.
 * Pressing Spacebar on the tracklist now triggers the play/pause action (#441).
+* Covers are now associated with album+artist+date instead of just album; if musicbrainz_albumid is available then it's used instead (#306, #501). This may require covers to be re-fetched.
 
 
 ### Plugins
@@ -68,6 +69,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
   * **winmmkeys** now has experimental support for the *keyboard* module (you may have to tick "Show potentially broken plugins").
 * Changed:
   * All plugins distributed with Exaile now have version numbers identical to Exaile's (#82). This is mostly to keep things more consistent than they have been in the past. External plugins are not affected and may use any versioning scheme they consider appropriate.
+  * Plugins can now specify their dependencies and supported platforms. Plugins with missing dependencies are shown with a warning icon (#503). Plugins for the wrong platform are hidden by default.
   * **jamendo** now uses the built-in json module from Python instead of bundling simplejson (#205).
   * **lastfmlove** now depends on system pylast instead of bundling its own (#183).
   * **minimode**'s Playlist window now acts more like a normal window than a popup (it doesn't hide automatically) (#222).
@@ -93,7 +95,7 @@ Any help in porting forward some of the removed plugins and functionalities will
 * Please note the dependency changes in the [General changes](#general-changes) and [Plugins](#plugins) sections.
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
 * There is a new `MANPREFIX` variable to set where manpages are installed (#70).
-* The Bash completion script is new. Please check that it ends up in the right location.
+* The Bash and Fish completion scripts are new. Please check that they end up in the right locations.
 * The Makefile will now only install config files to `/etc` when `PREFIX` is `/usr`; otherwise they are installed to `$PREFIX/etc` (#62).
 * On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies
 
