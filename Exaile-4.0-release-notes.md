@@ -1,12 +1,10 @@
 **NOTE: This is a draft.**
 
-The major change in Exaile 4 is that it now uses GTK+ 3 and GStreamer 1. This version of Exaile looks slightly different to previous versions, but it now is able to use dark GTK+ themes and work well with HiDPI displays.
+The major change in Exaile 4 is that it uses GTK+ 3 and GStreamer 1. Existing users are strongly recommended to upgrade because GStreamer 0.10, used in earlier versions, is unmaintained and may contain security issues.
+
+The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work well with HiDPI displays. There are minor UI differences between Exaile 3 and 4 to accommodate the toolkit upgrade, but the overall layout of the app is still exactly the same.
 
 **[Anything to say about the new engine?]**
-
-The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API (previously known as PyGI), which is incompatible with some code and libraries that we were using. As a result, a few plugins that are particularly difficult to port have been removed in this release.
-
-Existing users are strongly recommended to upgrade. Previous versions of Exaile use GStreamer 0.10, which is unmaintained and may contain security issues.
 
 
 ### General changes
@@ -94,7 +92,7 @@ Existing users are strongly recommended to upgrade. Previous versions of Exaile 
   * **notifyosd** has been merged into *notify* (#404).
   * **xkeys** is superseded by *keybinder*.
 
-Any help in porting forward some of the removed plugins and functionalities will be appreciated.
+Any help in porting forward some of the missing functionalities will be appreciated.
 
 
 ### For packagers
