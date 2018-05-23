@@ -1,10 +1,12 @@
 **NOTE: This is a draft.**
 
-The major change in Exaile 4 is that it now uses GTK+ 3 and GStreamer 1. As a result of the UI toolkit upgrade, Exaile 4 looks slightly different to previous versions. As a bonus it now is able to use dark GTK+ themes and work well with HiDPI displays.
+The major change in Exaile 4 is that it now uses GTK+ 3 and GStreamer 1. This version of Exaile looks slightly different to previous versions, but it now is able to use dark GTK+ themes and work well with HiDPI displays.
 
 **[Anything to say about the new engine?]**
 
-The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API (PyGI), which is incompatible with some code and libraries that we were using. As a result, a few plugins that are particularly difficult to port have been removed in this release.
+The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API (previously known as PyGI), which is incompatible with some code and libraries that we were using. As a result, a few plugins that are particularly difficult to port have been removed in this release.
+
+Existing users are strongly recommended to upgrade. Previous versions of Exaile use GStreamer 0.10, which is unmaintained and may contain security issues.
 
 
 ### General changes
