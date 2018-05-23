@@ -51,6 +51,7 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * New dialog to list available shortcuts: Help &rarr; Shortcuts. A few new shortcuts have been added.
 * Pressing Spacebar on the tracklist now triggers the play/pause action (#441).
 * Covers are now associated with album+artist+date instead of just album; if musicbrainz_albumid is available then it's used instead (#306, #501). This may require covers to be re-fetched.
+* On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies
 
 
 ### Plugins
@@ -90,14 +91,13 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 Any help in porting forward some of the removed plugins and functionalities will be appreciated.
 
 
-### Packaging
+### For packagers
 
 * Please note the dependency changes in the [General changes](#general-changes) and [Plugins](#plugins) sections.
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
 * There is a new `MANPREFIX` variable to set where manpages are installed (#70).
 * The Bash and Fish completion scripts are new. Please check that they end up in the right locations.
 * The Makefile will now only install config files to `/etc` when `PREFIX` is `/usr`; otherwise they are installed to `$PREFIX/etc` (#62).
-* On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies
 
 
 ### Known issues
