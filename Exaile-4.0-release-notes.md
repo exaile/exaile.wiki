@@ -83,10 +83,10 @@ The upgrade to GTK+ 3 and GStreamer 1 requires us to adopt the new PyGObject API
 * Removed:
   * **contextinfo**, **droptrayicon**, and **ipod** depend on APIs or libraries that are not compatible with the new PyGObject API.
   * **exfalso** has not worked with up-to-date versions of Ex Falso for a while now.
-  * **gnomemmkeys** and **mpris** are superseded by **mpris2**.
+  * **gnomemmkeys** and **mpris** are superseded by *mpris2*.
   * **lyricsviewer** has been merged into core Exaile (#421). To download lyrics from online services you will still need a lyrics provider plugin.
-  * **notifyosd** has been merged into **notify** (#404).
-  * **xkeys** is superseded by **keybinder**.
+  * **notifyosd** has been merged into *notify* (#404).
+  * **xkeys** is superseded by *keybinder*.
 
 Any help in porting forward some of the removed plugins and functionalities will be appreciated.
 
