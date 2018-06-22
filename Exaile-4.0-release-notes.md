@@ -51,6 +51,7 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 * New dialog to list available shortcuts: Help &rarr; Shortcuts. A few new shortcuts have been added.
 * Pressing Spacebar on the tracklist now triggers the play/pause action (#441).
 * Covers are now associated with album+artist+date instead of just album; if musicbrainz_albumid is available then it's used instead (#306, #501). This may require covers to be re-fetched.
+* There is an option to tell GTK to use a dark theme if available
 * On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies
 
 
