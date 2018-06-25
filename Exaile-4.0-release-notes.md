@@ -50,15 +50,15 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 * When Exaile fails to play a file due to missing GStreamer plugin, it tries to give the option to install the plugin using gstpbutils (#35).
 * New dialog to list available shortcuts: Help &rarr; Shortcuts. A few new shortcuts have been added.
 * Pressing Spacebar on the tracklist now triggers the play/pause action (#441).
-* Covers are now associated with album+artist+date instead of just album; if musicbrainz_albumid is available then it's used instead (#306, #501). This may require covers to be re-fetched.
-* There is an option to tell GTK to use a dark theme if available
-* On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies
+* Covers are now associated with album+artist+date instead of just album; if the musicbrainz_albumid tag is available then it is used instead (#306, #501). This may require covers to be re-fetched.
+* There is an option to tell GTK to use a dark theme if available.
+* On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies.
 
 
 ### Plugins
 
 * New plugins:
-  * **mpris2** implements most of the MPRIS 2.2 spec for external control of Exaile from compatible clients (e.g. GNOME Shell). A few minor functionalities are still missing, and there is no plan to implement the optional TrackList interface.
+  * **mpris2** implements most of the MPRIS 2.2 spec for external control of Exaile from compatible clients (e.g. GNOME Shell, KDE Plasma, and Playerctl). A few minor functionalities are still missing, and there is no plan to implement the optional TrackList interface.
   * **keybinder** replaces the *xkeys* plugin, providing multimedia keys support for setups where D-Bus is not available. It requires libkeybinder3, which uses Xlib directly and thus won't work on Wayland or MS Windows.
 
 * Fixes/improvements/changes:
@@ -72,7 +72,7 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
   * **moodbar** has been rewritten for GTK+ 3. However, some visualization options have not been reimplemented.
   * When **previewdevice** is enabled, **moodbar** also replaces the secondary (preview) player with a moodbar (#81).
   * **screensaverpause** also supports MATE and Cinnamon Screensaver.
-  * **winmmkeys** now has experimental support for the *keyboard* module (you may have to tick "Show potentially broken plugins").
+  * **winmmkeys** now has experimental support for the *keyboard* Python module.
 
 * Dependency changes:
   * **jamendo** now uses the built-in json module from Python instead of bundling simplejson (#205).
@@ -102,9 +102,10 @@ Any help in porting forward some of the missing functionalities will be apprecia
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
 * There is a new `MANPREFIX` variable to set where manpages are installed (#70).
 * The Bash and Fish completion scripts are new. Please check that they end up in the right locations.
-* The Makefile will now only install config files to `/etc` when `PREFIX` is `/usr`; otherwise they are installed to `$PREFIX/etc` (#62).
+* When `PREFIX` is not `/usr`, the Makefile will install config files to `$PREFIX/etc` instead of to `/etc` (#62).
 
 
 ### Known issues
 
 * The *mainmenubutton* plugin may crash due to a [GTK+ 3.20 bug](https://bugzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.22 (#257).
+* MS Windows: GStreamer's WASAPI support is still new and buggy; if you use it, you may encounter crashes, freezes, or audio glitches. Please use DirectShow instead (which is the default if you choose the Automatic sink and device).
