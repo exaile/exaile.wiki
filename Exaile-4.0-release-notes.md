@@ -108,4 +108,3 @@ Any help in porting forward some of the missing functionalities will be apprecia
 ### Known issues
 
 * The *mainmenubutton* plugin may crash due to a [GTK+ 3.20 bug](https://bugzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.22 (#257).
-* MS Windows: GStreamer's WASAPI support is still new and buggy; if you use it, you may encounter crashes, freezes, or audio glitches. Please use DirectShow instead (which is the default if you choose the Automatic sink and device).
