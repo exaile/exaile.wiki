@@ -44,13 +44,17 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 * Smart playlist now supports matching by a whole word (#486).
 * Smart playlist now supports a user-specified default sort order (#469).
 * The search language now supports the "contains word" (`w=`) and "does not contain word" (`!w=`) operators. They have also been added to the smart playlist dialog.
+* Searching now also supports the Unicode compatibility equivalence, so if you search for `2` it will also find tracks containing `²`.
 * A lot of dialog windows that were previously parentless are now properly attached to an Exaile window.
 * When using PulseAudio, other PA clients such as volume controls will classify Exaile's stream as music and correctly show Exaile's application name and icon (#324).
 * Exaile now comes with Bash (#132) and Fish completion scripts.
 * When Exaile fails to play a file due to missing GStreamer plugin, it tries to give the option to install the plugin using gstpbutils (#35).
 * New dialog to list available shortcuts: Help &rarr; Shortcuts. A few new shortcuts have been added.
+* New menu entry: Help &rarr; Open error logs.
 * Pressing Spacebar on the tracklist now triggers the play/pause action (#441).
 * Covers are now associated with album+artist+date instead of just album; if the musicbrainz_albumid tag is available then it is used instead (#306, #501). This may require covers to be re-fetched.
+* Playlist widget: implement sorting across multiple columns (#510).
+* Fixed track and disc number parsing on remote tracks (#520).
 * There is an option to tell GTK to use a dark theme if available.
 * On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies.
 
@@ -75,6 +79,7 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
   * **winmmkeys** now has experimental support for the *keyboard* Python module.
 
 * Dependency changes:
+  * **daapclient** and **daapserver** now depend on system spydaap instead of bundling its own (#445).
   * **jamendo** now uses the built-in json module from Python instead of bundling simplejson (#205).
   * **lastfmlove** now depends on system pylast instead of bundling its own (#183).
   * **musicbrainzcovers** now depends on system musicbrainzngs instead of bundling its own (#206).
