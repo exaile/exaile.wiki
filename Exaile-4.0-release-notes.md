@@ -5,6 +5,15 @@ The major change in Exaile 4 is that it uses GTK+ 3 and GStreamer 1. Existing us
 The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work well with HiDPI displays. There are minor UI differences between Exaile 3 and 4 to accommodate the toolkit upgrade, but the overall layout of the app is still exactly the same.
 
 
+### Table of contents
+
+* [Fixes and improvements](#fixes-and-improvements)
+* [Plugins](#plugins)
+* [Dependency changes](#dependency-changes)
+* [For packagers](#for-packagers)
+* [Known issues](#known-issues)
+
+
 ### Fixes and improvements
 
 * Exaile's playback engine has been rewritten. There is only one engine now, which supports gapless, fade in/out, and crossfade features (the latter is still experimental).
