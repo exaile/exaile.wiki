@@ -4,19 +4,10 @@ The major change in Exaile 4 is that it uses GTK+ 3 and GStreamer 1. Existing us
 
 The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work well with HiDPI displays. There are minor UI differences between Exaile 3 and 4 to accommodate the toolkit upgrade, but the overall layout of the app is still exactly the same.
 
-**[Anything to say about the new engine?]**
-
-
-### General changes
-
-* Exaile now depends on GTK+ >=3.10 and GStreamer >=1.6.
-* Exaile now requires the bsddb or bsddb3 python module.
-* The Python version requirement has been bumped up to 2.7.
-* Exaile's playback engine has been rewritten. There is only one engine now, which supports gapless, fade in/out, and crossfade features (the latter is still experimental).
-
 
 ### Fixes and improvements
 
+* Exaile's playback engine has been rewritten. There is only one engine now, which supports gapless, fade in/out, and crossfade features (the latter is still experimental).
 * Massive speed improvements, can handle 50000+ song library (#457, #458, #465).
 * On RTL locales, keep playback controls in LTR order (#144).
 * Disallow mouse scrolling on numeric tags in the tag editor to prevent accidental changes (#6).
@@ -77,14 +68,6 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
   * **screensaverpause** also supports MATE and Cinnamon Screensaver.
   * **winmmkeys** now has experimental support for the *keyboard* Python module.
 
-* Dependency changes:
-  * **daapclient** and **daapserver** now depend on system spydaap instead of bundling its own (#445).
-  * **jamendo** now uses the built-in json module from Python instead of bundling simplejson (#205).
-  * **lastfmlove** now depends on system pylast instead of bundling its own (#183).
-  * **musicbrainzcovers** now depends on system musicbrainzngs instead of bundling its own (#206).
-  * **podcasts** now depends on system feedparser instead of bundling its own (#242).
-  * **wikipedia** now uses WebKit2 instead of WebKit.
-
 * Need love:
   * **abrepeat**, **lastfmcovers**, **lastfmdynamic**, **librivox**, **minimode**, and **podcasts** are in various levels of disrepair.
   * **amazoncovers**, **awn**, **bookmarks**, **currentsong**, **lastfmlove**, **massstorage**, **multialarmclock**, **musicbrainzcovers**, **shutdown**, and **streamripper** need testing. If you use any of these plugins, please let us know whether they work.
@@ -100,13 +83,29 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 Any help in porting forward some of the missing functionalities will be appreciated.
 
 
+### Dependency changes
+
+* Exaile now depends on GTK+ >=3.10 and GStreamer >=1.6.
+* Exaile now requires the bsddb or bsddb3 python module.
+* The Python version requirement has been bumped up to 2.7.
+* Plugins:
+  * *daapclient* and *daapserver* now depend on system spydaap instead of bundling its own (#445).
+  * *jamendo* now uses the built-in json module from Python instead of bundling simplejson (#205).
+  * *lastfmlove* now depends on system pylast instead of bundling its own (#183).
+  * *musicbrainzcovers* now depends on system musicbrainzngs instead of bundling its own (#206).
+  * *podcasts* now depends on system feedparser instead of bundling its own (#242).
+  * *wikipedia* now uses WebKit2 instead of WebKit.
+
+The full dependency list can be viewed in the DEPS file.
+
+
 ### For packagers
 
-* Please note the dependency changes in the [General changes](#general-changes) and [Plugins](#plugins) sections.
+* Please note the dependency changes above.
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
 * There is a new `MANPREFIX` variable to set where manpages are installed (#70).
 * The Bash and Fish completion scripts are new. Please check that they end up in the right locations.
-* When `PREFIX` is not `/usr`, the Makefile will install config files to `$PREFIX/etc` instead of to `/etc` (#62).
+* When `PREFIX` is not `/usr`, the Makefile will by default install config files to `$PREFIX/etc` instead of to `/etc` (#62). For example, if `PREFIX` is `/usr/local` (e.g. on FreeBSD), config files will be installed to `/usr/local/etc`.
 
 
 ### Known issues
