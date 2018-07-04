@@ -44,7 +44,6 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 * Smart playlist now supports matching by a whole word (#486).
 * Smart playlist now supports a user-specified default sort order (#469).
 * The search language now supports the "contains word" (`w=`) and "does not contain word" (`!w=`) operators. They have also been added to the smart playlist dialog.
-* Searching now also supports the Unicode compatibility equivalence, so if you search for `2` it will also find tracks containing `²`.
 * A lot of dialog windows that were previously parentless are now properly attached to an Exaile window.
 * When using PulseAudio, other PA clients such as volume controls will classify Exaile's stream as music and correctly show Exaile's application name and icon (#324).
 * Exaile now comes with Bash (#132) and Fish completion scripts.
