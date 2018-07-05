@@ -119,4 +119,5 @@ The full dependency list can be viewed in the DEPS file.
 
 ### Known issues
 
+* The splash screen doesn't show on most platforms (#342).
 * The *mainmenubutton* plugin may crash due to a [GTK+ 3.20 bug](https://bugzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.22 (#257).
