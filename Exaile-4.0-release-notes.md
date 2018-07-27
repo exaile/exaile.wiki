@@ -1,5 +1,7 @@
 **NOTE: This is a draft.**
 
+This document details changes made to the Exaile music player between its 3.x series and the new version 4.0.0, released on xxxx-xx-xx.
+
 The major change in Exaile 4 is that it uses GTK+ 3 and GStreamer 1. Existing users are strongly recommended to upgrade because GStreamer 0.10, used in earlier versions, is unmaintained and may contain security issues.
 
 The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work well with HiDPI displays. There are minor UI differences between Exaile 3 and 4 to accommodate the toolkit upgrade, but the overall layout of the app is still exactly the same.
@@ -46,7 +48,7 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 * The search language now supports the "contains word" (`w=`) and "does not contain word" (`!w=`) operators. They have also been added to the smart playlist dialog.
 * A lot of dialog windows that were previously parentless are now properly attached to an Exaile window.
 * When using PulseAudio, other PA clients such as volume controls will classify Exaile's stream as music and correctly show Exaile's application name and icon (#324).
-* Exaile now comes with Bash (#132) and Fish completion scripts.
+* Exaile now comes with Bash and Fish completion scripts (#132 for Bash).
 * When Exaile fails to play a file due to missing GStreamer plugin, it tries to give the option to install the plugin using gstpbutils (#35).
 * New dialog to list available shortcuts: Help &rarr; Shortcuts. A few new shortcuts have been added.
 * New menu entry: Help &rarr; Open error logs.
