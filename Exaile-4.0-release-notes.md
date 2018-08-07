@@ -122,7 +122,7 @@ The full dependency list can be viewed in the DEPS file.
 ### Known issues
 
 * If the Collection panel doesn't render correctly (overlapping rows), it's because your GTK+ theme is missing support for GtkTreeView separators (#362, #527). Known upstream bug reports: [Ambiance/Radiance](https://bugs.launchpad.net/ubuntu-themes/+bug/1701512), [Box](https://bugs.launchpad.net/lubuntu-artwork/+bug/1781689), [Breeze](https://bugs.kde.org/show_bug.cgi?id=380291).
-* If you are running Exaile on MSYS2 and it outputs garbled audio, this may be due to a [GStreamer 1.14.2 bug](https://bugzilla.gnome.org/show_bug.cgi?id=796858). To avoid this issue, go to Edit &rarr; Preferences &rarr; Playback and set Audio Sink to DirectSound (or set it to Automatic and choose an Audio Device marked "[directsound]").
+* If you are running Exaile on MSYS2 and it crashes often or outputs garbled audio, this may be due to various bugs in GStreamer's WASAPI sink (#532, #534). To avoid this issue, go to Edit &rarr; Preferences &rarr; Playback and set Audio Sink to DirectSound (or set it to Automatic and choose an Audio Device marked "[directsound]").
 * After upgrading to Exaile 4, you may need to rescan the library (Tools &rarr; Rescan Collection) if Exaile can't find files which are present on disk (#188).
 * The splash screen doesn't show on most platforms (#342).
 * The *mainmenubutton* plugin may crash due to a [GTK+ 3.20 bug](https://bugzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.22 (#257).
