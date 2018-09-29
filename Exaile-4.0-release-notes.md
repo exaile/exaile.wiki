@@ -121,8 +121,17 @@ The full dependency list can be viewed in the DEPS file.
 
 ### Known issues
 
-* If the Collection panel doesn't render correctly (overlapping rows), it's because your GTK+ theme is missing support for GtkTreeView separators (#362, #527). Known upstream bug reports: [Ambiance/Radiance](https://bugs.launchpad.net/ubuntu-themes/+bug/1701512), [Box](https://bugs.launchpad.net/lubuntu-artwork/+bug/1781689), [Breeze](https://bugs.kde.org/show_bug.cgi?id=380291).
-* If you are running Exaile on MSYS2 and it crashes often or outputs garbled audio, this may be due to various bugs in GStreamer's WASAPI sink (#532, #534). To avoid this issue, go to Edit &rarr; Preferences &rarr; Playback and set Audio Sink to DirectSound (or set it to Automatic and choose an Audio Device marked "[directsound]").
-* After upgrading to Exaile 4, you may need to rescan the library (Tools &rarr; Rescan Collection) if Exaile can't find files which are present on disk (#188).
-* The splash screen doesn't show on most platforms (#342).
-* The *mainmenubutton* plugin may crash due to a [GTK+ 3.20 bug](https://bugzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.22 (#257).
+* Backend
+  * After upgrading to Exaile 4, you may need to rescan the library (Tools &rarr; Rescan Collection) if Exaile can't find files which are present on disk (#188).
+  * If you are running Exaile on MSYS2 and it crashes often or outputs garbled audio, this may be due to various bugs in GStreamer's WASAPI sink (#532, #534). To avoid this issue, go to Edit &rarr; Preferences &rarr; Playback and set Audio Sink to DirectSound (or set it to Automatic and choose an Audio Device marked "[directsound]").
+
+* UI
+  * If the Collection panel doesn't render correctly (overlapping rows), it's because your GTK+ theme is missing support for GtkTreeView separators (#362, #527). Please file bugs with your theme author or distributor. Known upstream bug reports: [Ambiance/Radiance](https://bugs.launchpad.net/ubuntu-themes/+bug/1701512), [Box](https://bugs.launchpad.net/lubuntu-artwork/+bug/1781689), [Breeze](https://bugs.kde.org/show_bug.cgi?id=380291).
+  * The splash screen doesn't show on most platforms (#342).
+  * On Windows (and possibly Mac OS), the Collection panel tooltip flickers (#554).
+
+* Plugins
+  * Some plugins are broken or untested due to lack of developer interest (see the "need love" list in the Plugins section above).
+  * On Windows, the *moodbar* plugin breaks font rendering throughout Exaile (#558).
+  * The *moodbar* plugin is missing the waveform visualization mode (#499). This will be added in a future release.
+  * The *mainmenubutton* plugin may crash due to a [GTK+ 3.20 bug](https://bugzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.22 (#257).
