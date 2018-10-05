@@ -81,7 +81,7 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 
 * Need love:
   * **abrepeat**, **lastfmcovers**, **lastfmdynamic**, **librivox**, **minimode**, and **podcasts** are in various levels of disrepair.
-  * **amazoncovers**, **awn**, **bookmarks**, **currentsong**, **lastfmlove**, **massstorage**, **multialarmclock**, **musicbrainzcovers**, **shutdown**, and **streamripper** need testing. If you use any of these plugins, please let us know whether they work.
+  * **amazoncovers**, **awn**, **bookmarks**, **currentsong**, **lastfmlove**, **massstorage**, **multialarmclock**, **shutdown**, and **streamripper** need testing. If you use any of these plugins, please let us know whether they work.
 
 * Removed plugins:
   * **contextinfo**, **droptrayicon**, and **ipod** depend on APIs or libraries that are not compatible with the new PyGObject API.
