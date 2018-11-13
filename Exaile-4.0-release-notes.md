@@ -58,6 +58,7 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 * Fixed track and disc number parsing on remote tracks (#520).
 * There is an option to tell GTK to use a dark theme if available.
 * On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies.
+* New shuffle mode: random playback.
 
 
 ### Plugins
@@ -70,6 +71,7 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
   * All plugins distributed with Exaile now have version numbers identical to Exaile's (#82). This is mostly to keep things more consistent than they have been in the past. External plugins are not affected and may use any versioning scheme they consider appropriate.
   * Plugins can now specify dependencies and supported platforms in their PLUGININFOs. Plugins with missing dependencies are shown with a warning icon (#503). Plugins for the wrong platform are hidden by default.
   * **bpm** can detect track BPMs using GStreamer's *bpmdetect* element.
+  * **daapclient** shows track years and disc numbers.
   * **equalizer** presets have been normalized so they are of somewhat similar loudness (#104). Existing configs may not be affected.
   * **grouptagger** can export group tags to JSON. It can't import them yet.
   * **ipconsole** has been updated for IPython 5, although some features are still buggy.
@@ -80,7 +82,7 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
   * **winmmkeys** now has experimental support for the *keyboard* Python module.
 
 * Need love:
-  * **abrepeat**, **lastfmcovers**, **lastfmdynamic**, **librivox**, **minimode**, and **podcasts** are in various levels of disrepair.
+  * **abrepeat**, **lastfmdynamic**, **librivox**, **minimode**, and **podcasts** are in various levels of disrepair.
   * **amazoncovers**, **awn**, **bookmarks**, **currentsong**, **lastfmlove**, **massstorage**, **multialarmclock**, **shutdown**, and **streamripper** need testing. If you use any of these plugins, please let us know whether they work.
 
 * Removed plugins:
@@ -131,7 +133,7 @@ The full dependency list can be viewed in the DEPS file.
   * On Windows (and possibly Mac OS), the Collection panel tooltip flickers (#554).
 
 * Plugins
-  * Some plugins are broken or untested due to lack of developer interest (see the "need love" list in the Plugins section above).
+  * Some plugins are broken or untested due to lack of contributor interest (see the "need love" list in the Plugins section above).
   * On Windows, the *moodbar* plugin breaks font rendering throughout Exaile (#558).
   * The *moodbar* plugin is missing the waveform visualization mode (#499). This will be added in a future release.
   * The *mainmenubutton* plugin may crash due to a [GTK+ 3.20 bug](https://bugzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.22 (#257).
