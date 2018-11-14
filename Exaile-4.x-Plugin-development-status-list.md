@@ -8,7 +8,7 @@ Plugins that are thoroughly tested go here, if they never failed and has no warn
 
 # The possibly perfect
 Plugins go here if no issues were found but they were not thoroughly tested.
-* audioscrobbler, cd, daapserver, daapclient, desktopcover, grouptagger, icecast, jamendo, karaoke, keybinder, lyricsmania, lyricsviewer, lyricswiki, mono, notify, notifyosd, screensaverpause, somafm
+* audioscrobbler, cd, daapserver, daapclient, desktopcover, grouptagger, icecast, jamendo, karaoke, keybinder, lyricsmania, lyricsviewer, lyricswiki, mono, musicbrainzcovers, notify, notifyosd, screensaverpause, somafm
 * moodbar works well but loses some features compared to the old version (e.g. waveform view). These may come back in the future if someone ports them.
 * osd works fine, but is disabled on Wayland because it cannot work there by design.
 * ipconsole
@@ -73,7 +73,7 @@ Plugins go here if they can't be enabled at all, even if dependencies match.
 
 # The untested
 These plugins have not been tested.
-* amazoncovers, awn, bookmarks, currentsong, lastfmlove, massstorage, multialarmclock, musicbrainzcovers, shutdown, streamripper
+* amazoncovers, awn, bookmarks, currentsong, lastfmlove, massstorage, multialarmclock, shutdown, streamripper
 
 # The parking lot
 These plugins will be removed from Exaile and added to the [parking lot](https://github.com/exaile/exaile-plugin-parking-lot), as it would take significant effort to fix them.
