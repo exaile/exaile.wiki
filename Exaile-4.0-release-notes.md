@@ -134,6 +134,5 @@ The full dependency list can be viewed in the DEPS file.
 
 * Plugins
   * Some plugins are broken or untested due to lack of contributor interest (see the "need love" list in the Plugins section above).
-  * On Windows, the *moodbar* plugin breaks font rendering throughout Exaile (#558).
   * The *moodbar* plugin is missing the waveform visualization mode (#499). This will be added in a future release.
   * The *mainmenubutton* plugin may crash due to a [GTK+ 3.20 bug](https://bugzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.22 (#257).
