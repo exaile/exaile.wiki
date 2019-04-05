@@ -62,7 +62,7 @@ This file was created as a clone of the DEPS file
 
 * [ ] python-cddb
 	* not yet ported to python3
-	* hasn't seen an update in 12 years. Does it even work?
+	* hasn't seen an update in 12 years. Still seems to work (2019-04-05).
 
 ### DAAP server and DAAP client:
 
