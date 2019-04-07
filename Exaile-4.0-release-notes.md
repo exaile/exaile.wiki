@@ -50,7 +50,8 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 * When using PulseAudio, other PA clients such as volume controls will classify Exaile's stream as music and correctly show Exaile's application name and icon (#324).
 * Exaile now comes with Bash and Fish completion scripts (#132 for Bash).
 * When Exaile fails to play a file due to missing GStreamer plugin, it tries to give the option to install the plugin using gstpbutils (#35).
-* New dialog to list available shortcuts: Help &rarr; Shortcuts. A few new shortcuts have been added.
+* New dialog to list available shortcuts: Help &rarr; Shortcuts.
+* A few new keyboard shortcuts have been added.
 * New menu entry: Help &rarr; Open error logs.
 * Pressing Spacebar on the tracklist now triggers the play/pause action (#441).
 * Covers are now associated with album+artist+date instead of just album; if the musicbrainz_albumid tag is available then it is used instead (#306, #501). This may require covers to be re-fetched.
@@ -59,6 +60,9 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 * There is an option to tell GTK to use a dark theme if available.
 * On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies.
 * New shuffle mode: random playback.
+* When editing smart playlists, entries with spin button + combo box are now loaded correctly (#582).
+* The Collection panel has new options for grouping by album artists (#576).
+* Added Album Artist tracklist column (#576).
 
 
 ### Plugins
@@ -71,12 +75,12 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
   * All plugins distributed with Exaile now have version numbers identical to Exaile's (#82). This is mostly to keep things more consistent than they have been in the past. External plugins are not affected and may use any versioning scheme they consider appropriate.
   * Plugins can now specify dependencies and supported platforms in their PLUGININFOs. Plugins with missing dependencies are shown with a warning icon (#503). Plugins for the wrong platform are hidden by default.
   * **bpm** can detect track BPMs using GStreamer's *bpmdetect* element.
-  * **daapclient** shows track years and disc numbers.
+  * **daapclient** shows track years, disc numbers, and album artists.
   * **equalizer** presets have been normalized so they are of somewhat similar loudness (#104). Existing configs may not be affected.
   * **grouptagger** can export group tags to JSON. It can't import them yet.
   * **ipconsole** has been updated for IPython 5, although some features are still buggy.
   * **minimode**'s Playlist window now acts more like a normal window than a popup (it doesn't hide automatically) (#222).
-  * **moodbar** has been rewritten for GTK+ 3. However, some visualization options have not been reimplemented.
+  * **moodbar** has been rewritten for GTK+ 3.
   * When **previewdevice** is enabled, **moodbar** also replaces the secondary (preview) player with a moodbar (#81).
   * **screensaverpause** also supports MATE and Cinnamon Screensaver.
   * **winmmkeys** now has experimental support for the *keyboard* Python module.
