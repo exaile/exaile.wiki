@@ -135,9 +135,7 @@ The full dependency list can be viewed in the DEPS file.
 * UI
   * If the Collection panel doesn't render correctly (overlapping rows), it's because your GTK+ theme is missing support for GtkTreeView separators (#362, #527). Please file bugs with your theme author or distributor. Known upstream bug reports: [Ambiance/Radiance](https://bugs.launchpad.net/ubuntu-themes/+bug/1701512), [Box](https://bugs.launchpad.net/lubuntu-artwork/+bug/1781689), [Breeze](https://bugs.kde.org/show_bug.cgi?id=380291).
   * The splash screen doesn't show on most platforms (#342).
-  * On Windows (and possibly Mac OS), the Collection panel tooltip flickers (#554).
 
 * Plugins
   * Some plugins are broken or untested due to lack of contributor interest (see the "need love" list in the Plugins section above).
-  * The *moodbar* plugin is missing the waveform visualization mode (#499). This will be added in a future release.
   * The *mainmenubutton* plugin may crash due to a [GTK+ 3.20 bug](https://bugzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.22 (#257).
