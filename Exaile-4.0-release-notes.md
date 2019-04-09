@@ -103,27 +103,38 @@ Any help in porting forward some of the missing functionalities will be apprecia
 
 ### Dependency changes
 
-* Exaile now depends on GTK+ >=3.10 and GStreamer >=1.6.
-* Exaile now requires the bsddb or bsddb3 python module.
-* The Python version requirement has been bumped up to 2.7.
-* HAL (hald) and UDisks 1 are not supported anymore for hardware detection.
-  * The only supported hardware detection method now is UDisks 2.
-  * bsdisks (which provides the UDisks 2 API on FreeBSD) is not tested but should work.
-  * In practice, only the *cd* plugin is affected by this change because it is currently the only component using Exaile's hardware detection facility.
-* Plugins:
-  * *daapclient* and *daapserver* now depend on system spydaap instead of bundling its own (#445).
-  * *jamendo* now uses the built-in json module from Python instead of bundling simplejson (#205).
-  * *lastfmlove* now depends on system pylast instead of bundling its own (#183).
-  * *musicbrainzcovers* now depends on system musicbrainzngs instead of bundling its own (#206).
-  * *podcasts* now depends on system feedparser instead of bundling its own (#242).
-  * *wikipedia* now uses WebKit2 instead of WebKit.
+* New dependencies:
+  * Exaile now requires the **bsddb** or **bsddb3** Python module.
+  * **[optional]** The following Python modules used to be bundled with Exaile plugins; now they depend on system libraries:
+    * **feedparser**, for the *podcasts* plugin (#242).
+    * **musicbrainzngs**, for the *musicbrainzcovers* plugin (#206).
+    * **pylast**, for the *lastfmlove* plugin (#183).
+    * **spydaap**, for the *daapclient* and *daapserver* plugins (#445).
+
+* Upgraded dependencies:
+  * Exaile now depends on **GTK+** >=3.10 and **GStreamer** >=1.6.
+  * The **Python** version requirement has been bumped up to 2.7.
+  * **[optional]** **WebKit2** is now used instead of WebKit on the *wikipedia* plugin.
+    * The only other user of WebKit was the *contextmenu* plugin, which has been removed.
+
+* Removed dependencies:
+  * **[optional]** **HAL** (hald) and **UDisks 1** are not supported anymore for hardware detection.
+    * The only supported hardware detection method now is UDisks 2.
+    * bsdisks (which provides the UDisks 2 API on FreeBSD) is not tested but should work.
+    * In practice, only the *cd* plugin is affected by this change because it is currently the only component using Exaile's hardware detection facility.
+  * **[optional]** The previously-bundled **simplejson** module is not required anymore by *jamendo*, which now uses the built-in json module from Python (#205).
+  * **[optional]** The following dependencies are not used anymore due to the removal of the respective plugins:
+    * **EggTrayIcon** (from **libegg**), due to removal of the *droptrayicon* plugin.
+    * **Ex Falso** (sometimes packaged as part of **Quod Libet**), due to removal of the *exfalso* plugin.
+    * **libgpod**, due to removal of the *ipod* plugin.
+    * **PIL** (Python Imaging Library) or **Pillow**, due to removal of the *contextmenu* plugin.
 
 The full dependency list can be viewed in the DEPS file.
 
 
 ### For packagers
 
-* Please note the *dependency changes* and *removed plugins* sections above.
+* Please note the *dependency changes* sections above.
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
 * There is a new `MANPREFIX` variable to set where manpages are installed (#70).
 * The Bash and Fish completion scripts are new. Please check that they end up in the right locations.
