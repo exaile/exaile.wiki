@@ -137,7 +137,7 @@ The full dependency list can be viewed in the DEPS file.
 
 ### For packagers
 
-* Please note the *Dependency changes* sections above.
+* Please note the *Dependency changes* section above.
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
 * There is a new `MANPREFIX` variable to set where manpages are installed (#70).
 * The Bash and Fish completion scripts are new. Please check that they end up in the right locations.
