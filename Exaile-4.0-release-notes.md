@@ -106,6 +106,10 @@ Any help in porting forward some of the missing functionalities will be apprecia
 * Exaile now depends on GTK+ >=3.10 and GStreamer >=1.6.
 * Exaile now requires the bsddb or bsddb3 python module.
 * The Python version requirement has been bumped up to 2.7.
+* HAL (hald) and UDisks 1 are not supported anymore for hardware detection.
+  * The only supported hardware detection method now is UDisks 2.
+  * bsdisks (which provides the UDisks 2 API on FreeBSD) is not tested but should work.
+  * In practice, only the *cd* plugin is affected by this change because it is currently the only component using Exaile's hardware detection facility.
 * Plugins:
   * *daapclient* and *daapserver* now depend on system spydaap instead of bundling its own (#445).
   * *jamendo* now uses the built-in json module from Python instead of bundling simplejson (#205).
@@ -119,7 +123,7 @@ The full dependency list can be viewed in the DEPS file.
 
 ### For packagers
 
-* Please note the dependency changes above.
+* Please note the *dependency changes* and *removed plugins* sections above.
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
 * There is a new `MANPREFIX` variable to set where manpages are installed (#70).
 * The Bash and Fish completion scripts are new. Please check that they end up in the right locations.
