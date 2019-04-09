@@ -85,7 +85,7 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
   * **screensaverpause** also supports MATE and Cinnamon Screensaver.
   * **winmmkeys** now has experimental support for the *keyboard* Python module.
 
-* Need love:
+* Plugins that need love:
   * **abrepeat**, **lastfmdynamic**, **librivox**, **minimode**, and **podcasts** are in various levels of disrepair.
   * **amazoncovers**, **bookmarks**, **currentsong**, **lastfmlove**, **massstorage**, **multialarmclock**, **shutdown**, and **streamripper** need testing. If you use any of these plugins, please let us know whether they work.
   * **awn** has not been tested and is deprecated because the Avant Window Navigator project seems to have been abandoned. We are planning to remove the plugin if there is no more user interest; please contact us if you still wish it to be kept.
@@ -105,6 +105,8 @@ Any help in porting forward some of the missing functionalities will be apprecia
 
 * New dependencies:
   * Exaile now requires the **bsddb** or **bsddb3** Python module.
+  * **[optional]** **libkeybinder3** is required by the new *keybinder* plugin.
+    * See the *New plugins* section above for limitations of the plugin.
   * **[optional]** The following Python modules used to be bundled with Exaile plugins; now they depend on system libraries:
     * **feedparser**, for the *podcasts* plugin (#242).
     * **musicbrainzngs**, for the *musicbrainzcovers* plugin (#206).
@@ -127,6 +129,7 @@ Any help in porting forward some of the missing functionalities will be apprecia
     * **EggTrayIcon** (from **libegg**), due to removal of the *droptrayicon* plugin.
     * **Ex Falso** (sometimes packaged as part of **Quod Libet**), due to removal of the *exfalso* plugin.
     * **libgpod**, due to removal of the *ipod* plugin.
+    * **mmkeys**, due to removal of the *xkeys* plugin.
     * **PIL** (Python Imaging Library) or **Pillow**, due to removal of the *contextmenu* plugin.
 
 The full dependency list can be viewed in the DEPS file.
@@ -134,7 +137,7 @@ The full dependency list can be viewed in the DEPS file.
 
 ### For packagers
 
-* Please note the *dependency changes* sections above.
+* Please note the *Dependency changes* sections above.
 * Some of the Makefile variables have changed. Some are now not configurable through environment variables, but rather have to be passed in to the `make` command (e.g. `make FOO=1` instead of `FOO=1 make`). Please let us know if this is inconvenient to use in your packaging system.
 * There is a new `MANPREFIX` variable to set where manpages are installed (#70).
 * The Bash and Fish completion scripts are new. Please check that they end up in the right locations.
@@ -152,5 +155,5 @@ The full dependency list can be viewed in the DEPS file.
   * The splash screen doesn't show on most platforms (#342).
 
 * Plugins
-  * Some plugins are broken or untested due to lack of contributor interest (see the "need love" list in the Plugins section above).
+  * Some plugins are broken or untested due to lack of contributor interest (see the *Plugins that need love* section above).
   * The *mainmenubutton* plugin may crash due to a [GTK+ 3.20 bug](https://bugzilla.gnome.org/show_bug.cgi?id=765134) which has been fixed in GTK+ 3.22 (#257).
