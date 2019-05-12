@@ -63,7 +63,7 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 * When editing smart playlists, entries with spin button + combo box are now loaded correctly (#582).
 * The Collection panel has new options for grouping by album artists (#576).
 * Added Album Artist tracklist column (#576).
-
+* Many track tags are now directly editable in the playlist view (#594, #614)
 
 ### Plugins
 
