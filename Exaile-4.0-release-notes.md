@@ -12,6 +12,7 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 * [Fixes and improvements](#fixes-and-improvements)
 * [Plugins](#plugins)
 * [Dependency changes](#dependency-changes)
+* [Platform changes](#platform-changes)
 * [For packagers](#for-packagers)
 * [Known issues](#known-issues)
 
@@ -58,7 +59,6 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 * Playlist widget: implement sorting across multiple columns (#510).
 * Fixed track and disc number parsing on remote tracks (#520).
 * There is an option to tell GTK to use a dark theme if available.
-* On Windows and OSX, we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies.
 * New shuffle mode: random playback.
 * When editing smart playlists, entries with spin button + combo box are now loaded correctly (#582).
 * The Collection panel has new options for grouping by album artists (#576).
@@ -134,6 +134,10 @@ Any help in porting forward some of the missing functionalities will be apprecia
 
 The full dependency list can be viewed in the DEPS file.
 
+### Platform changes
+
+* On Windows we now use pyinstaller to produce frozen executables, and our installer will no longer require installation of external dependencies.
+* On OSX we only support installation via homebrew. See [homebrew-exaile](https://github.com/exaile/homebrew-exaile) for details.
 
 ### For packagers
 
