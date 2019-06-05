@@ -1,6 +1,4 @@
-**NOTE: This is a draft.**
-
-This document details changes made to the Exaile music player between its 3.x series and the new version 4.0.0, released on xxxx-xx-xx.
+This document details changes made to the Exaile music player between its 3.x series and the new version 4.0.0, released on 2019-06-05.
 
 The major change in Exaile 4 is that it uses GTK+ 3 and GStreamer 1. Existing users are strongly recommended to upgrade because GStreamer 0.10, used in earlier versions, is unmaintained and may contain security issues.
 
@@ -63,7 +61,7 @@ The move to GTK+ 3 means Exaile is now able to use dark GTK+ themes and work wel
 * When editing smart playlists, entries with spin button + combo box are now loaded correctly (#582).
 * The Collection panel has new options for grouping by album artists (#576).
 * Added Album Artist tracklist column (#576).
-* Many track tags are now directly editable in the playlist view (#594, #614)
+* Many track tags are now directly editable in the playlist view by clicking the cell twice or pressing F2 (#594, #614)
 
 ### Plugins
 
