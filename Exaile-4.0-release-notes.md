@@ -1,4 +1,4 @@
-This document details changes made to the Exaile music player between its 3.x series and the new version 4.0.0, released on 2019-06-05.
+This document details changes made to the Exaile music player between its 3.x series and the new version 4.0.0, released on 2019-06-06.
 
 The major change in Exaile 4 is that it uses GTK+ 3 and GStreamer 1. Existing users are strongly recommended to upgrade because GStreamer 0.10, used in earlier versions, is unmaintained and may contain security issues.
 
