@@ -114,6 +114,7 @@ Any help in porting forward some of the missing functionalities will be apprecia
 * Upgraded dependencies:
   * Exaile now depends on **GTK+** >=3.10 and **GStreamer** >=1.6.
   * The **Python** version requirement has been bumped up to 2.7.
+  * **[optional]** While Exaile's *moodbar* plugin is able to work with the old **Moodbar** program, we recommend using the [newer implementation](https://github.com/exaile/moodbar) that is based on GStreamer 1.
   * **[optional]** **WebKit2** is now used instead of WebKit on the *wikipedia* plugin.
     * The only other user of WebKit was the *contextmenu* plugin, which has been removed.
 
