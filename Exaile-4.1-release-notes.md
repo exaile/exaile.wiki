@@ -9,13 +9,14 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Fixes and improvements
 
-* The Files panel dropdown list now lists filesystem mounts (#195).
-* Fixed crash when fetching covers with the Cover Manager.
+* The Files panel dropdown list now also lists filesystem mounts (#195).
+* Fix crash when fetching covers with the Cover Manager.
 * Some dialogs that were previously orphans now have parents.
-* Updated the .mod file support to work with latest libmodplug.
+* Allow `-symbolic` fallback and SVG on some icons (#690).
+* Update the .mod file support to work with latest libmodplug.
 * Empty search entries now show the "Search" placeholder text.
 * Many accessibility issues were found (due to gla11y) and fixed (#688).
-* Translation updates: Catalan, Slovenian.
+* Translation updates: Catalan, Marathi, Portuguese (Brazil), Slovenian, Spanish, Telugu.
 
 
 ### Dependency changes
