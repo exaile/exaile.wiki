@@ -9,14 +9,26 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Fixes and improvements
 
+alpha1 (2020-03-09):
+
 * The Files panel dropdown list now also lists filesystem mounts (#195).
 * Fix crash when fetching covers with the Cover Manager.
 * Some dialogs that were previously orphans now have parents.
 * Allow `-symbolic` fallback and SVG on some icons (#690).
-* Update the .mod file support to work with latest libmodplug.
+* Update the .mod file support to work with latest libmodplug (#677).
 * Empty search entries now show the "Search" placeholder text.
 * Many accessibility issues were found (due to gla11y) and fixed (#688).
 * Translation updates: Catalan, Marathi, Portuguese (Brazil), Slovenian, Spanish, Telugu.
+
+alpha2 (xxxx-xx-xx):
+
+* On Windows, the tray menu no longer shows up in weird places if the taskbar is not at the bottom.
+* Fixed bug preventing the Device Manager window from opening (regression introduced in alpha1) (#699).
+* Translation updates: Catalan, Danish, Finnish, French, German, Marathi, Norwegian (Bokmål), Portuguese (Brazil), Spanish, Telugu, Thai, Turkish.
+* Plugins:
+  * **console:** Fixed bug causing the expression printing to only work once (#693).
+  * **ipconsole:** Compatibility fixes for recent IPython versions (#694, #696).
+  * **screensaverpause:** Xfce Screensaver is now supported (#691).
 
 
 ### Dependency changes
