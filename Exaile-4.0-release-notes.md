@@ -123,6 +123,7 @@ Any help in porting forward some of the missing functionalities will be apprecia
     * The only supported hardware detection method now is UDisks 2.
     * bsdisks (which provides the UDisks 2 API on FreeBSD) is not tested but should work.
     * In practice, only the *cd* plugin is affected by this change because it is currently the only component using Exaile's hardware detection facility.
+    * If you prefer not to depend on UDisks 2 (for example on operating systems that don't support it), you can still disable the feature using the existing `--no-hal` command-line option.
   * **[optional]** The previously-bundled **simplejson** module is not required anymore by *jamendo*, which now uses the built-in json module from Python (#205).
   * **[optional]** The following dependencies are not used anymore due to the removal of the respective plugins:
     * **EggTrayIcon** (from **libegg**), due to removal of the *droptrayicon* plugin.
