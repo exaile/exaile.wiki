@@ -24,7 +24,7 @@ alpha2 (xxxx-xx-xx):
 
 * On Windows, the tray menu no longer shows up in weird places if the taskbar is not at the bottom.
 * Fixed bug preventing the Device Manager window from opening (regression introduced in alpha1) (#699).
-* Translation updates: Catalan, Danish, Finnish, French, German, Marathi, Norwegian (Bokmål), Portuguese (Brazil), Spanish, Telugu, Thai, Turkish.
+* Translation updates: Catalan, Chinese (Simplified), Croatian, Danish, English (United Kingdom), Finnish, French, German, Marathi, Norwegian (Bokmål), Portuguese (Brazil), Russian, Spanish, Telugu, Thai, Turkish.
 * Plugins:
   * **console:** Fixed bug causing the expression printing to only work once (#693).
   * **ipconsole:** Compatibility fixes for recent IPython versions (#694, #696).
