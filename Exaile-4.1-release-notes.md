@@ -23,12 +23,13 @@ alpha1 (2020-03-09):
 alpha2 (xxxx-xx-xx):
 
 * On Windows, the tray menu no longer shows up in weird places if the taskbar is not at the bottom.
-* Fixed bug preventing the Device Manager window from opening (regression introduced in alpha1) (#699).
-* Translation updates: Catalan, Chinese (Simplified), Croatian, Danish, English (United Kingdom), Finnish, French, German, Marathi, Norwegian (Bokmål), Portuguese (Brazil), Russian, Spanish, Telugu, Thai, Turkish.
+* Translation updates: Catalan, Chinese (Simplified), Croatian, Danish, English (United Kingdom), Finnish, French, German, Marathi, Norwegian (Bokmål), Polish, Portuguese (Brazil), Russian, Spanish, Telugu, Thai, Turkish.
 * Plugins:
   * **console:** Fixed bug causing the expression printing to only work once (#693).
   * **ipconsole:** Compatibility fixes for recent IPython versions (#694, #696).
   * **screensaverpause:** Xfce Screensaver is now supported (#691).
+* Regression fixes (for bugs introduced in a previous prerelease version):
+  * Fixed bug preventing the Device Manager window from opening (#699).
 
 
 ### Dependency changes
