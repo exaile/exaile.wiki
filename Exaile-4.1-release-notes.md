@@ -26,7 +26,7 @@ alpha2 (xxxx-xx-xx):
 * Translation updates: Catalan, Chinese (Simplified), Croatian, Danish, English (United Kingdom), Finnish, French, German, Marathi, Norwegian (Bokmål), Polish, Portuguese (Brazil), Russian, Spanish, Telugu, Thai, Turkish.
 * Plugins:
   * **console:** Fixed bug causing the expression printing to only work once (#693).
-  * **daapclient:** Now uses python-zeroconf instead of Avahi (#517, #701).
+  * **daapclient:** Now uses python-zeroconf instead of Avahi for share auto-discovery (#517, #701), making the feature available on all supported platforms.
   * **ipconsole:** Compatibility fixes for recent IPython versions (#694, #696).
   * **screensaverpause:** Xfce Screensaver is now supported (#691).
 * Regression fixes (for bugs introduced in a previous prerelease version):
