@@ -25,15 +25,15 @@ alpha2 (xxxx-xx-xx):
 * On Windows, the tray menu no longer shows up in weird places if the taskbar is not at the bottom.
 * Translation updates: Catalan, Chinese (Simplified), Croatian, Danish, English (United Kingdom), Finnish, French, German, Marathi, Norwegian (Bokmål), Polish, Portuguese (Brazil), Russian, Spanish, Telugu, Thai, Turkish.
 * Plugins:
-  * **console:** Fixed bug causing the expression printing to only work once (#693).
   * **daapclient:** Now uses python-zeroconf instead of Avahi for share auto-discovery (#517, #701), making the feature available on all supported platforms.
   * **ipconsole:** Compatibility fixes for recent IPython versions (#694, #696).
   * **screensaverpause:** Xfce Screensaver is now supported (#691).
-* Regression fixes (for bugs introduced in a previous prerelease version):
+* Regression fixes (for bugs that were not present in Exaile 4.0.x):
   * Fixed bug preventing the Device Manager window from opening (#699).
+  * *console* plugin: Fixed bug causing the expression printing to only work once (#693).
 
 
 ### Dependency changes
 
 * Exaile now depends on Python 3.6. All Python module dependencies need to be upgraded to their Python 3 versions accordingly.
-* The *daapclient* plugin now uses python-zeroconf instead of Avahi for DAAP share auto-discovery. This is an optional dependency for the plugin (the plugin retains its required dependency on spydaap).
+* The **daapclient** plugin now uses python-zeroconf instead of Avahi for DAAP share auto-discovery. This is an optional dependency for the plugin (the plugin retains its required dependency on spydaap).
