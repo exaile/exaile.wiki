@@ -26,6 +26,7 @@ alpha2 (xxxx-xx-xx):
 * Translation updates: Catalan, Chinese (Simplified), Croatian, Danish, English (United Kingdom), Finnish, French, German, Marathi, Norwegian (Bokmål), Polish, Portuguese (Brazil), Russian, Spanish, Telugu, Thai, Turkish.
 * Plugins:
   * **console:** Fixed bug causing the expression printing to only work once (#693).
+  * **daapclient:** Now uses python-zeroconf instead of Avahi (#517, #701).
   * **ipconsole:** Compatibility fixes for recent IPython versions (#694, #696).
   * **screensaverpause:** Xfce Screensaver is now supported (#691).
 * Regression fixes (for bugs introduced in a previous prerelease version):
@@ -35,3 +36,4 @@ alpha2 (xxxx-xx-xx):
 ### Dependency changes
 
 * Exaile now depends on Python 3.6. All Python module dependencies need to be upgraded to their Python 3 versions accordingly.
+* The *daapclient* plugin now uses python-zeroconf instead of Avahi for DAAP share auto-discovery. This is an optional dependency for the plugin (the plugin retains its required dependency on spydaap).
