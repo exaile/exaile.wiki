@@ -22,11 +22,12 @@ alpha1 (2020-03-09):
 
 alpha2 (xxxx-xx-xx):
 
+* Fixed issue causing the Track Properties dialog to (very rarely) fail to open (#718).
 * The seek time display now ignores GtkProgressBar's text formatting (#700). On Adwaita, this makes the text easier to read (higher contrast, bigger).
 * Translations now work when running Exaile from the source directory, assuming "make locale" has been run (#695).
 * On Windows, the tray menu no longer shows up in weird places if the taskbar is not at the bottom.
 * The Website link in the About dialog now works in the Windows installer distribution (#712, #714).
-* Translation updates: Catalan, Chinese (Simplified), Croatian, Danish, Dutch, English (United Kingdom), Finnish, French, German, Italian, Marathi, Norwegian Bokmål, Polish, Portuguese, Portuguese (Brazil), Russian, Spanish, Telugu, Thai, Turkish, Vietnamese.
+* Translation updates: Catalan, Chinese (Simplified), Croatian, Danish, Dutch, English (United Kingdom), Finnish, French, German, Italian, Marathi, Norwegian Bokmål, Polish, Portuguese, Portuguese (Brazil), Russian, Spanish, Swedish, Telugu, Thai, Turkish, Vietnamese.
 * Plugins:
   * **daapclient:** Now uses python-zeroconf instead of Avahi for share auto-discovery (#517, #701), making the feature available on all supported platforms.
   * **ipconsole:** Compatibility fixes for recent IPython versions (#694, #696).
