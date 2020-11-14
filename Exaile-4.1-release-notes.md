@@ -20,8 +20,9 @@ alpha1 (2020-03-09):
 * Many accessibility issues were found (due to gla11y) and fixed (#688).
 * Translation updates: Catalan, Marathi, Portuguese (Brazil), Slovenian, Spanish, Telugu.
 
-alpha2 (xxxx-xx-xx):
+beta1 (xxxx-xx-xx):
 
+* Fixed error on Python 3.9.
 * Fixed issue causing the Track Properties dialog to (very rarely) fail to open (#718).
 * The seek time display now ignores GtkProgressBar's text formatting (#700). On Adwaita, this makes the text easier to read (higher contrast, bigger).
 * The Track Properties dialog now correctly sets the parent window when opened from a panel.
