@@ -22,7 +22,7 @@ alpha1 (2020-03-09):
 
 beta1 (xxxx-xx-xx):
 
-* Fixed an issue preventing Exaile from running on CPython 3.9 (#727).
+* Fixed an issue preventing Exaile from running on Python 3.9 (#727).
 * Fixed issue causing the Track Properties dialog to (very rarely) fail to open (#718).
 * The seek time display now ignores GtkProgressBar's text formatting (#700). On Adwaita, this makes the text easier to read (higher contrast, bigger).
 * The Track Properties dialog now correctly sets the parent window when opened from a panel.
@@ -45,5 +45,12 @@ beta1 (xxxx-xx-xx):
 
 ### Dependency changes
 
-* Exaile now depends on Python 3.6. All Python module dependencies need to be upgraded to their Python 3 versions accordingly.
+* Exaile now depends on Python 3.6 or later. All Python module dependencies need to be upgraded to their Python 3 versions accordingly.
 * The **daapclient** plugin now uses python-zeroconf instead of Avahi for DAAP share auto-discovery. This is an optional dependency for the plugin (the plugin retains its required dependency on spydaap).
+
+
+### Known regressions
+
+* The CD plugin has lost CDDB (tagging) support because the library we were using for it is unmaintained and does not support Python 3.
+  Efforts to restore this feature are tracked in #608 but they are currently stalled.
+  CD playback is not affected and continues to work.
