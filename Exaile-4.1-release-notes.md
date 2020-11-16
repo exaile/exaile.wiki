@@ -20,7 +20,7 @@ alpha1 (2020-03-09):
 * Many accessibility issues were found (due to gla11y) and fixed (#688).
 * Translation updates: Catalan, Marathi, Portuguese (Brazil), Slovenian, Spanish, Telugu.
 
-beta1 (xxxx-xx-xx):
+beta1 (2020-11-16):
 
 * Fixed an issue causing errors when running Exaile on Python 3.9 (#727).
 * Fixed issue causing the Track Properties dialog to (very rarely) fail to open (#718).
