@@ -9,17 +9,6 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Fixes and improvements
 
-alpha1 (2020-03-09):
-
-* The Files panel dropdown list now also lists filesystem mounts (#195).
-* Fix crash when fetching covers with the Cover Manager.
-* Some dialogs that were previously orphans now have parents.
-* Allow `-symbolic` fallback and SVG on some icons (#690).
-* Update the .mod file support to work with latest libmodplug (#677).
-* Empty search entries now show the "Search" placeholder text.
-* Many accessibility issues were found (due to gla11y) and fixed (#688).
-* Translation updates: Catalan, Marathi, Portuguese (Brazil), Slovenian, Spanish, Telugu.
-
 beta1 (2020-11-22):
 
 * Fixed an issue causing errors when running Exaile on Python 3.9 (#727).
@@ -41,6 +30,17 @@ beta1 (2020-11-22):
 * Regression fixes (for bugs that were not present in Exaile 4.0.x):
   * Fixed bug preventing the Device Manager window from opening (#699).
   * *console* plugin: Fixed bug causing the expression printing to only work once (#693).
+
+alpha1 (2020-03-09):
+
+* The Files panel dropdown list now also lists filesystem mounts (#195).
+* Fix crash when fetching covers with the Cover Manager.
+* Some dialogs that were previously orphans now have parents.
+* Allow `-symbolic` fallback and SVG on some icons (#690).
+* Update the .mod file support to work with latest libmodplug (#677).
+* Empty search entries now show the "Search" placeholder text.
+* Many accessibility issues were found (due to gla11y) and fixed (#688).
+* Translation updates: Catalan, Marathi, Portuguese (Brazil), Slovenian, Spanish, Telugu.
 
 
 ### Dependency changes
