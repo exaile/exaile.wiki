@@ -11,11 +11,11 @@ beta1 (2020-11-22):
 
 * Fixed an issue causing errors when running Exaile on Python 3.9 (#727).
 * Fixed issue causing the Track Properties dialog to (very rarely) fail to open (#718).
-* The seek time display now ignores GtkProgressBar's text formatting (#700). On Adwaita, this makes the text easier to read (higher contrast, bigger).
+* The seek time display now ignores GtkProgressBar's text formatting (#700). On the default GTK theme (Adwaita), this makes the text easier to read (higher contrast, bigger).
 * The Track Properties dialog now correctly sets the parent window when opened from a panel.
 * Collection Manager now displays local paths when possible instead of always URIs (#722, #723).
 * Collection Manager now prevents adding the same library location twice (#724).
-* The Track Properties dialog no longer changes the capitalization of known tags (for example, ISRC used to be displayed as Isrc).
+* The Track Properties dialog no longer changes the capitalization of known tag names (for example, ISRC used to be displayed as Isrc).
 * Translations now work when running Exaile from the source directory, assuming "make locale" has been run (#695).
 * Fixed segfault on Windows when pressing Open Directory on the Track Properties dialog.
 * On Windows, the tray menu no longer shows up in weird places if the taskbar is not at the bottom.
@@ -31,6 +31,7 @@ beta1 (2020-11-22):
 
 alpha1 (2020-03-09):
 
+* Use Python 3.x instead of 2.x.
 * The Files panel dropdown list now also lists filesystem mounts (#195).
 * Fix crash when fetching covers with the Cover Manager.
 * Some dialogs that were previously orphans now have parents.
@@ -49,6 +50,6 @@ alpha1 (2020-03-09):
 
 ### Known regressions
 
-* The CD plugin has lost CDDB (tagging) support because the library we were using for it is unmaintained and does not support Python 3.
+* The **cd** plugin has lost the automatic metadata (CDDB) support because the library we were using for it is unmaintained and does not support Python 3.
   Efforts to restore this feature are tracked in #608 but they are currently stalled.
-  CD playback is not affected and continues to work.
+  Audio playback of CDs is not affected and continues to work as before.
