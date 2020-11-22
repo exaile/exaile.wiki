@@ -1,4 +1,4 @@
-This document details changes made to the 4.1 series of Exaile music player.
+This document details changes made on the 4.1 series of Exaile music player.
 
 As of this version, Exaile runs on Python 3.x instead of 2.x. This should not cause a significant impact on end users (except for installing upgraded dependencies).
 
