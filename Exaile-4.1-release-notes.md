@@ -20,7 +20,7 @@ alpha1 (2020-03-09):
 * Many accessibility issues were found (due to gla11y) and fixed (#688).
 * Translation updates: Catalan, Marathi, Portuguese (Brazil), Slovenian, Spanish, Telugu.
 
-beta1 (2020-11-16):
+beta1 (2020-11-22):
 
 * Fixed an issue causing errors when running Exaile on Python 3.9 (#727).
 * Fixed issue causing the Track Properties dialog to (very rarely) fail to open (#718).
@@ -33,7 +33,7 @@ beta1 (2020-11-16):
 * Fixed segfault on Windows when pressing Open Directory on the Track Properties dialog.
 * On Windows, the tray menu no longer shows up in weird places if the taskbar is not at the bottom.
 * The Website link in the About dialog now works in the Windows installer distribution (#712, #714).
-* Translation updates: Afrikaans, Bosnian, Catalan, Chinese (Simplified), Croatian, Czech, Danish, Dutch, English (United Kingdom), Estonian, Finnish, French, German, Italian, Marathi, Norwegian Bokmål, Polish, Portuguese, Portuguese (Brazil), Russian, Serbian, Spanish, Swedish, Telugu, Thai, Turkish, Vietnamese.
+* Translation updates: Afrikaans, Bosnian, Catalan, Chinese (Simplified), Croatian, Czech, Danish, Dutch, English (United Kingdom), Estonian, Finnish, French, German, Italian, Marathi, Norwegian Bokmål, Polish, Portuguese, Portuguese (Brazil), Russian, Sardinian, Serbian, Spanish, Swedish, Telugu, Thai, Turkish, Vietnamese.
 * Plugins:
   * **daapclient:** Now uses python-zeroconf instead of Avahi for share auto-discovery (#517, #701), making the feature available on all supported platforms.
   * **ipconsole:** Compatibility fixes for recent IPython versions (#694, #696).
