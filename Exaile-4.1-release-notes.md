@@ -1,13 +1,17 @@
 This document details changes made on the 4.1 series of Exaile music player.
 
-As of this version, Exaile runs on Python 3.x instead of 2.x. This should not cause a significant impact on end users (except for installing upgraded dependencies).
+As of version 4.1, Exaile runs on Python 3 instead of 2.
+Python 2 is no longer being developed and, although there are currently no known security issues with it that could affect Exaile, this situation may change quickly.
+Therefore, users of previous versions of Exaile are recommended to upgrade to this version.
+
+There are some issues that we have not been able to resolve in this version (see the *known issues* section), for which we would greatly appreciate code and debugging assistance.
 
 If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 release notes](https://github.com/exaile/exaile/wiki/Exaile-4.0-release-notes).
 
 
-### Fixes and improvements
+### Changes
 
-beta1 (2020-11-22):
+4.0.0-beta1 (2020-11-22):
 
 * Fixed an issue causing errors when running Exaile on Python 3.9 (#727).
 * Fixed issue causing the Track Properties dialog to (very rarely) fail to open (#718).
@@ -29,7 +33,7 @@ beta1 (2020-11-22):
   * Fixed bug preventing the Device Manager window from opening (#699).
   * *console* plugin: Fixed bug causing the expression printing to only work once (#693).
 
-alpha1 (2020-03-09):
+4.0.0-alpha1 (2020-03-09):
 
 * Use Python 3.x instead of 2.x.
 * The Files panel dropdown list now also lists filesystem mounts (#195).
@@ -42,14 +46,19 @@ alpha1 (2020-03-09):
 * Translation updates: Catalan, Marathi, Portuguese (Brazil), Slovenian, Spanish, Telugu.
 
 
-### Dependency changes
+### Known issues
+
+* Playing a network stream may cause Exaile to segfault in some environments ([#737](https://github.com/exaile/exaile/issues/737)).
+  So far this has been observed on a Debian-based OS and only when not running on GNOME.
+  This issue also affects software other than Exaile (see [Debian bug #970687](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=970687)), and is possibly a libproxy bug.
+* The **cd** plugin has lost automatic metadata (CDDB) support because the library we were using for it is unmaintained and does not support Python 3.
+  Efforts to restore this feature are tracked in [#608](https://github.com/exaile/exaile/issues/608) but they are currently stalled.
+  Audio playback of CDs is not affected and continues to work as before.
+
+
+### For packagers
 
 * Exaile now depends on Python 3.6 or later. All Python module dependencies need to be upgraded to their Python 3 versions accordingly.
-* The **daapclient** plugin now uses python-zeroconf instead of Avahi for DAAP share auto-discovery. This is an optional dependency for the plugin (the plugin retains its required dependency on spydaap).
-
-
-### Known regressions
-
-* The **cd** plugin has lost the automatic metadata (CDDB) support because the library we were using for it is unmaintained and does not support Python 3.
-  Efforts to restore this feature are tracked in #608 but they are currently stalled.
-  Audio playback of CDs is not affected and continues to work as before.
+* The **daapclient** plugin now uses python-zeroconf instead of Avahi for DAAP share auto-discovery.
+  This is an optional dependency for the plugin (the plugin retains its required dependency on spydaap).
+* Due to the aforementioned issue related to CDDB support in the **cd** plugin, Python-CDDB (a.k.a. PyCDDB) is not used anymore.
