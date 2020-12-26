@@ -11,7 +11,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
-4.0.0-beta1 (2020-11-22):
+4.1.0-beta1 (2020-11-22):
 
 * Fixed an issue causing errors when running Exaile on Python 3.9 (#727).
 * Fixed issue causing the Track Properties dialog to (very rarely) fail to open (#718).
@@ -33,7 +33,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
   * Fixed bug preventing the Device Manager window from opening (#699).
   * *console* plugin: Fixed bug causing the expression printing to only work once (#693).
 
-4.0.0-alpha1 (2020-03-09):
+4.1.0-alpha1 (2020-03-09):
 
 * Use Python 3.x instead of 2.x.
 * The Files panel dropdown list now also lists filesystem mounts (#195).
