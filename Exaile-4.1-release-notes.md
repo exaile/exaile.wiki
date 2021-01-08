@@ -13,6 +13,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 4.1.0-rc1 (2021-01-08):
 
+* Fixed running the test suite on non-English locales (#735, #736).
 * Translation updates: Estonian, French, Italian.
 
 4.1.0-beta1 (2020-11-22):
