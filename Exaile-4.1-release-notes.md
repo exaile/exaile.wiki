@@ -1,7 +1,7 @@
 This document details changes made on the 4.1 series of Exaile music player.
 
 As of version 4.1, Exaile runs on Python 3 instead of 2.
-Python 2 is no longer being developed and, although there are currently no known security issues with it that could affect Exaile, this situation may change quickly.
+Python 2 is no longer maintained and, even though there are currently no known security issues with it that could affect Exaile, this situation may change quickly.
 Therefore, users of previous versions of Exaile are recommended to upgrade to this version.
 
 There are some issues that we have not been able to resolve in this version (see the *known issues* section), for which we would greatly appreciate code and debugging assistance.
@@ -10,6 +10,10 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 
 ### Changes
+
+4.1.0-rc1 (2021-01-08):
+
+* Translation updates: Estonian, French, Italian.
 
 4.1.0-beta1 (2020-11-22):
 
