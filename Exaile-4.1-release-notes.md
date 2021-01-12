@@ -11,6 +11,12 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
+4.1.0 (2021-xx-xx):
+
+* Translation updates: Norwegian Bokmål, Occidental, Russian.
+* Plugins:
+  * **notify:** Fixed incompatibility with Python >=3.8 (#742).
+
 4.1.0-rc1 (2021-01-08):
 
 * Fixed running the test suite on non-English locales (#735, #736).
