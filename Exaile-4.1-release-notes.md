@@ -13,8 +13,11 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 4.1.0 (2021-xx-xx):
 
-* Translation updates: Norwegian Bokmål, Occidental, Russian.
+* Translation updates: Estonian, Norwegian Bokmål, Occidental, Russian.
 * Plugins:
+  * **moodbar:** Restored compatibility with the previewdevice plugin.
+* Regression fixes (for bugs that were not present in Exaile 4.0.x):
+  * **moodbar:** Make this work again.
   * **notify:** Fixed incompatibility with Python >=3.8 (#742).
 
 4.1.0-rc1 (2021-01-08):
@@ -24,7 +27,6 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 4.1.0-beta1 (2020-11-22):
 
-* Fixed an issue causing errors when running Exaile on Python 3.9 (#727).
 * Fixed issue causing the Track Properties dialog to (very rarely) fail to open (#718).
 * The seek time display now ignores GtkProgressBar's text formatting (#700). On the default GTK theme (Adwaita), this makes the text easier to read (higher contrast, bigger).
 * The Track Properties dialog now correctly sets the parent window when opened from a panel.
@@ -41,6 +43,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
   * **ipconsole:** Compatibility fixes for recent IPython versions (#694, #696).
   * **screensaverpause:** Xfce Screensaver is now supported (#691).
 * Regression fixes (for bugs that were not present in Exaile 4.0.x):
+  * Fixed an issue causing errors when running Exaile on Python 3.9 (#727).
   * Fixed bug preventing the Device Manager window from opening (#699).
   * *console* plugin: Fixed bug causing the expression printing to only work once (#693).
 
