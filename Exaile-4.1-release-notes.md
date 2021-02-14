@@ -11,9 +11,9 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
-4.1.0 (2021-xx-xx):
+4.1.0 (2021-02-14):
 
-* Translation updates: Estonian, Norwegian Bokmål, Occidental, Russian.
+* Translation updates: Estonian, Greek, Norwegian Bokmål, Occidental, Russian.
 * Plugins:
   * **moodbar:** Restored compatibility with the previewdevice plugin.
 * Regression fixes (for bugs that were not present in Exaile 4.0.x):
