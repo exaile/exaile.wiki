@@ -17,8 +17,8 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * Plugins:
   * **moodbar:** Restored compatibility with the previewdevice plugin.
 * Regression fixes (for bugs that were not present in Exaile 4.0.x):
-  * **moodbar:** Make this work again.
-  * **notify:** Fixed incompatibility with Python >=3.8 (#742).
+  * *moodbar* plugin: Make this work again.
+  * *notify* plugin: Fixed incompatibility with Python >=3.8 (#742).
 
 4.1.0-rc1 (2021-01-08):
 
