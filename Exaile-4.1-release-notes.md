@@ -11,6 +11,13 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
+4.1.1 (not yet released):
+
+* Added tooltip text to the Clear buttons in the Properties dialog.
+* Plugins:
+  * **grouptagger:** Fixed i18n issues in some strings. Translations for these strings may be broken until they are updated.
+* Translation updates: Sinhala
+
 4.1.0 (2021-02-14):
 
 * Translation updates: Estonian, Greek, Norwegian Bokmål, Occidental, Russian.
