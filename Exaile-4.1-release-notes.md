@@ -15,7 +15,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 * Restored Python 3.6 compatibility, broken since 4.1.0-beta1 (#749).
 * The last playlist export directory is now saved between calls and between sessions (#745, #747).
-* Added tooltip text to the Clear buttons in the Properties dialog.
+* Added tooltip text to the Clear buttons in the Properties dialog (#744).
 * Plugins:
   * **console:** When encountering a very long "word", the console will now wrap between characters instead of widening the window to fit the word.
   * **grouptagger:** Fixed i18n issues in some strings. Translations for these strings may be broken until they are updated.
