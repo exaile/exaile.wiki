@@ -11,12 +11,15 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
-4.1.1 (not yet released):
+4.1.1 (2021-03-28):
 
+* Restored Python 3.6 compatibility, broken since 4.1.0-beta1 (#749).
+* The last playlist export directory is now saved between calls and between sessions (#745, #747).
 * Added tooltip text to the Clear buttons in the Properties dialog.
 * Plugins:
+  * **console:** When encountering a very long "word", the console will now wrap between characters instead of widening the window to fit the word.
   * **grouptagger:** Fixed i18n issues in some strings. Translations for these strings may be broken until they are updated.
-* Translation updates: Sinhala
+* Translation updates: Catalan, Croatian, Greek, Sinhala, Spanish.
 
 4.1.0 (2021-02-14):
 
