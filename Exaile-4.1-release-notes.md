@@ -11,6 +11,11 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
+4.1.2 (not yet released):
+
+* Fixed test failures on newer GLib (#750, #751).
+* Translation updates: Estonian, Norwegian Bokmål.
+
 4.1.1 (2021-03-28):
 
 * Restored Python 3.6 compatibility, broken since 4.1.0-beta1 (#749).
