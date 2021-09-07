@@ -14,7 +14,8 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 4.1.2 (not yet released):
 
 * Fixed test failures on newer GLib (#750, #751).
-* Translation updates: Estonian, Norwegian Bokmål.
+* The *install* Makefile target now preserves file timestamps (requires `install -p`).
+* Translation updates: Arabic, Estonian, Finnish, Indonesian, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Sinhala.
 
 4.1.1 (2021-03-28):
 
