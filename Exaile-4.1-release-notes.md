@@ -14,7 +14,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 4.1.2 (not yet released):
 
 * Fixed test failures on newer GLib (#750, #751).
-* The *install* Makefile target now preserves file timestamps (requires `install -p`).
+* The *install* makefile target now preserves file timestamps (requires `install -p`).
 * Translation updates: Arabic, Estonian, Finnish, Indonesian, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Sinhala.
 
 4.1.1 (2021-03-28):
@@ -92,3 +92,4 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * The **daapclient** plugin now uses python-zeroconf instead of Avahi for DAAP share auto-discovery.
   This is an optional dependency for the plugin (the plugin retains its required dependency on spydaap).
 * Due to the aforementioned issue related to CDDB support in the **cd** plugin, Python-CDDB (a.k.a. PyCDDB) is not used anymore.
+* As of version 4.1.2, the makefile's *install* target requires `install -p` to preserve timestamps. If this is not available in your OS, please let us know and we can try to find a workaround.
