@@ -13,6 +13,8 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 4.1.2 (not yet released):
 
+* Fixed sorting on Rating column when there are unrated tracks (#762).
+* Fixed error if files are removed during scan (#764, #765).
 * Fixed test failures on newer GLib (#750, #751).
 * The *install* makefile target now preserves file timestamps (requires `install -p`).
 * Translation updates: Arabic, Estonian, Finnish, Indonesian, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Sinhala.
