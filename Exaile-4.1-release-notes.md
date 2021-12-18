@@ -14,10 +14,14 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 4.1.2 (not yet released):
 
 * Fixed sorting on Rating column when there are unrated tracks (#762).
+* Fixed a bug causing the tracklist to scroll to the top when adding or reordering tracks (#685, #766).
 * Fixed error if files are removed during scan (#764, #765).
 * Fixed test failures on newer GLib (#750, #751).
 * The *install* makefile target now preserves file timestamps (requires `install -p`).
-* Translation updates: Arabic, Estonian, Finnish, Indonesian, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Sinhala.
+* Translation updates: Arabic, Estonian, Finnish, Indonesian, Marathi, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Russian, Sinhala.
+* Plugins:
+  * *inhibitsuspend:* Added support for Sway (#768).
+  * *quickbuttons:* This is a new plugin providing quick shortcuts to some settings.
 
 4.1.1 (2021-03-28):
 
