@@ -1,3 +1,8 @@
-Welcome to the exaile wiki!
+Welcome to the Exaile wiki! There isn't much here, and that is intentional.
 
-There probably isn't very much here, and that's ok! Our [documentation](https://github.com/exaile/exaile/tree/master/doc) is stored in the Exaile repository, and a nicer looking version is [hosted at readthedocs](http://exaile.readthedocs.org).
+If you are looking for general information regarding Exaile, see the [Exaile website](https://exaile.org/).
+
+If you are looking for documentation on using or developing Exaile, see the [Exaile documentation](https://exaile.readthedocs.org/).
+This documentation is automatically generated from files [in the Exaile source tree](https://github.com/exaile/exaile/tree/master/doc) and changes can be proposed by creating a pull request.
+
+This wiki is meant for collaborating on various informational pages that don't fit quite well within the official documentation.
