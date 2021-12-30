@@ -15,10 +15,16 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 * Fixed sorting on Rating column when there are unrated tracks (#762).
 * Fixed a bug causing the tracklist to scroll to the top when adding or reordering tracks (#685, #766).
+* Fixed a bug causing the window title to not update on track change if the current track has been paused (#572, #779, #780).
+* The stop button does not move around anymore when hovered for the first time (#571, #780).
 * Fixed error if files are removed during scan (#764, #765).
+* Log files are now created only when/if we write something to it (#769, #790).
 * Fixed test failures on newer GLib (#750, #751).
+* Fixed test warnings (#786).
+* Worked around potential hang when running tests  (#783), possibly due to a [bug on GLib < 2.70.3](https://gitlab.gnome.org/GNOME/glib/-/issues/2506).
+  Technically it can happen when running any GStreamer app but so far we've only observed this on GitHub Actions (and only on recent OSes), so we don't apply this workaround to Exaile itself.
 * The *install* makefile target now preserves file timestamps (requires `install -p`).
-* Translation updates: Arabic, Estonian, Finnish, Indonesian, Marathi, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Russian, Sinhala.
+* Translation updates: Arabic, English (Australia), Estonian, Finnish, Indonesian, Marathi, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Russian, Sinhala.
 * Plugins:
   * *inhibitsuspend:* Added support for Sway (#768).
   * *quickbuttons:* This is a new plugin providing quick shortcuts to some settings.
