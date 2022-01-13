@@ -27,8 +27,8 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * The *install* makefile target now preserves file timestamps (requires `install -p`).
 * Translation updates: Arabic, English (Australia), Estonian, Finnish, Indonesian, Marathi, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Russian, Sinhala.
 * Plugins:
-  * *inhibitsuspend:* Added support for Sway (#768).
-  * *quickbuttons:* This is a new plugin providing quick shortcuts to some settings.
+  * **inhibitsuspend:** Added support for Sway (#768).
+  * **quickbuttons:** This is a new plugin providing quick shortcuts to some settings.
 
 4.1.1 (2021-03-28):
 
