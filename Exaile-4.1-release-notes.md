@@ -16,6 +16,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * Fixed sorting on Rating column when there are unrated tracks (#762).
 * Fixed a bug causing the tracklist to scroll to the top when adding or reordering tracks (#685, #766).
 * Fixed a bug causing the window title to not update on track change if the current track has been paused (#572, #779, #780).
+* The status bar can now be hidden (#616, #794).
 * The stop button does not move around anymore when hovered for the first time (#571, #780).
 * Fixed error if files are removed during scan (#764, #765).
 * Log files are now created only when/if we write something to it (#769, #790).
