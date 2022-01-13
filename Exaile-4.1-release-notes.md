@@ -22,6 +22,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * Log files are now created only when/if we write something to it (#769, #790).
 * Fixed test failures on newer GLib (#750, #751).
 * Fixed test warnings (#786).
+* New callback while installing plugins (#788)
 * Worked around potential hang when running tests  (#783), possibly due to a [bug on GLib < 2.70.3](https://gitlab.gnome.org/GNOME/glib/-/issues/2506).
   Technically it can happen when running any GStreamer app but so far we've only observed this on GitHub Actions (and only on recent OSes), so we don't apply this workaround to Exaile itself.
 * The *install* makefile target now preserves file timestamps (requires `install -p`).
@@ -29,6 +30,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * Plugins:
   * **inhibitsuspend:** Added support for Sway (#768).
   * **quickbuttons:** This is a new plugin providing quick shortcuts to some settings.
+  * **previewdevice:** Will be shown after disabling and enabling again (#778)
 
 4.1.1 (2021-03-28):
 
