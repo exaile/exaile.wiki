@@ -27,6 +27,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
   Technically it can happen when running any GStreamer app but so far we've only observed this on GitHub Actions (and only on recent OSes), so we don't apply this workaround to Exaile itself.
 * The *install* makefile target now preserves file timestamps (requires `install -p`).
 * Translations are available on windows (#800)
+* Playlist columns are added next to the current selected column (#322)
 * Translation updates: Arabic, English (Australia), Estonian, Finnish, Indonesian, Marathi, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Russian, Sinhala.
 * Plugins:
   * **inhibitsuspend:** Added support for Sway (#768).
