@@ -19,20 +19,24 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * The status bar can now be hidden (#616, #794).
 * The stop button does not move around anymore when hovered for the first time (#571, #780).
 * Fixed error if files are removed during scan (#764, #765).
+* Playlist columns are added next to the currently selected column (#322, #807).
+* The status bar now does not ignore zero track counts; they are displayed as normal (#802).
 * Log files are now created only when/if we write something to it (#769, #790).
 * Fixed test failures on newer GLib (#750, #751).
 * Fixed test warnings (#786).
-* New callback while installing plugins (#788)
-* Worked around potential hang when running tests  (#783), possibly due to a [bug on GLib < 2.70.3](https://gitlab.gnome.org/GNOME/glib/-/issues/2506).
+* New callback while installing plugins (#788).
+* Worked around potential hang when running tests (#783), possibly due to a [bug on GLib < 2.70.3](https://gitlab.gnome.org/GNOME/glib/-/issues/2506).
   Technically it can happen when running any GStreamer app but so far we've only observed this on GitHub Actions (and only on recent OSes), so we don't apply this workaround to Exaile itself.
 * The *install* makefile target now preserves file timestamps (requires `install -p`).
-* Translations are available on windows (#800)
-* Playlist columns are added next to the current selected column (#322)
-* Translation updates: Arabic, English (Australia), Estonian, Finnish, Indonesian, Marathi, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Russian, Sinhala.
+* A lot of UI strings were mistakenly not marked as translatable; this has been fixed (#800).
+* The status bar track counts are now translated using *ngettext* for proper internationalization.
+* Translations are now available on Windows (#800).
+* Translation updates: Arabic, Chinese (Simplified), English (Australia), Estonian, Finnish, Indonesian, Marathi, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Russian, Sinhala.
 * Plugins:
   * **inhibitsuspend:** Added support for Sway (#768).
+  * **notify**: Fixed wrong text: "by {album}" should be "from {album}".
+  * **previewdevice:** Will be shown after disabling and enabling again (#777, #778).
   * **quickbuttons:** This is a new plugin providing quick shortcuts to some settings.
-  * **previewdevice:** Will be shown after disabling and enabling again (#778)
 
 4.1.1 (2021-03-28):
 
