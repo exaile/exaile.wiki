@@ -13,6 +13,10 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 4.1.2 (not yet released):
 
+* Translation updates: Chinese (Simplified), Croatian.
+
+4.1.2-beta1 (2022-02-25):
+
 * Fixed sorting on Rating column when there are unrated tracks (#762).
 * Fixed a bug causing the tracklist to scroll to the top when adding or reordering tracks (#685, #766).
 * Fixed a bug causing the window title to not update on track change if the current track has been paused (#572, #779, #780).
@@ -31,7 +35,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * A lot of UI strings were mistakenly not marked as translatable; this has been fixed (#800).
 * The status bar track counts are now translated using *ngettext* for proper internationalization.
 * Translations are now available on Windows (#800).
-* Translation updates: Arabic, Chinese (Simplified), English (Australia), Estonian, Finnish, Indonesian, Marathi, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Russian, Sinhala.
+* Translation updates: Arabic, Chinese (Simplified), Croatian, English (Australia), Estonian, Finnish, Indonesian, Marathi, Norwegian Bokmål, Portuguese, Portuguese (Brazil), Russian, Sinhala.
 * Plugins:
   * **inhibitsuspend:** Added support for Sway (#768).
   * **notify**: Fixed wrong text: "by {album}" should be "from {album}".
