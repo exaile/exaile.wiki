@@ -13,7 +13,10 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 4.1.2 (not yet released):
 
-* Translation updates: Chinese (Simplified), Croatian.
+* Translation updates: Arabic, Catalan, Chinese (Simplified), Croatian, Estonian, Galician, German, Polish, Portuguese (Brazil), Russian, Spanish.
+* Regression fixes (for bugs that were not present in Exaile 4.1.1):
+  * Track counts in the status bar no longer show up as "%d" (#809).
+  * Fixed error when attempting to load some UI elements, e.g. the Preferences page for the *replaygain* plugin.
 
 4.1.2-beta1 (2022-02-25):
 
