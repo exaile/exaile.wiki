@@ -13,7 +13,8 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 4.1.2 (not yet released):
 
-* Translation updates: Arabic, Catalan, Chinese (Simplified), Croatian, Estonian, Galician, German, Polish, Portuguese (Brazil), Russian, Spanish.
+* Tests do not depend on mox3 anymore.
+* Translation updates: Arabic, Catalan, Chinese (Simplified), Croatian, Estonian, French, Galician, German, Polish, Portuguese (Brazil), Russian, Spanish.
 * Regression fixes (for bugs that were not present in Exaile 4.1.1):
   * Track counts in the status bar no longer show up as "%d" (#809).
   * Fixed error when attempting to load some UI elements, e.g. the Preferences page for the *replaygain* plugin.
@@ -121,3 +122,4 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
   This is an optional dependency for the plugin (the plugin retains its required dependency on spydaap).
 * Due to the aforementioned issue related to CDDB support in the **cd** plugin, Python-CDDB (a.k.a. PyCDDB) is not used anymore.
 * As of version 4.1.2, the makefile's *install* target requires `install -p` to preserve timestamps. If this is not available in your OS, please let us know and we can try to find a workaround.
+* As of version 4.1.2, the tests do not depend on mox3 anymore.
