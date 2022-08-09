@@ -18,6 +18,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * Regression fixes (for bugs that were not present in Exaile 4.1.1):
   * Track counts in the status bar no longer show up as "%d" (#809).
   * Fixed error when attempting to load some UI elements, e.g. the Preferences page for the *replaygain* plugin.
+* Corrections ins Makefiles
 
 4.1.2-beta1 (2022-02-25):
 
