@@ -11,7 +11,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
-4.1.2 (not yet released):
+4.1.2 (2022-08-09):
 
 * Tests do not depend on mox3 anymore.
 * Translation updates: Arabic, Catalan, Chinese (Simplified), Croatian, Estonian, French, Galician, German, Polish, Portuguese (Brazil), Russian, Spanish.
