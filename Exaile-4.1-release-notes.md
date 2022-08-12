@@ -14,6 +14,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 4.1.2 (2022-08-09):
 
 * Tests do not depend on mox3 anymore.
+* The full test suite can now run with no unexpected failures on Windows or as root.
 * When running tests with `make test`, `PYTHONPATH` is now only prepended to, instead of being replaced.
 * Translation updates: Arabic, Catalan, Chinese (Simplified), Croatian, Estonian, French, Galician, German, Polish, Portuguese (Brazil), Russian, Spanish.
 * Regression fixes (for bugs that were not present in Exaile 4.1.1):
