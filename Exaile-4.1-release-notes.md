@@ -11,6 +11,12 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
+4.1.3 (not yet released):
+* When playing stream the artist tag is correctly set upon change (#812)
+* BerkeleyDB is used instead of bsddb, if available (#770)
+* Some improvements to playlists view and query view
+* Translation updates: Portuguese (Brazil), Chinese (Simplified), Occidental, Russian, Turkish, Korean, Spanish
+
 4.1.2 (2022-08-09):
 
 * Tests do not depend on mox3 anymore.
