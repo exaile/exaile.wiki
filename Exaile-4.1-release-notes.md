@@ -18,6 +18,8 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * Plugin handling (#792)
   * Users can override built-in plugins with newer versions and remove the overrides as well
   * Users can remove custom installed plugins via plugin manager
+* Fixed a bug that prevents Exaile from starting hidden (#831)
+* Added preference to remove a track from queue after playing (#808, #662)
 * Translation updates: Portuguese (Brazil), Chinese (Simplified), Occidental, Russian, Turkish, Korean, Spanish
 
 4.1.2 (2022-08-09):
