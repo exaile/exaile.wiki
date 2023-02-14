@@ -20,9 +20,14 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
   * Users can remove custom installed plugins via plugin manager
 * Fixed a bug that prevents Exaile from starting hidden (#831)
 * Added preference to remove a track from queue after playing (#808, #662)
+* Track start and end is now triggered also for streams
+* AppData files now uses more translations (#826)
+* Exaile is now available on FlatHub
 * Translation updates: Portuguese (Brazil), Chinese (Simplified), Occidental, Russian, Turkish, Korean, Spanish
 * Plugins:
   * **lyricwiki:** Removed (#835)
+  * **cd:** Now using libdiscid and musicbrainz (#824)
+  * **icecast**: Working again
 
 4.1.2 (2022-08-09):
 
