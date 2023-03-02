@@ -24,6 +24,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * Track start and end is now triggered also for streams
 * AppData files now uses more translations (#826)
 * Exaile is now available on FlatHub
+* Experimental: Read from and write rating to audio file metadata (#218) 
 * Translation updates: Portuguese (Brazil), Chinese (Simplified), Occidental, Russian, Turkish, Korean, Spanish
 * Plugins:
   * **lyricwiki:** Removed (#835)
