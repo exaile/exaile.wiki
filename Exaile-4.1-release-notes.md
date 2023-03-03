@@ -11,6 +11,9 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
+4.1.3-beta2 (2023-03-03):
+* Bugfix: Not starting on Windows because of missing stdout and stderr (#859)
+
 4.1.3-beta1 (2023-03-03):
 * When playing a stream the artist tag is correctly set upon change (#812)
 * BerkeleyDB is used instead of bsddb, if available (#770)
