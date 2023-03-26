@@ -14,10 +14,12 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 4.1.3 (not yet released):
 
 * Bugfix: Missing module pynput on Windows
-* Bugifx: Tags could not be written in some situations (#863)
+* Bugfix: Tags could not be written in some situations (#863)
 * Plugins:
   * **bpm**: Confirmation on manually setting the bpm can be disabled (#717)
   * **lyricsmania**: First line of lyrics is shown (#860)
+  * **icecast**: Caching of stations on Windows (#865)
+  * **streamripper**: custom user agent and event handling (#868)
 
 4.1.3-beta2 (2023-03-03):
 
