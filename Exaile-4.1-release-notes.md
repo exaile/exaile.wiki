@@ -15,6 +15,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 * Bugfix: Missing module pynput on Windows
 * Bugfix: Tags could not be written in some situations (#863)
+* Bugfix: Not playing streams on Windows (#870)
 * Plugins:
   * **bpm**: Confirmation on manually setting the bpm can be disabled (#717)
   * **lyricsmania**: First line of lyrics is shown (#860)
