@@ -11,7 +11,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
-4.1.3 (not yet released):
+4.1.3-beta3 (2023-04-01):
 
 * Bugfix: Missing module pynput on Windows
 * Bugfix: Tags could not be written in some situations (#863)
