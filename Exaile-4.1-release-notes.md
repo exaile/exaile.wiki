@@ -11,6 +11,12 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
+4.1.3 (not yet released):
+* Adding support for tagging aac files with id3 tags (#852)
+* Change flac/ogg metadata handling for bpm and comment (#871)
+* Plugins:
+  * **cd**: Bugfixes (#872, #874)
+
 4.1.3-beta3 (2023-04-01):
 
 * Bugfix: Missing module pynput on Windows
