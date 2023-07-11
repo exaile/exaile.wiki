@@ -14,8 +14,11 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 4.1.3 (not yet released):
 * Adding support for tagging aac files with id3 tags (#852)
 * Change flac/ogg metadata handling for bpm and comment (#871)
+* Bugfix: Adding of unsupported file types will be prevented (#885)
 * Plugins:
   * **cd**: Bugfixes (#872, #874)
+  * **icecast**: Use https connection(#881)
+
 
 4.1.3-beta3 (2023-04-01):
 
