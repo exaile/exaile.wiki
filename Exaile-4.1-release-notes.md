@@ -18,6 +18,8 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * Plugins:
   * **cd**: Bugfixes (#872, #874)
   * **icecast**: Use https connection(#881)
+  * **wikipedia**: Use Webkit2 API 4.1 if available (#888)
+  * **jamendo**: removed (#882)
 
 
 4.1.3-beta3 (2023-04-01):
