@@ -11,6 +11,13 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
+4.1.4 (not yet released):
+* Bugfix: Exaile stopped playing at end of queue instead of continuing the last playlist (#904)
+* Plugins:
+  * **shutdown**: New option just to close Exaile instead of shut down all (#900)
+  * **customcollectionorders**: New plugin to add custom orders to the collection panel (#899)
+
+
 4.1.3 (2023-08-03):
 * Adding support for tagging aac files with id3 tags (#852)
 * Change flac/ogg metadata handling for bpm and comment (#871)
