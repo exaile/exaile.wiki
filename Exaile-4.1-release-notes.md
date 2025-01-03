@@ -11,7 +11,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
-4.1.4 (not yet released):
+4.1.4-beta1 (2025-01-03):
 * Bugfix: Exaile stopped playing at end of queue instead of continuing the last playlist (#904)
 * Bugfix: xl/common: open_file_directory: Don't error if passed a root directory
 * Bugfix: Don't remove tracks twice during scan (#917)
@@ -19,6 +19,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 * Bugfix: Queue page breaks when all tracks is removed (#919)
 * Bugfix: Library scan freezes when scanning corrupt wav files (#938)
 * Bugfix: Disable track fading when playing track without known length (#942)
+* Bugfix: Queue repeats first two tracks over and over again (#946)
 * Usability: Fix Settings > Playback > Fade spinner displacement (#908)
 * Improvement: Bump pyinstaller from 5.7 to 5.13.1 in /tools/installer
 * Improvement: generate-completion: Replace pipes.quote with shlex.quote (compatibility to Python 3.13)
