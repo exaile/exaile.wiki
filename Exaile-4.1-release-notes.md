@@ -11,7 +11,7 @@ If you are upgrading from Exaile 3.x, please also consult the [Exaile 4.0 releas
 
 ### Changes
 
-4.1.4 (not released yet)
+4.1.4 (2025-05-24)
 * Fix .desktop & appdata generation (#957)
 * Support GIRepository-3.0 (#963)
 * Update appdata.xml
