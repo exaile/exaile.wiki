@@ -1,0 +1,20 @@
+## Table of contents
+
+* [Changes](#changes)
+* [For packagers](#for-packagers)
+
+## Changes
+
+#### 4.2.0-alpha1 (unreleased):
+
+* The collection database and lyrics cache are now in SQLite format instead of Berkeley DB. The *bsddb3*/*berkeleydb* module is still required to upgrade to the new format.
+* Fixed showing lyrics with the *lyricsmania* plugin (#977).
+* Fixed error in Preferences → Plugins with PyGObject >= 3.52.0 (#963, #974).
+* Fixed exporting playlists when the "Use relative paths to tracks" option is not selected (#932, #970).
+* There is now an option to show hidden audio devices in Preferences → Playback (#944).
+* Exaile's AppStream metadata file now passes `appstreamcli validate-tree` (#971).
+* Translation updates: Catalan, Estonian, Portuguese, Romanian, Spanish, Tamil, Ukrainian.
+
+## For packagers
+
+* Since 4.2.0-alpha1, Exaile doesn't require the *bsddb3* (or its newer version *berkeleydb*) module anymore to function. However, the module is still needed in order to upgrade data from previous versions. If the upgrade fails, e.g. due to the *bsddb3*/*berkeleydb* module being missing, Exaile will fail to start.
