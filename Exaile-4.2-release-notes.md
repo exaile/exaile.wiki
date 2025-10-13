@@ -5,7 +5,7 @@
 
 ## Changes
 
-#### 4.2.0-alpha1 (unreleased):
+#### 4.2.0-alpha1 (2025-10-13)
 
 * The collection database and lyrics cache are now in SQLite format instead of Berkeley DB. The *bsddb3*/*berkeleydb* module is still required to upgrade to the new format.
 * Fixed showing lyrics with the *lyricsmania* plugin (#977).
