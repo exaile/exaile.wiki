@@ -5,9 +5,13 @@
 
 ## Changes
 
+#### 4.2.0 (unreleased)
+
+* The *somafm* plugin should now work again on Python >= 3.12 (#978).
+
 #### 4.2.0-alpha1 (2025-10-13)
 
-* The collection database and lyrics cache are now in SQLite format instead of Berkeley DB. The *bsddb3*/*berkeleydb* module is still required to upgrade to the new format.
+* The collection database and lyrics cache are now in SQLite format instead of Berkeley DB. The *bsddb3*/*berkeleydb* module is still required to upgrade to the new format (#915, #979).
 * Fixed showing lyrics with the *lyricsmania* plugin (#977).
 * Fixed error in Preferences → Plugins with PyGObject >= 3.52.0 (#963, #974).
 * Fixed exporting playlists when the "Use relative paths to tracks" option is not selected (#932, #970).
