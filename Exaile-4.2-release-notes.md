@@ -7,7 +7,8 @@
 
 #### 4.2.0 (unreleased)
 
-* The *somafm* plugin should now work again on Python >= 3.12 (#978).
+* Fixed sporadic build error due to race condition while processing the desktop and appdata files (#982, #983).
+* The *somafm* plugin should now work on Python >= 3.12 (#978).
 
 #### 4.2.0-alpha1 (2025-10-13)
 
