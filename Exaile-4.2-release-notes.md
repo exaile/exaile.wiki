@@ -5,7 +5,7 @@
 
 ## Changes
 
-#### 4.2.0 (unreleased)
+#### 4.2.0 (2025-10-20)
 
 * Fixed sporadic build error due to race condition while processing the desktop and appdata files (#982, #983).
 * The *somafm* plugin should now work on Python >= 3.12 (#978).
