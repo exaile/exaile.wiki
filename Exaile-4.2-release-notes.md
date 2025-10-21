@@ -5,6 +5,10 @@
 
 ## Changes
 
+#### 4.2.1 (unreleased)
+
+* Python >= 3.14 compatibility.
+
 #### 4.2.0 (2025-10-20)
 
 * Fixed sporadic build error due to race condition while processing the desktop and appdata files (#982, #983).
