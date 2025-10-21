@@ -7,7 +7,7 @@
 
 #### 4.2.1 (unreleased)
 
-* Python >= 3.14 compatibility.
+* Python >= 3.14 compatibility (#985).
 
 #### 4.2.0 (2025-10-20)
 
