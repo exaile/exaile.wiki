@@ -8,6 +8,8 @@
 #### 4.2.1 (unreleased)
 
 * Python >= 3.14 compatibility (#985).
+* Fixed reading tags on SID files (#987).
+* Wave files now show bitrate (#986).
 
 #### 4.2.0 (2025-10-20)
 
