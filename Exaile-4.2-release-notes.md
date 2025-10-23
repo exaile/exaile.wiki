@@ -7,7 +7,7 @@
 
 #### 4.2.1 (unreleased)
 
-* Python >= 3.14 compatibility (#985).
+* Fixed error when opening Preferences → Plugins on Python >= 3.14 (#985).
 * Fixed reading tags on SID files (#987).
 * Wave files now show bitrate (#986).
 
