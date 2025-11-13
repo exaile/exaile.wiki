@@ -10,7 +10,7 @@
 * Fixed error when opening Preferences → Plugins on Python >= 3.14 (#985).
 * Fixed reading tags on SID files (#987).
 * Wave files now show bitrate (#986).
-* `make install` now also installs precompiled module (`.pyc`) files.
+* `make install` now also installs precompiled module (`.pyc`) files (#988, #989).
 
 #### 4.2.0 (2025-10-20)
 
