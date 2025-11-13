@@ -5,11 +5,12 @@
 
 ## Changes
 
-#### 4.2.1 (unreleased)
+#### 4.2.1-beta1 (2025-11-13)
 
 * Fixed error when opening Preferences → Plugins on Python >= 3.14 (#985).
 * Fixed reading tags on SID files (#987).
 * Wave files now show bitrate (#986).
+* `make install` now also installs precompiled module (`.pyc`) files.
 
 #### 4.2.0 (2025-10-20)
 
@@ -27,5 +28,7 @@
 * Translation updates: Catalan, Estonian, Portuguese, Romanian, Spanish, Tamil, Ukrainian.
 
 ## For packagers
+
+* Since 4.2.1-beta1, `make install` also installs precompiled Python modules (`**/__pycache__/*.pyc` files). Earlier versions of Exaile did this as well, but it regressed when Python added `__pycache__` directories and removed `.pyo` files.
 
 * Since 4.2.0-alpha1, Exaile doesn't require the *bsddb3* (or its newer version *berkeleydb*) module anymore to function. However, the module is still needed in order to upgrade data from previous versions. If the upgrade fails, e.g. due to the *bsddb3*/*berkeleydb* module being missing, Exaile will fail to start.
