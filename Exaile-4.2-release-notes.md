@@ -5,19 +5,23 @@
 
 ## Changes
 
-#### 4.2.1-beta1 (2025-11-13)
+### 4.2.1 (2025-12-14)
+
+* Translation updates: Croatian, Estonian, Portuguese, Romanian, Russian, Slovenian, Ukrainian.
+
+4.2.1-beta1 (2025-11-13)
 
 * Fixed error when opening Preferences → Plugins on Python >= 3.14 (#985).
 * Fixed reading tags on SID files (#987).
 * Wave files now show bitrate (#986).
 * `make install` now also installs precompiled module (`.pyc`) files (#988, #989).
 
-#### 4.2.0 (2025-10-20)
+### 4.2.0 (2025-10-20)
 
 * Fixed sporadic build error due to race condition while processing the desktop and appdata files (#982, #983).
 * The *somafm* plugin should now work on Python >= 3.12 (#978).
 
-#### 4.2.0-alpha1 (2025-10-13)
+4.2.0-alpha1 (2025-10-13)
 
 * The collection database and lyrics cache are now in SQLite format instead of Berkeley DB. The *bsddb3*/*berkeleydb* module is still required to upgrade to the new format (#915, #979).
 * Fixed showing lyrics with the *lyricsmania* plugin (#977).
