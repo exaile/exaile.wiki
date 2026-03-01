@@ -5,6 +5,11 @@
 
 ## Changes
 
+### 4.2.2 (unreleased)
+
+* Fixed error in Preferences → Playback (regression introduced in 4.2.0).
+* Translation updates: Estonian, Russian, Swedish.
+
 ### 4.2.1 (2025-12-14)
 
 * Translation updates: Croatian, Estonian, Portuguese, Romanian, Russian, Slovenian, Ukrainian.
