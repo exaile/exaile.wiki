@@ -5,7 +5,7 @@
 
 ## Changes
 
-### 4.2.2 (2026-03-21)
+### 4.2.2-beta1 (2026-03-21)
 
 * Fixed startup crash that happens if gst-python >= 1.28 is installed (#999, #1002).
 * Fixed error in Preferences → Playback (regression introduced in 4.2.0).
